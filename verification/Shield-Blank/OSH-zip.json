@@ -15,7 +15,7 @@
   "files": [
     {
       "aperture_definition_count": 4,
-      "bytes": 5553,
+      "bytes": 5505,
       "coordinate_command_count": 94,
       "coordinate_format": {
         "x": "46",
@@ -26,12 +26,12 @@
       "kind": "gerber",
       "name": "Shield-Blank-B_Cu.gbl",
       "role": "B.Cu",
-      "sha256": "20035899bd138fc98f6b264a0c68564d347e963054a1be160c2096c25ff3c1b8",
+      "sha256": "e147156a27d65f846a6d8b5a8c3e34474d1a950db5492da3836e709d5897227e",
       "units": "mm"
     },
     {
       "aperture_definition_count": 4,
-      "bytes": 3146,
+      "bytes": 3098,
       "coordinate_command_count": 94,
       "coordinate_format": {
         "x": "46",
@@ -42,12 +42,12 @@
       "kind": "gerber",
       "name": "Shield-Blank-B_Mask.gbs",
       "role": "B.Mask",
-      "sha256": "3ff26e1e97e478cb5271b4d61bbfcb040b29c68da2e75c51bf56cae16c6b29d0",
+      "sha256": "a5e19da4d7254f10cf71332cf92132e50e8e75ab3e4c248ae0568015174b5996",
       "units": "mm"
     },
     {
       "aperture_definition_count": 4,
-      "bytes": 3156,
+      "bytes": 3108,
       "coordinate_command_count": 94,
       "coordinate_format": {
         "x": "46",
@@ -58,7 +58,7 @@
       "kind": "gerber",
       "name": "Shield-Blank-B_Silkscreen.gbo",
       "role": "B.Silkscreen",
-      "sha256": "599723faa5a017efb6a7a4327d4fdfe54d597bbbc47b2191a0e215435e0cede7",
+      "sha256": "59ddd482a4aec54d4940b05a0b6ee93414fc915b5bb34c038b08123eca1a1ea5",
       "units": "mm"
     },
     {
@@ -74,12 +74,12 @@
       "kind": "gerber",
       "name": "Shield-Blank-Edge_Cuts.gm1",
       "role": "Edge.Cuts",
-      "sha256": "4234e557cf08e1700358a1849dbf6e8a64792ddaa6a3128a27b348d0cf8944ce",
+      "sha256": "2a4ec869f3a34e7474d1daa6549c8f59a25cd0a9f3fd91a2c0de785e4c1bf95b",
       "units": "mm"
     },
     {
       "aperture_definition_count": 5,
-      "bytes": 8494,
+      "bytes": 8398,
       "coordinate_command_count": 188,
       "coordinate_format": {
         "x": "46",
@@ -90,12 +90,12 @@
       "kind": "gerber",
       "name": "Shield-Blank-F_Cu.gtl",
       "role": "F.Cu",
-      "sha256": "66d16203ed722c7238d03176b39d40e6a222cdaebd948d63c64bdc1a2e719234",
+      "sha256": "cfb2e0571b897049daf890a3f349a29334eee0014a010840dbaa9316fb41c3dc",
       "units": "mm"
     },
     {
       "aperture_definition_count": 4,
-      "bytes": 3146,
+      "bytes": 3098,
       "coordinate_command_count": 94,
       "coordinate_format": {
         "x": "46",
@@ -106,13 +106,13 @@
       "kind": "gerber",
       "name": "Shield-Blank-F_Mask.gts",
       "role": "F.Mask",
-      "sha256": "65c82c0c21e50d89f309360280dc70a33cd18528ea8fb31b5d046fb38452b7e3",
+      "sha256": "5104184a0f2d92a7f256f333f3dadda70e0c79f8d8ab5ef6c0ca5443f5012f19",
       "units": "mm"
     },
     {
       "aperture_definition_count": 5,
-      "bytes": 61618,
-      "coordinate_command_count": 2478,
+      "bytes": 58688,
+      "coordinate_command_count": 2404,
       "coordinate_format": {
         "x": "46",
         "y": "46",
@@ -122,17 +122,17 @@
       "kind": "gerber",
       "name": "Shield-Blank-F_Silkscreen.gto",
       "role": "F.Silkscreen",
-      "sha256": "65f0109aff4e84ed761a256072abd65318f7c700a4522674b39388c901042da3",
+      "sha256": "dc338e1bbf54dff63a878aeedccf2f0f1fd06c59bf3681e3d60350b9ac1c5b52",
       "units": "mm"
     },
     {
-      "bytes": 1651,
+      "bytes": 1650,
       "coordinate_record_count": 94,
       "kind": "excellon",
       "name": "Shield-Blank-PTH.drl",
       "plating": "PTH",
       "role": "drill",
-      "sha256": "8a6f60aec124d49581d815d8c72cb51f0a34902d7d835f85fd7c598628c75a5b",
+      "sha256": "85b0894cec651b1024231182f82414aed49f803833e9d7c9c58b7f244bf1647a",
       "slot_record_count": 0,
       "tool_count": 2,
       "units": "mm"
@@ -150,5 +150,6 @@
   "scope": "Structural packaging checks only. No geometry, dimensions, alignment, connectivity, design-rule, manufacturability, or electrical-function validation.",
   "source": "Shield-Blank-OSH-Park.zip",
   "status": "structural_pass",
-  "warnings": []
+  "warnings": [],
+  "tested_zip_sha256": "adb28ebbae89960fd621506a567b36f79ad08b217fa91098aadb537e0c260b32"
 }

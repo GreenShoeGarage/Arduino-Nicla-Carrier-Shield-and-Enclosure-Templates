@@ -1,6 +1,6 @@
 # Source and attribution
 
-The Rev A carrier layouts, passive shields, enclosure, verification code, drawings and guides were prepared for Green Shoe Garage. A project-wide publication license for the original design files has not been selected.
+The Rev B carrier layouts, passive shields, enclosure, verification code, drawings and guides were prepared for Green Shoe Garage. A project-wide publication license for the original design files has not been selected.
 
 Arduino supplies the Nicla geometry and technical documentation. The local unmodified module STEP files and the component geometry derived from them in the assembly exports are attributed to Arduino. The source manifest identifies the archived manufacturer downloads by hash and URL. The Green Shoe Garage project is independently designed. Arduino, Nicla, OSH Park, Flux, Bambu Lab, Samtec, JST and Phoenix Contact are names of their respective owners. [Arduino hardware sources](reference/source-manifest.csv)
 

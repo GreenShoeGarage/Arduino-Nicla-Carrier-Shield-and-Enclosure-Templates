@@ -26,13 +26,13 @@
     "0x320"
   ],
   "tool": "Bambu Studio 02.09.02.62 CLI",
-  "STL_sha256": "96726d1b44c7b9e2bbce20965f13eb006565b5a65272cb92298d03cff0d251ae",
-  "gcode_sha256": "d04466b08c0d84194be349e3ee0708f820eb0694513c9664fe7825b80c8b104a",
+  "STL_sha256": "f99215238ff29e8c0c855d39fa5321a0fbc6d4046f2dd8940ab74484f6ca1ce9",
+  "gcode_sha256": "ad5e0b1d2bfa62ce0f1a91c4e095d2f07a0521ad8c60615b4d7d402023b68839",
   "summary": [
-    "model printing time: 59m 19s; total estimated time: 1h 4m 58s",
-    "total layer number: 120",
-    "total filament weight [g] : 21.71",
-    "max_z_height: 24.00"
+    "model printing time: 30m 24s; total estimated time: 36m 4s",
+    "total layer number: 92",
+    "total filament weight [g] : 8.93",
+    "max_z_height: 18.40"
   ],
   "bed": "Textured PEI Plate",
   "textured_plate_temperature_C": [

@@ -1,5 +1,6 @@
-# Green Shoe Garage Arduino Nicla Bench System
+# Green Shoe Garage Arduino Nicla Bench System · Compact Rev B
 
+![Revision A and compact Rev B carrier and enclosure at the same scale](docs/previews/compact-comparison.png)
 ![Assembled Nicla Vision bench with the prototype shield](docs/previews/stack-assembled.jpg)
 ![Exploded stack with base, board, shield, bezel and fasteners](docs/previews/stack-exploded.jpg)
 
@@ -10,14 +11,22 @@
 | **Voice** · ABX00061 | [Carrier-Voice](hardware/Carrier-Voice) · [Pin CSV](docs/pinmaps/voice.csv) | [Prototype](downloads/Shield-Prototype) · [Blank](downloads/Shield-Blank) | [Base](mechanical/Base.stl) · [Bezel](mechanical/Open-Bezel.stl) | [KiCad / Flux](downloads/Carrier-Voice/Carrier-Voice-KiCad-Flux.zip) · [Gerber / drill](downloads/Carrier-Voice/Carrier-Voice-OSH-Park.zip) |
 | **Sense Env** · ABX00089 | [Carrier-Sense-Env](hardware/Carrier-Sense-Env) · [Pin CSV](docs/pinmaps/sense-env.csv) | [Prototype](downloads/Shield-Prototype) · [Blank](downloads/Shield-Blank) | [Base](mechanical/Base.stl) · [Bezel](mechanical/Open-Bezel.stl) | [KiCad / Flux](downloads/Carrier-Sense-Env/Carrier-Sense-Env-KiCad-Flux.zip) · [Gerber / drill](downloads/Carrier-Sense-Env/Carrier-Sense-Env-OSH-Park.zip) |
 
-**Rev A · first-article design.** The four permanently mounted carriers keep different Nicla rail and auxiliary assignments on their own labeled boards. The bare shields share one asymmetric, 47-position interface. An offset module bay and an open fork beneath the module leave the camera, sensors, connectors and radios accessible. The Arduino UNO R4 bench project supplied the functional reference.
+**Compact Rev B** places each 22.86 mm Nicla in an open fork cut to its 8- and 9-pin mounting rows. A 28 mm gate in the bezel opens directly onto the module’s native south-facing connectors. Banks B and E face north. A, C and D face south. Jumper positions sit immediately behind their terminal banks. The separate compact shield fits alongside the module, keeping the camera, sensor surfaces and microphone paths open.
+
+| Part | Previous Rev A | Compact Rev B | Reduction in bench footprint |
+| --- | --- | --- | --- |
+| Carrier PCB, overall | 148.7 × 102.0 mm | **106.4 × 58.0 mm** | **59.3%** |
+| Either shield | 94.0 × 56.0 mm | **70.45 × 31.50 mm** | **57.8%** |
+| Printed enclosure, assembled | 169 × 130 × 27.2 mm | **117.3 × 66.6 × 21.2 mm** | **64.4%** |
+
+Footprint is overall width × depth. The printed enclosure height excludes screw heads and exposed electronics. The new carrier uses 5,088 mm² of laminate inside its routed outline before drilling. **Use a compact Rev B carrier, shield and enclosure together.** The header assignments retain their channel IDs, but the socket positions and mounting pattern have moved. [Measured comparison](verification/size-comparison.json)
 
 ## Choose a shield
 
 | Shield | Usable work area | Electrical access |
 | --- | --- | --- |
-| Prototyping | 37 columns × 15 rows on 2.54 mm centres. All 555 plated holes are individually isolated, with 0.90 mm drills. | Five underside female sockets and 47 separate, labeled top solder pads. |
-| Blank | Continuous 93.00 × 37.19 mm rectangle clear on both faces inside a 94 × 56 mm board. | Same sockets and top pads. The centre is available for custom Flux or KiCad footprints and routes. |
+| Prototyping | 27 columns × 8 rows on 2.54 mm centres. All 216 plated holes are individually isolated, with 0.90 mm drills. | Five underside female sockets and 47 separate, labeled top solder pads. |
+| Blank | Continuous 69.45 × 20.00 mm rectangle clear on both faces inside a 70.45 × 31.50 mm board. | Same sockets and top pads. The centre is available for custom Flux or KiCad footprints and routes. |
 
 Each carrier has five male jumper banks and five 2.54 mm-pitch Phoenix side-entry screw-terminal banks. Headers H1–H5 are dedicated to the shield, leaving the jumper rows available. Each native contact's route, voltage and direction are in the model CSV. The printable pin cards sit beside the bench. NC and factory positions have their own labeled stations. Their population rules, native-only interfaces and equivalent onboard nets are called out by model. [Bench pin cards](docs/drawings/Bench-pin-cards.pdf) · [Compatibility and source decisions](docs/Compatibility.md)
 
@@ -45,10 +54,10 @@ Open the extracted project’s `.kicad_pro` in KiCad 9. For Flux, choose **Impor
 | Dimension and orientation references | [Five full-scale fit drawings](docs/drawings/Full-scale-fit-drawings.pdf) · [Exploded view](docs/previews/stack-exploded.jpg) |
 | Build instructions | [Parts and hardware](docs/System-BOM.csv) · [Assembly, H2S print settings and first power](docs/Assembly.md) |
 
-The assembled printed frame measures **169 × 130 × 27.2 mm**, excluding screw heads. The module is soldered to 17 posts. The underside fins and auxiliary connectors require the specified leads. Check the unpowered assembly against the contact map before attaching a battery or external power. The blank and prototype shields have the same stack height.
+The assembled printed frame measures **117.3 × 66.6 × 21.2 mm**, excluding screw heads. The populated Vision/prototype assembly measures **26.68 mm high** in the supplied STEP. The module is soldered to 17 posts. The underside fins and auxiliary connectors require the specified leads. Check the unpowered assembly against the contact map before attaching a battery or external power. The blank and prototype shields have the same stack height.
 
 ## Verification and editing
 
 All six packaged KiCad projects passed ERC, DRC, schematic-to-PCB parity and unrouted-pad checks. Independent inspection of the Gerber copper and drill data recovered all 47 channels on each PCB. All eight nominal stacks passed the documented interference and access gauges. Both STL files were reopened, dimensioned, checked for watertightness and sliced in Bambu Studio for the H2S. Live Flux import, OSH Park upload, a physical print, assembly and electrical bring-up remain unverified. [Verification matrix and first-article items](verification/README.md)
 
-Use the editable files in `hardware/` for PCB revisions. The scripts in `tools/` rebuild or check the Rev A design and the CadQuery scripts in `mechanical/` regenerate the enclosure. See the documented interpreter requirements before running them. [Reproduction notes](tools/README.md) · [Source manifest](reference/source-manifest.csv) · [Attribution](NOTICE.md) · [SHA-256 file manifest](SHA256SUMS)
+Use the editable files in `hardware/` for PCB revisions. The scripts in `tools/` rebuild or check the Rev B design and the CadQuery scripts in `mechanical/` regenerate the enclosure. See the documented interpreter requirements before running them. [Reproduction notes](tools/README.md) · [Source manifest](reference/source-manifest.csv) · [Attribution](NOTICE.md) · [SHA-256 file manifest](SHA256SUMS)

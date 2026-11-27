@@ -1,10 +1,15 @@
 {
   "file": "Vision-prototype-stack.step",
   "readable_components": 20,
+  "complete_assembly_bounds_mm": [
+    117.3,
+    66.6,
+    26.675
+  ],
   "components": [
     [
       "PETG-base",
-      24.0
+      18.4
     ],
     [
       "Carrier-and-Nicla",
@@ -16,7 +21,7 @@
     ],
     [
       "PETG-bezel",
-      3.2
+      2.8
     ],
     [
       "PCB-screw-1",

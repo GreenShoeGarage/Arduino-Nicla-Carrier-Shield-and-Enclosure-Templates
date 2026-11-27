@@ -115,10 +115,9 @@ Build BVH for holes and vias
 Load Raytracing: board
 Load Raytracing: layers
 Loading 3D models...
-Reload time 0.182 s
-Rendering: 91 %
+Reload time 0.431 s
 Rendering: 100 %
-Rendering time 0.439 s
+Rendering time 0.260 s
 Successfully created 3D render image
 
 kicad-cli pcb render --width 1600 --height 1120 --side bottom --background opaque -o REPO/docs/previews/Carrier-Sense-Env-bottom.jpg EXTRACTED_ZIP/Carrier-Sense-Env.kicad_pcb
@@ -193,7 +192,7 @@ Build BVH for holes and vias
 Load Raytracing: board
 Load Raytracing: layers
 Loading 3D models...
-Reload time 0.203 s
+Reload time 0.414 s
 Rendering: 100 %
-Rendering time 0.314 s
+Rendering time 0.318 s
 Successfully created 3D render image

@@ -30,7 +30,7 @@ def collect(f):
         return {'pads':pads,'edge':edge,'vias':vias,'obstacles':obstacles}
 def max_blank(data):
     # Axis-aligned clearance around bounding boxes of all fabricated pad/track/legend features, both faces.
-    rect=(50.5,27.5,143.5,82.5);obs=[(x-.25,y-.25,X+.25,Y+.25) for x,y,X,Y in data['obstacles']]
+    rect=(34.4,39.75,103.85,70.25);obs=[(x-.25,y-.25,X+.25,Y+.25) for x,y,X,Y in data['obstacles']]
     xs=sorted({rect[0],rect[2],*[x for box in obs for x in (box[0],box[2]) if rect[0]<x<rect[2]]})
     best=(0,None)
     for j,x in enumerate(xs):

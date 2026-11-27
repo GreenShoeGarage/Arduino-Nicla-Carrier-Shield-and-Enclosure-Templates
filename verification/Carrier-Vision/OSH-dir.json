@@ -15,7 +15,7 @@
   "files": [
     {
       "aperture_definition_count": 9,
-      "bytes": 14738,
+      "bytes": 14651,
       "coordinate_command_count": 263,
       "coordinate_format": {
         "x": "46",
@@ -26,12 +26,12 @@
       "kind": "gerber",
       "name": "Carrier-Vision-B_Cu.gbl",
       "role": "B.Cu",
-      "sha256": "46a7836a5b29c3c0815766f329789d6a506759abe255c0e25aad92935afe5db9",
+      "sha256": "4356a40bc2d462ef193281dcd30d010134f7f333849852da69fcb1bfe5c1461c",
       "units": "mm"
     },
     {
       "aperture_definition_count": 8,
-      "bytes": 6684,
+      "bytes": 6604,
       "coordinate_command_count": 192,
       "coordinate_format": {
         "x": "46",
@@ -42,13 +42,13 @@
       "kind": "gerber",
       "name": "Carrier-Vision-B_Mask.gbs",
       "role": "B.Mask",
-      "sha256": "e730370b3e9fea7adcd9a460376f00e0f655dcfb5f257ac5be4f027d3db41c49",
+      "sha256": "85db2bdb1b450cdb024a9ae331c2e91c9301ba2bd5428f4edca19c73a8e37229",
       "units": "mm"
     },
     {
-      "aperture_definition_count": 8,
-      "bytes": 6694,
-      "coordinate_command_count": 192,
+      "aperture_definition_count": 9,
+      "bytes": 90111,
+      "coordinate_command_count": 3666,
       "coordinate_format": {
         "x": "46",
         "y": "46",
@@ -58,13 +58,13 @@
       "kind": "gerber",
       "name": "Carrier-Vision-B_Silkscreen.gbo",
       "role": "B.Silkscreen",
-      "sha256": "88b7581941e5075d12d389a8eec60f86248e68d8bded481f5bc84f51e73b6ed2",
+      "sha256": "b8f8d4024842bf4eb94600506db9c7eb1fdca9208e6d32352cc4e1c37e616f12",
       "units": "mm"
     },
     {
       "aperture_definition_count": 1,
-      "bytes": 977,
-      "coordinate_command_count": 20,
+      "bytes": 1369,
+      "coordinate_command_count": 36,
       "coordinate_format": {
         "x": "46",
         "y": "46",
@@ -74,12 +74,12 @@
       "kind": "gerber",
       "name": "Carrier-Vision-Edge_Cuts.gm1",
       "role": "Edge.Cuts",
-      "sha256": "ea4c8609da776b0d9b37a40e84937b1c52caecd0d0f5fa18d0fc08b932065d9e",
+      "sha256": "61a08a1ab404b6cea30e79f76e22c13cc205b0b7ee959e7775b309c43f27907f",
       "units": "mm"
     },
     {
       "aperture_definition_count": 9,
-      "bytes": 21373,
+      "bytes": 21155,
       "coordinate_command_count": 511,
       "coordinate_format": {
         "x": "46",
@@ -90,12 +90,12 @@
       "kind": "gerber",
       "name": "Carrier-Vision-F_Cu.gtl",
       "role": "F.Cu",
-      "sha256": "96fd9107f1b3239ea931709fe8e900f5f430342788cfc7a285657610c8e7dcbd",
+      "sha256": "125668bdab313854a5d8edd72bbcefda9477c3a288700407468ec760ef002e06",
       "units": "mm"
     },
     {
       "aperture_definition_count": 8,
-      "bytes": 6684,
+      "bytes": 6604,
       "coordinate_command_count": 192,
       "coordinate_format": {
         "x": "46",
@@ -106,13 +106,13 @@
       "kind": "gerber",
       "name": "Carrier-Vision-F_Mask.gts",
       "role": "F.Mask",
-      "sha256": "70de529a136dc2361766f6604e0590c5638b9889bd9948851d7228df6d4daca2",
+      "sha256": "12527c0945491dee275315e6623ecb9681452848a7b80b3024a530eceecba181",
       "units": "mm"
     },
     {
       "aperture_definition_count": 10,
-      "bytes": 175742,
-      "coordinate_command_count": 7080,
+      "bytes": 136745,
+      "coordinate_command_count": 5598,
       "coordinate_format": {
         "x": "46",
         "y": "46",
@@ -122,29 +122,29 @@
       "kind": "gerber",
       "name": "Carrier-Vision-F_Silkscreen.gto",
       "role": "F.Silkscreen",
-      "sha256": "db61ef82979db69fa9a9d9b9d18b507e6251d05f2793f185395ef32ec954a0e3",
+      "sha256": "0a341904cdc874c16195678b43cbeeecf645556fa3d01598de08b22c2158c328",
       "units": "mm"
     },
     {
-      "bytes": 397,
+      "bytes": 395,
       "coordinate_record_count": 4,
       "kind": "excellon",
       "name": "Carrier-Vision-NPTH.drl",
       "plating": "NPTH",
       "role": "drill",
-      "sha256": "08cff85bb079e04929b1665979bdaedd716ff25fcd09362a472e41073285f9f6",
+      "sha256": "b65e2720a371e59f2dcb649b13fa1f15fe7c6941b984a6b81d119764ae12f2e1",
       "slot_record_count": 0,
       "tool_count": 1,
       "units": "mm"
     },
     {
-      "bytes": 3338,
+      "bytes": 3297,
       "coordinate_record_count": 213,
       "kind": "excellon",
       "name": "Carrier-Vision-PTH.drl",
       "plating": "PTH",
       "role": "drill",
-      "sha256": "83475e9a1e39df1aabe40400820f0da35eaeb1d6fd150fd8163a445a5386983c",
+      "sha256": "ea20314d196d069629c90d394892f10a31c0d7feb6bb42246d395426101f6d22",
       "slot_record_count": 0,
       "tool_count": 4,
       "units": "mm"
@@ -160,7 +160,8 @@
   ],
   "requested_copper_layers": 2,
   "scope": "Structural packaging checks only. No geometry, dimensions, alignment, connectivity, design-rule, manufacturability, or electrical-function validation.",
-  "source": "Carrier-Vision-OSH-Park.zip (freshly extracted directory)",
+  "source": "Carrier-Vision-OSH-Park.zip (extracted)",
   "status": "structural_pass",
-  "warnings": []
+  "warnings": [],
+  "tested_zip_sha256": "6643764da1d32044f0f3780d6b5ec8b53f8efd528763268cf0069829c201d9bd"
 }

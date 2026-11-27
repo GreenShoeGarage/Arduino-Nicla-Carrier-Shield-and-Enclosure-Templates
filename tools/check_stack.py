@@ -7,7 +7,7 @@ import cadquery as cq
 from read_step_components import components
 from layout import ROOT,MODELS,NAMES,HOLES,BANKS,lane
 sys.path.insert(0,str(ROOT/'mechanical'))
-from enclosure import build,box,cylinder,PCB_BOTTOM,RIM_HEIGHT,RIM_FIXINGS
+from enclosure import build,box,cylinder,PCB_BOTTOM,RIM_HEIGHT,RIM_FIXINGS,RIM_THICKNESS
 def bounds(s):
     b=s.BoundingBox();return [getattr(b,v) for v in 'xmin ymin zmin xmax ymax zmax'.split()]
 def bb_overlap(a,b,tol=1e-4):return all(min(a[i+3],b[i+3])-max(a[i],b[i])>tol for i in range(3))
@@ -26,7 +26,7 @@ def main():
     for i,(x,y) in enumerate(HOLES):
         fast+= [part('PCB screw '+str(i),cylinder(x,-y,.60,1.5,10).fuse(cylinder(x,-y,10.60,2.75,3)))]
     for i,(x,y) in enumerate(RIM_FIXINGS):
-        fast.append(part('bezel screw '+str(i),cylinder(x,y,19.2,1.5,8).fuse(cylinder(x,y,27.2,2.75,3))))
+        fast.append(part('bezel screw '+str(i),cylinder(x,y,RIM_HEIGHT+RIM_THICKNESS-8,1.5,8).fuse(cylinder(x,y,RIM_HEIGHT+RIM_THICKNESS,2.75,3))))
     shd={}
     for name in ('Prototype','Blank'):
         shd[name]=[(i if not i.startswith('=>') else 'shield PCB',s) for i,_,s in components(directory/('Shield-'+name+'.step'))]
@@ -40,7 +40,7 @@ def main():
         access=[]
         for b,(n,x,north) in BANKS.items():
             for i in range(1,n+1):
-                px=lane(b,i);cy=-8 if north else -102
+                px=lane(b,i);cy=-30 if north else -80
                 access.append(part('driver '+b+str(i),cylinder(px,cy,19.1,1.8,25)))
                 access.append(part('wire '+b+str(i),box(px-.85,cy+3.1 if north else cy-35.1,11.3,1.7,32,3)))
         # Installed owner-supplied leads are variable; stated rectangular envelopes can be gauged.

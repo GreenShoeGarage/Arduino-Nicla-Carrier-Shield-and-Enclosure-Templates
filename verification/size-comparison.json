@@ -1,0 +1,51 @@
+{
+  "Rev A": {
+    "carrier": {
+      "width_mm": 148.7,
+      "depth_mm": 102.0,
+      "bounding_area_mm2": 15167.4,
+      "actual_laminate_area_mm2_before_drilling": 13001.55
+    },
+    "shield": {
+      "width_mm": 94.0,
+      "depth_mm": 56.0,
+      "bounding_area_mm2": 5264.0,
+      "actual_laminate_area_mm2_before_drilling": 5264.0
+    },
+    "printed_frame_mm": [
+      169.0,
+      130.0,
+      27.2
+    ],
+    "enclosure_bounding_area_mm2": 21970.0,
+    "frame_bounding_volume_mm3": 597584.0
+  },
+  "Rev B": {
+    "carrier": {
+      "width_mm": 106.4,
+      "depth_mm": 58.0,
+      "bounding_area_mm2": 6171.2,
+      "actual_laminate_area_mm2_before_drilling": 5088.14
+    },
+    "shield": {
+      "width_mm": 70.45,
+      "depth_mm": 31.5,
+      "bounding_area_mm2": 2219.175,
+      "actual_laminate_area_mm2_before_drilling": 2219.175
+    },
+    "printed_frame_mm": [
+      117.3,
+      66.6,
+      21.2
+    ],
+    "enclosure_bounding_area_mm2": 7812.18,
+    "frame_bounding_volume_mm3": 165618.216
+  },
+  "revision_A_archive_sha256": "f2c879390028891de0e2d4997b80fc51a383685617c2937dfc6e31fe041f15ba",
+  "reductions_percent": {
+    "carrier": 59.3,
+    "shield": 57.8,
+    "enclosure_bounding_area_mm2": 64.4,
+    "frame_bounding_volume_mm3": 72.3
+  }
+}

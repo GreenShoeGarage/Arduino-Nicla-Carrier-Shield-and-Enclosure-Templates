@@ -3,10 +3,10 @@ import json
 from pathlib import Path
 from check_stack import part, conflicts, components, box, cylinder, build
 from layout import ROOT, MODELS, NAMES, BANKS, HOLES
-from enclosure import RIM_FIXINGS
+from enclosure import RIM_FIXINGS, RIM_HEIGHT, RIM_THICKNESS
 base, bezel = build()
-frame = [part('base',base),part('bezel',bezel.translate((0,0,24)))]
-for positions,head_z in [(RIM_FIXINGS,27.2), ([(x,-y) for x,y in HOLES],10.6)]:
+frame = [part('base',base),part('bezel',bezel.translate((0,0,RIM_HEIGHT)))]
+for positions,head_z in [(RIM_FIXINGS,RIM_HEIGHT+RIM_THICKNESS), ([(x,-y) for x,y in HOLES],10.6)]:
     for i,(x,y) in enumerate(positions):
         frame.append(part('screw head '+str(i),cylinder(x,y,head_z,2.75,3)))
 def load_board(name,dz):

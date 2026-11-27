@@ -1,14 +1,14 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <export version="E">
   <design>
-    <source>/tmp/tmptfwgcr36/Shield-Prototype.kicad_sch</source>
-    <date>2026-11-26T22:22:04-0500</date>
+    <source>/tmp/tmpdjaaxd3y/Shield-Prototype.kicad_sch</source>
+    <date>2026-11-26T23:23:28-0500</date>
     <tool>Eeschema 9.0.2+dfsg-1</tool>
     <sheet number="1" name="/" tstamps="/">
       <title_block>
         <title>Shield-Prototype</title>
         <company>Green Shoe Garage</company>
-        <rev>A</rev>
+        <rev>B</rev>
         <date/>
         <source>Shield-Prototype.kicad_sch</source>
         <comment number="1" value=""/>
@@ -36,7 +36,7 @@
       <property name="Sheetname" value=""/>
       <property name="Sheetfile" value="Shield-Prototype.kicad_sch"/>
       <sheetpath names="/" tstamps="/"/>
-      <tstamps>92288ebd-5762-51ef-bcea-0a27c749d5f1</tstamps>
+      <tstamps>30b4bd5b-a81d-54ec-b8dc-1ade02b55fdc</tstamps>
     </comp>
     <comp ref="P2">
       <value>Top solder pads</value>
@@ -50,7 +50,7 @@
       <property name="Sheetname" value=""/>
       <property name="Sheetfile" value="Shield-Prototype.kicad_sch"/>
       <sheetpath names="/" tstamps="/"/>
-      <tstamps>c298c7fc-2dae-5078-a174-30a68357a994</tstamps>
+      <tstamps>cfd3ea37-7b7b-53c4-b756-d0157d531680</tstamps>
     </comp>
     <comp ref="P3">
       <value>Top solder pads</value>
@@ -64,7 +64,7 @@
       <property name="Sheetname" value=""/>
       <property name="Sheetfile" value="Shield-Prototype.kicad_sch"/>
       <sheetpath names="/" tstamps="/"/>
-      <tstamps>2189adc7-639c-5847-bef6-504073f3bc16</tstamps>
+      <tstamps>dfc7754a-136a-55ce-b2bb-494ab24f53c4</tstamps>
     </comp>
     <comp ref="P4">
       <value>Top solder pads</value>
@@ -78,7 +78,7 @@
       <property name="Sheetname" value=""/>
       <property name="Sheetfile" value="Shield-Prototype.kicad_sch"/>
       <sheetpath names="/" tstamps="/"/>
-      <tstamps>74874462-bc59-5528-9612-310b5ec1a8b6</tstamps>
+      <tstamps>e0bc4752-0063-5402-98e5-bcd9827179c4</tstamps>
     </comp>
     <comp ref="P5">
       <value>Top solder pads</value>
@@ -92,7 +92,7 @@
       <property name="Sheetname" value=""/>
       <property name="Sheetfile" value="Shield-Prototype.kicad_sch"/>
       <sheetpath names="/" tstamps="/"/>
-      <tstamps>41d8e322-c668-55bd-8415-acc926610bf8</tstamps>
+      <tstamps>54779f77-bf57-56d9-a3b6-9311346bc9bc</tstamps>
     </comp>
     <comp ref="X1">
       <value>SSW underside</value>
@@ -106,7 +106,7 @@
       <property name="Sheetname" value=""/>
       <property name="Sheetfile" value="Shield-Prototype.kicad_sch"/>
       <sheetpath names="/" tstamps="/"/>
-      <tstamps>6c5f7617-01e1-5f4b-b995-b1f9a3a11665</tstamps>
+      <tstamps>648b172f-6e9b-5624-9934-04b0af1d4f1e</tstamps>
     </comp>
     <comp ref="X2">
       <value>SSW underside</value>
@@ -120,7 +120,7 @@
       <property name="Sheetname" value=""/>
       <property name="Sheetfile" value="Shield-Prototype.kicad_sch"/>
       <sheetpath names="/" tstamps="/"/>
-      <tstamps>7d7b387c-ca67-5666-977f-086752904424</tstamps>
+      <tstamps>ab0e5f78-6e88-516e-8331-291b7e058707</tstamps>
     </comp>
     <comp ref="X3">
       <value>SSW underside</value>
@@ -134,7 +134,7 @@
       <property name="Sheetname" value=""/>
       <property name="Sheetfile" value="Shield-Prototype.kicad_sch"/>
       <sheetpath names="/" tstamps="/"/>
-      <tstamps>a6ba4207-01be-5731-9593-e97d522cf817</tstamps>
+      <tstamps>0c0e9c3c-4522-5bdd-896a-56f51a897554</tstamps>
     </comp>
     <comp ref="X4">
       <value>SSW underside</value>
@@ -148,7 +148,7 @@
       <property name="Sheetname" value=""/>
       <property name="Sheetfile" value="Shield-Prototype.kicad_sch"/>
       <sheetpath names="/" tstamps="/"/>
-      <tstamps>dd1ea520-ca25-5acf-9c78-267ef6d119ab</tstamps>
+      <tstamps>f9f83606-b55f-51e3-a6b2-479460799616</tstamps>
     </comp>
     <comp ref="X5">
       <value>SSW underside</value>
@@ -162,7 +162,7 @@
       <property name="Sheetname" value=""/>
       <property name="Sheetfile" value="Shield-Prototype.kicad_sch"/>
       <sheetpath names="/" tstamps="/"/>
-      <tstamps>3a791cb7-78a9-5824-bb5e-233d27140557</tstamps>
+      <tstamps>e1b08b41-d4eb-5a34-b78d-b668f2f81b87</tstamps>
     </comp>
   </components>
   <libparts>
@@ -252,7 +252,7 @@
   </libparts>
   <libraries>
     <library logical="GSG">
-      <uri>/tmp/tmptfwgcr36/GSG.kicad_sym</uri>
+      <uri>/tmp/tmpdjaaxd3y/GSG.kicad_sym</uri>
     </library>
   </libraries>
   <nets>

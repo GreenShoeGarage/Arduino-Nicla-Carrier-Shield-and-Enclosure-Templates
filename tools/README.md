@@ -1,4 +1,4 @@
-# Edit and reproduce the Rev A checks
+# Edit and reproduce the Rev B checks
 
 Open any native project under `hardware/` in KiCad. Opening or importing a project does not require the generators. Each project carries its own symbol table, footprint table, footprints and STEP models. Carrier names identify the module. The two shield projects share the same edge and underside socket registration.
 
@@ -12,11 +12,14 @@ Run the following from the root of a working copy. The generators replace files 
 | Audit native pads, netlist endpoints, socket orientation and workspace | `/usr/bin/python3 tools/inspect_boards.py` |
 | Compare source-sheet transcription to pin CSVs | `python tools/review_source_map.py` |
 | Rebuild CAM connectivity, overlay and drill comparison | `python tools/check_cam.py` |
+| Extract the printed-part sections used in the fit drawings | `python tools/make_enclosure_sections.py` |
 | Regenerate fit sheets and pin cards | `python tools/make_drawings.py` |
 | Re-extract component envelopes from the bundled Arduino STEP files | `python tools/inspect_arduino_step.py` |
 | Regenerate base and bezel STL and STEP | `python mechanical/enclosure.py` |
 | Combine any carrier and shield into an editable STEP assembly | `python mechanical/assemble_stack.py Sense-Env Blank Env-blank.step` |
+| Compare fresh PCB STEP exports with all six published board models | `python tools/compare_board_steps.py` |
 | Compare the eight assembled stacks and access volumes | `python tools/check_stack.py mechanical/boards` |
+| Check nut insertion, screw fit and terminal-to-bezel distances | `python tools/check_frame_hardware.py` |
 | Check jumper and top solder-pad approach at every position | `python tools/check_pin_access.py` |
 
 To regenerate a populated board STEP after a layout edit, run the command below for that project. Keep the native board coordinate origin and include unspecified footprints so mounting posts and mechanical module models remain in the solid export. Verify the resulting component names and board registration before comparing fit. The parametric assembly accepts Sense-ME, Vision, Voice or Sense-Env and Prototype or Blank.

@@ -1,6 +1,6 @@
 {
   "project": "Carrier-Vision",
-  "archive_sha256": "127b27222d70cacec2921f1762d4c0be97c9983920cc5d719fafffbe95ec30bf",
+  "archive_sha256": "8937b11946e9e7a166868deb306c6fdb1b8cf030493623f607ee39b9d3495afb",
   "archive_members": 35,
   "project_content": "All packaged member bytes match editable source and all referenced PCB model files exist",
   "erc": "PASS",
