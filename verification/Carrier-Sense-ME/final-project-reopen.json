@@ -1,7 +1,7 @@
 {
   "project": "Carrier-Sense-ME",
-  "archive_sha256": "d5866fbaf3a8b10a5f1dbd751720eba07d4d3e08608dabda4b8857ca3acdf982",
-  "archive_members": 35,
+  "archive_sha256": "cb4bdc99f1eb7265700f302d45e8f28670e8d5934309b1f8faddf43d7adc37dc",
+  "archive_members": 39,
   "project_content": "All packaged member bytes match editable source and all referenced PCB model files exist",
   "erc": "PASS",
   "drc_and_schematic_parity": "PASS",

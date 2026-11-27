@@ -1,4 +1,4 @@
-# Edit and reproduce the Rev B checks
+# Edit and reproduce the Rev C checks
 
 Open any native project under `hardware/` in KiCad. Opening or importing a project does not require the generators. Each project carries its own symbol table, footprint table, footprints and STEP models. Carrier names identify the module. The two shield projects share the same edge and underside socket registration.
 
@@ -22,7 +22,7 @@ Run the following from the root of a working copy. The generators replace files 
 | Check nut insertion, screw fit and terminal-to-bezel distances | `python tools/check_frame_hardware.py` |
 | Check jumper and top solder-pad approach at every position | `python tools/check_pin_access.py` |
 
-To regenerate a populated board STEP after a layout edit, run the command below for that project. Keep the native board coordinate origin and include unspecified footprints so mounting posts and mechanical module models remain in the solid export. Verify the resulting component names and board registration before comparing fit. The parametric assembly accepts Sense-ME, Vision, Voice or Sense-Env and Prototype or Blank.
+To regenerate a populated board STEP after a layout edit, run the command below for that project. Keep the native board coordinate origin and include unspecified footprints so carrier sockets and mechanical module models remain in the solid export. Verify the resulting component names and board registration before comparing fit. The parametric assembly accepts Sense-ME, Vision, Voice or Sense-Env and Prototype or Blank.
 
 ```sh
 kicad-cli pcb export step --force --user-origin 0x0mm \
@@ -31,3 +31,5 @@ kicad-cli pcb export step --force --user-origin 0x0mm \
 ```
 
 The measured clearances use nominal supplier parts, a 1.6 mm substrate and the fixed module mounting height in the assembly guide. Changing the connector series, module elevation or board thickness requires a new STEP and fit review.
+
+Run `python tools/module_dock.py` to rebuild the female sockets and male header models. Run `python tools/check_module_dock.py` after the board STEP exports to verify keying, registration and module removal. Run `python mechanical/pin_setting_gauge.py` to rebuild its printable depth gauge.

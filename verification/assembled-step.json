@@ -1,10 +1,10 @@
 {
   "file": "Vision-prototype-stack.step",
-  "readable_components": 20,
+  "readable_components": 21,
   "complete_assembly_bounds_mm": [
     117.3,
     66.6,
-    26.675
+    29.991
   ],
   "components": [
     [
@@ -12,8 +12,12 @@
       18.4
     ],
     [
-      "Carrier-and-Nicla",
-      19.58
+      "Carrier-with-female-sockets",
+      12.01
+    ],
+    [
+      "Nicla-with-male-headers",
+      16.706
     ],
     [
       "Shield",

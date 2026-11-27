@@ -1,31 +1,31 @@
 model,host_connector,host_pin,signal,channel,host_connection,carrier_pad,jumper,terminal,stack_male,shield_underside,shield_top,voltage,direction,notes
-voice,J1,1,LPIO0,A1,permanent vertical solder post at inner plated hole,W1.1,J1.1,TB1.1,H1.1,X1.1,P1.1,0..VDDIO_EXT (1.8..3.3 V),I/O,
-voice,J1,2,NC,A2,permanent vertical solder post at inner plated hole,W1.2,J1.2,TB1.2,H1.2,X1.2,P1.2,no drive,NC,Preserved physical position; no user signal.
-voice,J1,3,CS,A3,permanent vertical solder post at inner plated hole,W1.3,J1.3,TB1.3,H1.3,X1.3,P1.3,0..VDDIO_EXT (1.8..3.3 V),I/O,
-voice,J1,4,COPI,A4,permanent vertical solder post at inner plated hole,W1.4,J1.4,TB1.4,H1.4,X1.4,P1.4,0..VDDIO_EXT (1.8..3.3 V),I/O,
-voice,J1,5,CIPO,A5,permanent vertical solder post at inner plated hole,W1.5,J1.5,TB1.5,H1.5,X1.5,P1.5,0..VDDIO_EXT (1.8..3.3 V),I/O,
-voice,J1,6,SCLK,A6,permanent vertical solder post at inner plated hole,W1.6,J1.6,TB1.6,H1.6,X1.6,P1.6,0..VDDIO_EXT (1.8..3.3 V),I/O,
-voice,J1,7,ADC2,A7,permanent vertical solder post at inner plated hole,W1.7,J1.7,TB1.7,H1.7,X1.7,P1.7,0..1.8 V working range,analog input / alternate GPIO per model,
-voice,J1,8,ADC1,A8,permanent vertical solder post at inner plated hole,W1.8,J1.8,TB1.8,H1.8,X1.8,P1.8,0..1.8 V working range,analog input / alternate GPIO per model,
-voice,J2,1,SDA,B1,permanent vertical solder post at inner plated hole,W2.1,J2.1,TB2.1,H2.1,X2.1,P2.1,0..VDDIO_EXT (1.8..3.3 V),I/O,
-voice,J2,2,SCL,B2,permanent vertical solder post at inner plated hole,W2.2,J2.2,TB2.2,H2.2,X2.2,P2.2,0..VDDIO_EXT (1.8..3.3 V),I/O,
-voice,J2,3,LPIO1-TX,B3,permanent vertical solder post at inner plated hole,W2.3,J2.3,TB2.3,H2.3,X2.3,P2.3,0..VDDIO_EXT (1.8..3.3 V),TX output / alternate GPIO,
-voice,J2,4,LPIO2-RX,B4,permanent vertical solder post at inner plated hole,W2.4,J2.4,TB2.4,H2.4,X2.4,P2.4,0..VDDIO_EXT (1.8..3.3 V),RX input / alternate GPIO,
-voice,J2,5,LPIO3,B5,permanent vertical solder post at inner plated hole,W2.5,J2.5,TB2.5,H2.5,X2.5,P2.5,0..VDDIO_EXT (1.8..3.3 V),I/O,
-voice,J2,6,GND,B6,permanent vertical solder post at inner plated hole,W2.6,J2.6,TB2.6,H2.6,X2.6,P2.6,0 V,return,
-voice,J2,7,VDDIO,B7,permanent vertical solder post at inner plated hole,W2.7,J2.7,TB2.7,H2.7,X2.7,P2.7,1.8..3.3 V,output by default; external reference only after disabling internal regulator,
-voice,J2,8,NC,B8,permanent vertical solder post at inner plated hole,W2.8,J2.8,TB2.8,H2.8,X2.8,P2.8,no drive,NC,Preserved physical position; no user signal.
-voice,J2,9,VIN,B9,permanent vertical solder post at inner plated hole,W2.9,J2.9,TB2.9,H2.9,X2.9,P2.9,3.5..5.5 V,input,
+voice,J1,1,LPIO0,A1,"removable module male signal pin into carrier female socket, inner row",W1.1,J1.1,TB1.1,H1.1,X1.1,P1.1,0..VDDIO_EXT (1.8..3.3 V),I/O,
+voice,J1,2,NC,A2,"removable module male signal pin into carrier female socket, inner row",W1.2,J1.2,TB1.2,H1.2,X1.2,P1.2,no drive,NC,Preserved physical position; no user signal.
+voice,J1,3,CS,A3,"removable module male signal pin into carrier female socket, inner row",W1.3,J1.3,TB1.3,H1.3,X1.3,P1.3,0..VDDIO_EXT (1.8..3.3 V),I/O,
+voice,J1,4,COPI,A4,"removable module male signal pin into carrier female socket, inner row",W1.4,J1.4,TB1.4,H1.4,X1.4,P1.4,0..VDDIO_EXT (1.8..3.3 V),I/O,
+voice,J1,5,CIPO,A5,"removable module male signal pin into carrier female socket, inner row",W1.5,J1.5,TB1.5,H1.5,X1.5,P1.5,0..VDDIO_EXT (1.8..3.3 V),I/O,
+voice,J1,6,SCLK,A6,"removable module male signal pin into carrier female socket, inner row",W1.6,J1.6,TB1.6,H1.6,X1.6,P1.6,0..VDDIO_EXT (1.8..3.3 V),I/O,
+voice,J1,7,ADC2,A7,"removable module male signal pin into carrier female socket, inner row",W1.7,J1.7,TB1.7,H1.7,X1.7,P1.7,0..1.8 V working range,analog input / alternate GPIO per model,
+voice,J1,8,ADC1,A8,"removable module male signal pin into carrier female socket, inner row",W1.8,J1.8,TB1.8,H1.8,X1.8,P1.8,0..1.8 V working range,analog input / alternate GPIO per model,
+voice,J2,1,SDA,B1,"removable module male signal pin into carrier female socket, inner row",W2.1,J2.1,TB2.1,H2.1,X2.1,P2.1,0..VDDIO_EXT (1.8..3.3 V),I/O,
+voice,J2,2,SCL,B2,"removable module male signal pin into carrier female socket, inner row",W2.2,J2.2,TB2.2,H2.2,X2.2,P2.2,0..VDDIO_EXT (1.8..3.3 V),I/O,
+voice,J2,3,LPIO1-TX,B3,"removable module male signal pin into carrier female socket, inner row",W2.3,J2.3,TB2.3,H2.3,X2.3,P2.3,0..VDDIO_EXT (1.8..3.3 V),TX output / alternate GPIO,
+voice,J2,4,LPIO2-RX,B4,"removable module male signal pin into carrier female socket, inner row",W2.4,J2.4,TB2.4,H2.4,X2.4,P2.4,0..VDDIO_EXT (1.8..3.3 V),RX input / alternate GPIO,
+voice,J2,5,LPIO3,B5,"removable module male signal pin into carrier female socket, inner row",W2.5,J2.5,TB2.5,H2.5,X2.5,P2.5,0..VDDIO_EXT (1.8..3.3 V),I/O,
+voice,J2,6,GND,B6,"removable module male signal pin into carrier female socket, inner row",W2.6,J2.6,TB2.6,H2.6,X2.6,P2.6,0 V,return,
+voice,J2,7,VDDIO,B7,"removable module male signal pin into carrier female socket, inner row",W2.7,J2.7,TB2.7,H2.7,X2.7,P2.7,1.8..3.3 V,output by default; external reference only after disabling internal regulator,
+voice,J2,8,NC,B8,"removable module male signal pin into carrier female socket, inner row",W2.8,J2.8,TB2.8,H2.8,X2.8,P2.8,no drive,NC,Preserved physical position; no user signal.
+voice,J2,9,VIN,B9,"removable module male signal pin into carrier female socket, inner row",W2.9,J2.9,TB2.9,H2.9,X2.9,P2.9,3.5..5.5 V,input,
 voice,J2,P1,DNP-OTP,C1,no host wire (DNP links on module),W3.1,J3.1,TB3.1,H3.1,X3.1,P3.1,no drive,reserved,Connector schematic R47/R39 DNP and full pinout NC; datasheet calls these BMI debug.
 voice,J2,P2,DNP-1V1,C2,no host wire (DNP links on module),W3.2,J3.2,TB3.2,H3.2,X3.2,P3.2,no drive,reserved,Connector schematic R47/R39 DNP and full pinout NC; datasheet calls these BMI debug.
-voice,J2,P3,ANNA-DIO,C3,insulated 30 AWG lead soldered to underside fin before module installation,W3.3,J3.3,TB3.3,H3.3,X3.3,P3.3,0..1.8 V,I/O,
-voice,J2,P4,ANNA-CLK,C4,insulated 30 AWG lead soldered to underside fin before module installation,W3.4,J3.4,TB3.4,H3.4,X3.4,P3.4,0..1.8 V,I/O,
-voice,J2,P5,RESET,C5,insulated 30 AWG lead soldered to underside fin before module installation,W3.5,J3.5,TB3.5,H3.5,X3.5,P3.5,1.8 V logic; open drain only,reset input; assert low only,
-voice,J2,P6,D11-DIO,C6,insulated 30 AWG lead soldered to underside fin before module installation,W3.6,J3.6,TB3.6,H3.6,X3.6,P3.6,0..3.3 V (SAMD11),debug; meter first,"Datasheet P6=SWDIO, P8=SWCLK. Pinout MCU pad aliases conflict. Trace PA31/PA30 on received revision before driving."
-voice,J2,P7,1V8,C7,insulated 30 AWG lead soldered to underside fin before module installation,W3.7,J3.7,TB3.7,H3.7,X3.7,P3.7,1.8 V,"reference output, sense only",No rail injection or external load
-voice,J2,P8,D11-CLK,C8,insulated 30 AWG lead soldered to underside fin before module installation,W3.8,J3.8,TB3.8,H3.8,X3.8,P3.8,0..3.3 V (SAMD11),debug; meter first,"Datasheet P6=SWDIO, P8=SWCLK. Pinout MCU pad aliases conflict. Trace PA31/PA30 on received revision before driving."
-voice,J3,1,NTC,D1,insulated lead to battery castellated pad,W4.1,J4.1,TB4.1,H4.1,X4.1,P4.1,passive thermistor only,thermistor sense,
-voice,J3,2,VBAT,D2,insulated lead to battery castellated pad,W4.2,J4.2,TB4.2,H4.2,X4.2,P4.2,"1S rechargeable Li-ion/LiPo, 3.7 V nominal",cell input and charger output,
+voice,J2,P3,ANNA-DIO,C3,insulated 30 AWG lead soldered to underside fin before module installation via detachable 14-way AUX cavity 1,W3.3,J3.3,TB3.3,H3.3,X3.3,P3.3,0..1.8 V,I/O,
+voice,J2,P4,ANNA-CLK,C4,insulated 30 AWG lead soldered to underside fin before module installation via detachable 14-way AUX cavity 2,W3.4,J3.4,TB3.4,H3.4,X3.4,P3.4,0..1.8 V,I/O,
+voice,J2,P5,RESET,C5,insulated 30 AWG lead soldered to underside fin before module installation via detachable 14-way AUX cavity 3,W3.5,J3.5,TB3.5,H3.5,X3.5,P3.5,1.8 V logic; open drain only,reset input; assert low only,
+voice,J2,P6,D11-DIO,C6,insulated 30 AWG lead soldered to underside fin before module installation via detachable 14-way AUX cavity 4,W3.6,J3.6,TB3.6,H3.6,X3.6,P3.6,0..3.3 V (SAMD11),debug; meter first,"Datasheet P6=SWDIO, P8=SWCLK. Pinout MCU pad aliases conflict. Trace PA31/PA30 on received revision before driving."
+voice,J2,P7,1V8,C7,insulated 30 AWG lead soldered to underside fin before module installation via detachable 14-way AUX cavity 5,W3.7,J3.7,TB3.7,H3.7,X3.7,P3.7,1.8 V,"reference output, sense only",No rail injection or external load
+voice,J2,P8,D11-CLK,C8,insulated 30 AWG lead soldered to underside fin before module installation via detachable 14-way AUX cavity 6,W3.8,J3.8,TB3.8,H3.8,X3.8,P3.8,0..3.3 V (SAMD11),debug; meter first,"Datasheet P6=SWDIO, P8=SWCLK. Pinout MCU pad aliases conflict. Trace PA31/PA30 on received revision before driving."
+voice,J3,1,NTC,D1,insulated lead to battery castellated pad via detachable 14-way AUX cavity 7,W4.1,J4.1,TB4.1,H4.1,X4.1,P4.1,passive thermistor only,thermistor sense,
+voice,J3,2,VBAT,D2,insulated lead to battery castellated pad via detachable 14-way AUX cavity 8,W4.2,J4.2,TB4.2,H4.2,X4.2,P4.2,"1S rechargeable Li-ion/LiPo, 3.7 V nominal",cell input and charger output,
 voice,J4,1,VBAT,D3,ACHR-03V-S three-contact pigtail,W4.3,J4.3,TB4.3,H4.3,X4.3,P4.3,"1S rechargeable Li-ion/LiPo, 3.7 V nominal",cell input and charger output,
 voice,J4,2,NTC,D4,ACHR-03V-S three-contact pigtail,W4.4,J4.4,TB4.4,H4.4,X4.4,P4.4,passive thermistor only,thermistor sense,
 voice,J4,3,GND,D5,ACHR-03V-S three-contact pigtail,W4.5,J4.5,TB4.5,H4.5,X4.5,P4.5,0 V,return,
@@ -34,7 +34,7 @@ voice,J5,2,INT,D7,SHR-05V-S-B five-contact pigtail,W4.7,J4.7,TB4.7,H4.7,X4.7,P4.
 voice,J5,3,SCL,D8,SHR-05V-S-B five-contact pigtail,W4.8,J4.8,TB4.8,H4.8,X4.8,P4.8,0..VDDIO_EXT (1.8..3.3 V),I/O,Measure idle high on host with intended supply; shared translated bus. Open drain on SDA/SCL; avoid additional pullups until measured.
 voice,J5,4,SDA,D9,SHR-05V-S-B five-contact pigtail,W4.9,J4.9,TB4.9,H4.9,X4.9,P4.9,0..VDDIO_EXT (1.8..3.3 V),I/O,Measure idle high on host with intended supply; shared translated bus. Open drain on SDA/SCL; avoid additional pullups until measured.
 voice,J5,5,GND,D10,SHR-05V-S-B five-contact pigtail,W4.10,J4.10,TB4.10,H4.10,X4.10,P4.10,0 V,return,
-voice,TP,+3V3,3V3-TP,E1,30 AWG insulated sense lead to documented test pad; strain-relieve at carrier,W5.1,J5.1,TB5.1,H5.1,X5.1,P5.1,3.3 V when present,sense-only output,See official full pinout test-point picture; do not inject power or drive this node.
+voice,TP,+3V3,3V3-TP,E1,30 AWG insulated sense lead to documented test pad; strain-relieve on removable module harness via detachable 14-way AUX cavity 9,W5.1,J5.1,TB5.1,H5.1,X5.1,P5.1,3.3 V when present,sense-only output,See official full pinout test-point picture; do not inject power or drive this node.
 voice,,,SPARE,E2,unpopulated source,W5.2,J5.2,TB5.2,H5.2,X5.2,P5.2,no drive,unused,Independent parked shield lane
 voice,,,SPARE,E3,unpopulated source,W5.3,J5.3,TB5.3,H5.3,X5.3,P5.3,no drive,unused,Independent parked shield lane
 voice,,,SPARE,E4,unpopulated source,W5.4,J5.4,TB5.4,H5.4,X5.4,P5.4,no drive,unused,Independent parked shield lane

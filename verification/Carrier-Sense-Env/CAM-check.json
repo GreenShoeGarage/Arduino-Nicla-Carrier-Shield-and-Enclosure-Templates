@@ -2,10 +2,10 @@
   "archive": "Carrier-Sense-Env-OSH-Park.zip",
   "closed_outline_segments": 18,
   "copper_islands_by_layer": [
-    64,
-    195
+    81,
+    212
   ],
-  "plated_drills": 213,
+  "plated_drills": 230,
   "nonplated_drills": 4,
   "distinct_electrical_channels": 47,
   "isolated_grid_holes": 0,
