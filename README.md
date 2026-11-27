@@ -1,8 +1,8 @@
 # Green Shoe Garage Arduino Nicla Bench System · Socketed Rev C
 
-![Removable Nicla, male headers and carrier female sockets](docs/previews/module-socket-detail.png)
-![Assembled Nicla Vision bench with the prototype shield](docs/previews/stack-assembled.jpg)
-![Exploded stack with base, board, shield, bezel and fasteners](docs/previews/stack-exploded.jpg)
+![Socketed Rev C with the Nicla Vision lifted above the carrier and the W1 and W2 female sockets labeled](docs/previews/nicla-rev-c-removable-module.png)
+
+The Nicla’s male headers lift out with the module. The W1 and W2 female sockets stay on the carrier. [Assembled stack](docs/previews/nicla-rev-c-stack-assembled.jpg) · [Exploded stack](docs/previews/nicla-rev-c-stack-exploded.jpg) · [Socket assembly and removal](docs/Socket-Assembly.md)
 
 | Arduino Nicla | Dedicated carrier and contact map | Interchangeable shields | Enclosure | Carrier downloads |
 | --- | --- | --- | --- | --- |
@@ -51,7 +51,7 @@ Open the extracted project’s `.kicad_pro` in KiCad 9. For Flux, choose **Impor
 | Removable open bezel | [STL](mechanical/Open-Bezel.stl) · [STEP](mechanical/Open-Bezel.step) |
 | Editable mechanical design | [Parametric CadQuery enclosure](mechanical/enclosure.py) · [Stack assembly generator](mechanical/assemble_stack.py) |
 | Full mechanical assembly | [Vision with prototype shield, STEP](mechanical/Vision-prototype-stack.step) · [All six populated board models, STEP](mechanical/boards) |
-| Dimension and orientation references | [Five full-scale fit drawings](docs/drawings/Full-scale-fit-drawings.pdf) · [Exploded view](docs/previews/stack-exploded.jpg) |
+| Dimension and orientation references | [Five full-scale fit drawings](docs/drawings/Full-scale-fit-drawings.pdf) · [Exploded view](docs/previews/nicla-rev-c-stack-exploded.jpg) |
 | Build instructions | [Parts and hardware](docs/System-BOM.csv) · [Assembly, H2S print settings and first power](docs/Assembly.md) |
 
 The assembled printed frame measures **117.3 × 66.6 × 21.2 mm**, excluding screw heads. The populated Vision/prototype assembly measures **29.99 mm high** in the supplied STEP. The module’s 17 male signal pins unplug from the carrier. The underside fins and auxiliary connectors require the specified leads. Check the unpowered assembly against the contact map before attaching a battery or external power. The blank and prototype shields have the same stack height.
