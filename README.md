@@ -1,5 +1,7 @@
 # Green Shoe Garage Arduino Nicla Bench System · Socketed Rev C
 
+![Nicla Vision fully seated in the Rev C carrier, with a front detail of the engaged W1 and W2 female sockets](docs/previews/nicla-rev-c-module-fully-seated.png)
+
 ![Socketed Rev C with the Nicla Vision lifted above the carrier and the W1 and W2 female sockets labeled](docs/previews/nicla-rev-c-removable-module.png)
 
 The Nicla’s male headers lift out with the module. The W1 and W2 female sockets stay on the carrier. [Assembled stack](docs/previews/nicla-rev-c-stack-assembled.jpg) · [Exploded stack](docs/previews/nicla-rev-c-stack-exploded.jpg) · [Socket assembly and removal](docs/Socket-Assembly.md)
