@@ -1,0 +1,17 @@
+model,sku,document_type,file,official_url,review_date_US_Eastern,bytes,sha256
+sense-env,ABX00089,datasheets,ABX00089-datasheet.pdf,https://docs.arduino.cc/resources/datasheets/ABX00089-datasheet.pdf,2026-11-26,802766,fe471af202830d389a02bf5fb88592aaef166a0835fa7817af026fe10d22f4b9
+sense-env,ABX00089,models,ABX00089-step.zip,https://docs.arduino.cc/resources/models/ABX00089-step.zip,2026-11-26,324874,1cf7ca32a30951df3785ca30004e380ddf721e5c459e2b13f542b69a27dc1471
+sense-env,ABX00089,pinouts,ABX00089-full-pinout.pdf,https://docs.arduino.cc/resources/pinouts/ABX00089-full-pinout.pdf,2026-11-26,511368,b31f8e9075ba5738714fed54729d947af2e1d08e1942a6450b9c6ae9b661cbbe
+sense-env,ABX00089,schematics,ABX00089-schematics.pdf,https://docs.arduino.cc/resources/schematics/ABX00089-schematics.pdf,2026-11-26,2674571,1f04fdc2a12d9af9004e62aa19c39c53ff05cb1af7c80b29566397989a52535d
+sense-me,ABX00050,datasheets,ABX00050-datasheet.pdf,https://docs.arduino.cc/resources/datasheets/ABX00050-datasheet.pdf,2026-11-26,2067919,05ad44f8e75be1fe58d35faea9c9bf75fb9f2e5b0392a8b2b6b93d4107d497e0
+sense-me,ABX00050,models,ABX00050-step.zip,https://docs.arduino.cc/resources/models/ABX00050-step.zip,2026-11-26,1360892,f4bfa2486e9ffe83e05f2d548416271853145a3466fdf939b59e7ae98c0eb58f
+sense-me,ABX00050,pinouts,ABX00050-full-pinout.pdf,https://docs.arduino.cc/resources/pinouts/ABX00050-full-pinout.pdf,2026-11-26,585119,0a65286957dc69a206aec0300d2cb0f31721ee03add3adeebffbaea329086b76
+sense-me,ABX00050,schematics,ABX00050-schematics.pdf,https://docs.arduino.cc/resources/schematics/ABX00050-schematics.pdf,2026-11-26,8078115,ba16324588c62627f77e7a904d15bbcc171de0001cb701c5818eeb2535b1ea91
+vision,ABX00051,datasheets,ABX00051-datasheet.pdf,https://docs.arduino.cc/resources/datasheets/ABX00051-datasheet.pdf,2026-11-26,3175219,ead03c6912ee730a531b93dacf40df451863f771952df237e9058cc4c99a2520
+vision,ABX00051,models,ABX00051-step.zip,https://docs.arduino.cc/resources/models/ABX00051-step.zip,2026-11-26,1920451,53d82df8cf546b50907a62ca230938a642fca9f7aa8e99ed7e1466065604b24a
+vision,ABX00051,pinouts,ABX00051-full-pinout.pdf,https://docs.arduino.cc/resources/pinouts/ABX00051-full-pinout.pdf,2026-11-26,747621,c9990c6022153559b26f360c83009b48381b767bbaed6f2e64fbab407eb164ed
+vision,ABX00051,schematics,ABX00051-schematics.pdf,https://docs.arduino.cc/resources/schematics/ABX00051-schematics.pdf,2026-11-26,9451904,fdf9cffb0f1ff3228645710e9eabdd3c819071bc8690c6e18bc48f0302944efe
+voice,ABX00061,datasheets,ABX00061-datasheet.pdf,https://docs.arduino.cc/resources/datasheets/ABX00061-datasheet.pdf,2026-11-26,1737162,2fcd1f2ec16dc2a42c683c04449b0c9914afaa94c5278de1e54cb008b73802f4
+voice,ABX00061,models,ABX00061-step.zip,https://docs.arduino.cc/resources/models/ABX00061-step.zip,2026-11-26,1662927,e136eafdf21dc3bb2b376e99498d11572ca97bbf820c83bcb6e3bdf5f76180b9
+voice,ABX00061,pinouts,ABX00061-full-pinout.pdf,https://docs.arduino.cc/resources/pinouts/ABX00061-full-pinout.pdf,2026-11-26,512730,7e55ca07630d8d0dac0f86f72c2de80eab20525687fb37738217e21b1e9096fa
+voice,ABX00061,schematics,ABX00061-schematics.pdf,https://docs.arduino.cc/resources/schematics/ABX00061-schematics.pdf,2026-11-26,8288472,7a3b2bb600f06e1f30e28a5a2e7e18676057db5a4f8c2861fe99c0a8794e8ee5

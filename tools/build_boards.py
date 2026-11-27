@@ -1,0 +1,170 @@
+#!/usr/bin/python3
+"""Generate the six native KiCad projects. Requires KiCad 9 pcbnew and standard footprints."""
+import pcbnew as k
+import hashlib,uuid,json,shutil,sys,csv,math,re
+from pathlib import Path
+from layout import *
+from contacts import contacts,csvout
+def uid(s):return str(uuid.uuid5(uuid.NAMESPACE_URL,'gsg/nicla/revA/'+s))
+def form(s):return str(round(s,5))
+def vec(x,y):return k.VECTOR2I(k.FromMM(x),k.FromMM(y))
+def effects(sz=1.27,hide=False):
+    return f'(effects (font (size {sz} {sz}))'+(' (hide yes)' if hide else '')+')'
+def symdef(n,embedded):
+    name='Row'+str(n)
+    title='GSG:'+name if embedded else name
+    pins='\n'.join(f'(pin passive line (at 5.08 {-2.54*i:.2f} 180) (length 2.54) (name "~" {effects(1)}) (number "{i+1}" {effects(1)}))' for i in range(n))
+    return f'''(symbol "{title}" (pin_names (offset 0) hide) (in_bom yes)(on_board yes)
+        (property "Reference" "J" (at 0 5.08 0) {effects()})
+        (property "Value" "{name}" (at 0 2.54 0) {effects()})
+        (symbol "{name}_0_1"(rectangle (start -2.54 1.27)(end 2.54 {-2.54*(n-1)-1.27:.2f})(stroke(width 0.254)(type default))(fill(type background))))
+        (symbol "{name}_1_1" {pins}))'''
+def make_mod(folder,kind,n):
+    name=f'{kind}_{n:02}';f=folder/(name+'.kicad_mod')
+    if f.exists():return name
+    if kind=='Terminal':
+        src=next(Path('/usr/share/kicad/footprints/TerminalBlock_Phoenix.pretty').glob(f'*MPT-0,5-{n}-2.54*'))
+        t=src.read_text().replace('(footprint "'+src.stem+'"','(footprint "'+name+'"',1)
+        # Local envelope STEP is generated with the project, one source per footprint.
+        t=re.sub(r'\$\{KICAD9_3DMODEL_DIR\}/[^"]+\.step',r'${KIPRJMOD}/models/'+name+'.step',t)
+        f.write_text(t);return name
+    if kind=='Grid':
+        coords=[(x-51.28,y-37.22,'') for x,y in grid()]
+    elif kind=='Mount':coords=[(0,0,'')]
+    else:coords=[(2.54*i,0,str(i+1)) for i in range(n)]
+    pads=[];art=[]
+    for x,y,i in coords:
+        drill=3.2 if kind=='Mount' else (0.9 if kind in ('Grid','Land','Wire') else 1)
+        dia=3.2 if kind=='Mount' else (1.6 if kind in ('Grid','Land','Wire') else 1.7)
+        shape='rect' if i=='1' else 'circle'
+        pads.append(f'(pad "{i}" {"np_thru_hole" if kind=="Mount" else "thru_hole"} {shape} (at {form(x)} {form(y)}) (size {dia} {dia}) (drill {drill}) (layers "*.Cu" "*.Mask"))')
+    if kind in ('Male','Socket','Post'):
+        for layer,half,lw in [('F.Fab',1.27,.1),('F.CrtYd',1.52,.05)]:
+            art.append(f'(fp_rect (start {-half} {-half})(end {form((n-1)*2.54+half)} {half})(stroke(width {lw})(type default))(fill none)(layer "{layer}"))')
+        art.append(f'(model "${{KIPRJMOD}}/models/{name}.step"(offset(xyz 0 0 0))(scale(xyz 1 1 1))(rotate(xyz 0 0 0)))')
+    else:
+        # Define a courtyard around the pads (one contiguous field for the grid).
+        x0=min(c[0] for c in coords);x1=max(c[0] for c in coords);y0=min(c[1] for c in coords);y1=max(c[1] for c in coords);m=1.85 if kind=='Mount' else .99
+        art.append(f'(fp_rect(start {form(x0-m)} {form(y0-m)})(end {form(x1+m)} {form(y1+m)})(stroke(width 0.05)(type default))(fill none)(layer "F.CrtYd"))')
+    f.write_text(f'''(footprint "{name}" (version 20241229)(generator "pcbnew")(layer "F.Cu")
+        (property "Reference" "REF**"(at 0 -2.6)(layer "F.SilkS"){effects(1,True)})
+        (property "Value" "{name}"(at 0 2.6)(layer "F.Fab"){effects(1,True)})
+        (attr {"board_only exclude_from_pos_files exclude_from_bom" if kind in ('Grid','Mount') else 'through_hole'})
+        {' '.join(art)} {' '.join(pads)})''');return name
+def board(model):
+    shield=model in ('prototype','blank')
+    title=('Shield-'+model.title()) if shield else 'Carrier-'+NAMES[model].replace(' ','-')
+    path=ROOT/'hardware'/title;fpdir=path/'GSG.pretty';fpdir.mkdir(parents=True,exist_ok=True)
+    path.joinpath('models').mkdir(exist_ok=True)
+    b=k.BOARD(); ids={};info=[];root=uid(title);nets={}
+    def silk(txt,x,y,size=.85,angle=0,layer=k.F_SilkS):
+        t=k.PCB_TEXT(b);t.SetText(txt);t.SetTextSize(vec(size,size));t.SetTextThickness(k.FromMM(.15));t.SetTextAngle(k.EDA_ANGLE(angle,k.DEGREES_T));t.SetPosition(vec(x,y));t.SetLayer(layer);b.Add(t)
+    def piece(ref,kind,n,xy,angle,chs=None,back=False,value=None):
+        name=make_mod(fpdir,kind,n)
+        fp=k.FootprintLoad(str(fpdir),name);fp.SetFPID(k.LIB_ID('GSG',name));fp.SetReference(ref);fp.SetValue(value or name);fp.Reference().SetVisible(False);fp.Value().SetVisible(False)
+        fp.SetPosition(vec(*xy))
+        b.Add(fp)
+        if back:fp.Flip(vec(*xy),k.FLIP_DIRECTION_LEFT_RIGHT)
+        fp.SetOrientationDegrees(angle)
+        if chs is not None:
+            fp.SetPath(k.KIID_PATH('/'+uid(title+'/'+ref)))
+            for p in fp.Pads():
+                ch=chs[int(p.GetNumber())-1]
+                if ch not in nets:
+                    net=k.NETINFO_ITEM(b,'/'+ch);b.Add(net);nets[ch]=net
+                p.SetNet(nets[ch])
+            info.append((ref,kind,n,chs,name,value or name))
+        return {int(p.GetNumber()):tuple(k.ToMM(q) for q in (p.GetPosition().x,p.GetPosition().y)) for p in fp.Pads() if p.GetNumber()}
+    def trace(ch,a,z,layer):
+        if vec(*a)==vec(*z):return
+        tr=k.PCB_TRACK(b);tr.SetStart(vec(*a));tr.SetEnd(vec(*z));tr.SetWidth(k.FromMM(.25));tr.SetLayer(layer);tr.SetNet(nets[ch]);b.Add(tr)
+    def via(ch,x,y):
+        v=k.PCB_VIA(b);v.SetPosition(vec(x,y));v.SetWidth(k.F_Cu,k.FromMM(.65));v.SetDrill(k.FromMM(.30));v.SetNet(nets[ch]);b.Add(v)
+    outline=SHIELD if shield else CARRIER
+    for a,z in zip(outline,outline[1:]+outline[:1]):
+        e=k.PCB_SHAPE();e.SetShape(k.SHAPE_T_SEGMENT);e.SetStart(vec(*a));e.SetEnd(vec(*z));e.SetWidth(k.FromMM(.05));e.SetLayer(k.Edge_Cuts);b.Add(e)
+    rows=contacts(model) if not shield else []
+    for idx,(bank,(n,x0,north)) in enumerate(BANKS.items(),1):
+        channels=[bank+str(i) for i in range(1,n+1)]
+        cs=channels if shield else [ch+'_'+next(r['signal'] for r in rows if r['channel']==ch) for ch in channels]
+        o=180 if north else 0;sy=30 if north else 80
+        if shield:
+            # Flip exchanges local X. KiCad resets the footprint angle in SetOrientationDegrees.
+            sx=piece('X'+str(idx),'Socket',n,(x0,sy),o,cs,True,value='SSW underside')
+            py=33.2 if north else 76.8
+            pp=piece('P'+str(idx),'Land',n,(x0,py),o,cs,value='Top solder pads')
+            for i,ch in enumerate(cs,1):
+                assert abs(sx[i][0]-lane(bank,i))<1e-4,(sx[i],bank,i)
+                trace(ch,sx[i],pp[i],k.F_Cu);silk(ch,lane(bank,i),35.4 if north else 74.6,.84)
+        else:
+            ty=8 if north else 102; jy=22 if north else 88
+            tp=piece('TB'+str(idx),'Terminal',n,(x0,ty),o,cs,value='MPT screw terminal')
+            jp=piece('J'+str(idx),'Male',n,(x0,jy),o,cs,value='Male jumper')
+            hp=piece('H'+str(idx),'Male',n,(x0,sy),o,cs,value='Shield male')
+            if bank in 'AB':
+                xx=7.38 if bank=='A' else 27.7
+                wp=piece('W'+str(idx),'Post',n,(xx,post(1)),90,cs,value='Nicla J1 solder posts' if bank=='A' else 'Nicla J2 solder posts')
+            else:wp=piece('W'+str(idx),'Wire',n,(x0,39 if north else 69),o,cs,value='Harness solder lands')
+            for i,ch in enumerate(cs,1):
+                xx=lane(bank,i);yy=post(i);assert all(abs(v[i][0]-xx)<1e-4 for v in [tp,jp,hp])
+                trace(ch,tp[i],jp[i],k.F_Cu);trace(ch,jp[i],hp[i],k.F_Cu)
+                if bank=='A':
+                    spine=.80+.70*(i-1);cy=79.8-.76*(i-1)
+                    trace(ch,wp[i],(spine,yy),k.F_Cu);via(ch,spine,yy)
+                    trace(ch,(spine,yy),(spine,cy),k.B_Cu);trace(ch,(spine,cy),(xx,cy),k.B_Cu)
+                    via(ch,xx,cy);trace(ch,(xx,cy),hp[i],k.F_Cu)
+                elif bank=='B':
+                    trace(ch,wp[i],(xx,yy),k.B_Cu);via(ch,xx,yy);trace(ch,(xx,yy),hp[i],k.F_Cu)
+                else:trace(ch,wp[i],hp[i],k.F_Cu)
+                sig=ch.split('_',1)[1]
+                silk(sig,xx,16 if north else 94,.84,90)
+                silk(bank+str(i),xx,25.8 if north else 84.4,.82)
+            if bank not in 'AB':silk('W'+str(idx)+' / '+bank, x0+(1 if not north else -1)*(n-1)*1.27,42 if north else 66,1.0)
+    if shield:
+        silk('GSG',65,80,1.1);silk(model.upper(),65,77.1,.9)
+        if model=='prototype':piece('G1','Grid',555,(51.28,37.22),0)
+    else:
+        module_model='Nicla-'+MODELS[model]
+        md=f'''(footprint "{module_model}"(version 20241229)(generator "pcbnew")(layer "F.Cu")(attr board_only exclude_from_pos_files exclude_from_bom)
+            (property "Reference" "MOD**"(at 0 0)(layer "F.SilkS"){effects(1,True)})
+            (property "Value" "{module_model}"(at 0 0)(layer "F.Fab"){effects(1,True)})
+            (model "${{KIPRJMOD}}/models/{module_model}.step"(offset(xyz 0 0 11))(scale(xyz 1 1 1))(rotate(xyz 0 0 0))))'''
+        (fpdir/(module_model+'.kicad_mod')).write_text(md)
+        f=k.FootprintLoad(str(fpdir),module_model);f.SetFPID(k.LIB_ID('GSG',module_model));f.SetReference('MOD1');f.SetPosition(vec(*MODULE));f.Reference().SetVisible(False);b.Add(f)
+        for j,xy in enumerate(HOLES):piece('M'+str(j+1),'Mount',1,xy,0)
+        silk('GREEN SHOE GARAGE',40.5,24,1.25);silk(NAMES[model].upper(),40,27,1.55)
+        silk('NICLA BENCH / A',38.4,31,1.0)
+        silk('J2.1',32,post(1),.85);silk('J2.9',32,post(9),.85)
+        silk('J1.1',5.5,68,.85);silk('I/O VOLTAGE: SEE PIN MAP',58,99,1)
+    k.SaveBoard(str(path/(title+'.kicad_pcb')),b)
+    # Logical design. All long parallel pin rows use explicitly named one-contact nets.
+    ns=sorted({x[2] for x in info});(path/'GSG.kicad_sym').write_text('(kicad_symbol_lib(version 20241209)(generator kicad_symbol_editor)\n'+'\n'.join(symdef(n,False) for n in ns)+')')
+    (path/'fp-lib-table').write_text('(fp_lib_table(version 7)(lib(name "GSG")(type "KiCad")(uri "${KIPRJMOD}/GSG.pretty")(options "")(descr "Project footprints")))\n')
+    (path/'sym-lib-table').write_text('(sym_lib_table(version 7)(lib(name "GSG")(type "KiCad")(uri "${KIPRJMOD}/GSG.kicad_sym")(options "")(descr "Passive interfaces")))\n')
+    sch=[f'(kicad_sch(version 20250114)(generator eeschema)(uuid {root})(paper "A3")(title_block(title "{title}")(rev "A")(company "Green Shoe Garage"))(lib_symbols '+''.join(symdef(n,True) for n in ns)+')']
+    def annotation(txt,x,y,size):return f'(text "{txt}"(at {x} {y} 0)(effects(font(size {size} {size}))(justify left))(uuid {uid(title+txt)}))'
+    sch.append(annotation('GREEN SHOE GARAGE  /  '+title,18,18,3.8));sch.append(annotation('Independent physical contacts. Read the model pin map before applying power.',18,26,1.6))
+    for ref,kind,n,cs,foot,value in info:
+        group=int(re.search(r'\d+',ref).group());role=re.match(r'[A-Z]+',ref).group()
+        x=25.4+({'W':0,'J':1,'TB':2,'H':3,'X':0,'P':1}[role])*88.9
+        y=43.18+(group-1)*41.91
+        props=''.join(f'(property "{p}" "{v}" (at {form(x)} {form(y+off)} 0){effects(1.22,hidden)})' for p,v,off,hidden in [('Reference',ref,-5.08,False),('Value',value,-2.54,False),('Footprint','GSG:'+foot,0,True)])
+        pins=''.join(f'(pin "{i+1}"(uuid {uid(title+ref+str(i))}))' for i in range(n))
+        sch.append(f'(symbol(lib_id "GSG:Row{n}")(at {form(x)} {form(y)} 0)(unit 1)(in_bom yes)(on_board yes)(dnp no)(uuid {uid(title+"/"+ref)}){props}{pins}(instances(project "{title}"(path "/{root}"(reference "{ref}")(unit 1)))))')
+        for i,ch in enumerate(cs):
+            yy=form(y+i*2.54);x1=form(x+5.08);x2=form(x+12.7)
+            sch.append(f'(wire(pts(xy {x1} {yy})(xy {x2} {yy}))(stroke(width 0)(type default))(uuid {uid(title+ref+ch+"wire")}))')
+            sch.append(f'(label "{ch}"(at {x2} {yy} 0)(effects(font(size 1.30 1.30))(justify left bottom))(uuid {uid(title+ref+ch+"label")}))')
+    sch.append('(sheet_instances(path "/"(page "1"))))');(path/(title+'.kicad_sch')).write_text('\n'.join(sch))
+    pro=json.loads(Path('/usr/share/kicad/template/kicad.kicad_pro').read_text());pro['meta']['filename']=title+'.kicad_pro';pro['sheets']=[[root,'Root']]
+    pro['board']['design_settings']['rules'].update(min_clearance=.18,min_track_width=.25,min_through_hole_diameter=.3,min_via_annular_width=.15,min_copper_edge_clearance=.45,min_hole_to_hole=.25,min_text_height=.8,min_text_thickness=.12,min_silk_clearance=.1)
+    (path/(title+'.kicad_pro')).write_text(json.dumps(pro,indent=2))
+    bom=[]
+    for ref,kind,n,cs,foot,value in info:
+        mpn={'Male':f'TSW-1{n:02}-07-G-S','Socket':f'SSW-1{n:02}-01-G-S','Terminal':{8:'1725711',9:'1725724',10:'1725737',12:'1725753'}[n],'Post':'8021','Wire':'integral plated hole','Land':'integral plated hole'}[kind]
+        bom.append(dict(ref=ref,qty=n if kind=='Post' else 1,part=mpn,manufacturer='Samtec' if kind in ('Socket','Male') else ('Phoenix Contact' if kind=='Terminal' else ('Belden' if kind=='Post' else '')),description=value,side='bottom' if kind=='Socket' else 'top',footprint=foot))
+    if not shield:bom.append(dict(ref='MOD1',qty=1,part=MODELS[model],manufacturer='Arduino',description='Nicla '+NAMES[model],side='top',footprint='Permanent J1 and J2 solder posts'))
+    csvout(path/'BOM.csv',bom)
+    print(title,flush=True)
+if __name__=='__main__':
+    for model in sys.argv[1:] or [*MODELS,'prototype','blank']:board(model)

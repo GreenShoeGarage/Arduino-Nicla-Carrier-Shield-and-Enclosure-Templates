@@ -1,0 +1,16 @@
+sense-env	https://docs.arduino.cc/resources/datasheets/ABX00089-datasheet.pdf
+vision	https://docs.arduino.cc/resources/datasheets/ABX00051-datasheet.pdf
+sense-me	https://docs.arduino.cc/resources/datasheets/ABX00050-datasheet.pdf
+voice	https://docs.arduino.cc/resources/datasheets/ABX00061-datasheet.pdf
+vision	https://docs.arduino.cc/resources/models/ABX00051-step.zip
+sense-me	https://docs.arduino.cc/resources/models/ABX00050-step.zip
+sense-env	https://docs.arduino.cc/resources/models/ABX00089-step.zip
+voice	https://docs.arduino.cc/resources/models/ABX00061-step.zip
+vision	https://docs.arduino.cc/resources/pinouts/ABX00051-full-pinout.pdf
+sense-env	https://docs.arduino.cc/resources/pinouts/ABX00089-full-pinout.pdf
+voice	https://docs.arduino.cc/resources/pinouts/ABX00061-full-pinout.pdf
+sense-me	https://docs.arduino.cc/resources/pinouts/ABX00050-full-pinout.pdf
+sense-env	https://docs.arduino.cc/resources/schematics/ABX00089-schematics.pdf
+vision	https://docs.arduino.cc/resources/schematics/ABX00051-schematics.pdf
+sense-me	https://docs.arduino.cc/resources/schematics/ABX00050-schematics.pdf
+voice	https://docs.arduino.cc/resources/schematics/ABX00061-schematics.pdf

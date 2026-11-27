@@ -1,0 +1,15 @@
+{
+  "blank_mm_top_view": [
+    50.5,
+    36.4046,
+    143.5,
+    73.5953
+  ],
+  "size_mm": [
+    93.0,
+    37.1907
+  ],
+  "grid_holes": 555,
+  "edge_margin_mm": 0.5,
+  "feature_margin_mm": 0.25
+}

@@ -1,0 +1,30 @@
+{
+  "Base": {
+    "triangles": 7776,
+    "dimensions_mm": [
+      169.0,
+      130.0,
+      24.0
+    ],
+    "watertight": true,
+    "consistent_winding": true,
+    "shells": 1,
+    "solid_step_valid": true,
+    "mesh_volume_mm3": 21913.934,
+    "step_volume_mm3": 21917.201
+  },
+  "Open-Bezel": {
+    "triangles": 1888,
+    "dimensions_mm": [
+      169.0,
+      130.0,
+      3.2
+    ],
+    "watertight": true,
+    "consistent_winding": true,
+    "shells": 1,
+    "solid_step_valid": true,
+    "mesh_volume_mm3": 14366.511,
+    "step_volume_mm3": 14366.45
+  }
+}

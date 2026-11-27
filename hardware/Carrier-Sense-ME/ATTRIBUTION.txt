@@ -1,0 +1,2 @@
+Arduino supplies the unmodified Nicla module STEP for the model named in this project. Manufacturer sources are listed in the repository source manifest.
+The Phoenix MPT footprints and STEP solids are derived from KiCad library files. Footprint names, model paths and silk handling were adapted for this board. See the enclosed KiCad license and the original model headers.

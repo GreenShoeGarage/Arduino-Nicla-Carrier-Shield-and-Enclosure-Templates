@@ -1,0 +1,9 @@
+{
+  "project": "Shield-Blank",
+  "archive_sha256": "a58ccbf06730abe1eade199fbe4b00e97b8d01417881da88e601dd51cbdbb962",
+  "archive_members": 19,
+  "project_content": "All packaged member bytes match editable source and all referenced PCB model files exist",
+  "erc": "PASS",
+  "drc_and_schematic_parity": "PASS",
+  "unconnected_pads": 0
+}

@@ -1,0 +1,682 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<export version="E">
+  <design>
+    <source>/tmp/tmp1u909etv/Carrier-Sense-Env.kicad_sch</source>
+    <date>2026-11-26T22:21:52-0500</date>
+    <tool>Eeschema 9.0.2+dfsg-1</tool>
+    <sheet number="1" name="/" tstamps="/">
+      <title_block>
+        <title>Carrier-Sense-Env</title>
+        <company>Green Shoe Garage</company>
+        <rev>A</rev>
+        <date/>
+        <source>Carrier-Sense-Env.kicad_sch</source>
+        <comment number="1" value=""/>
+        <comment number="2" value=""/>
+        <comment number="3" value=""/>
+        <comment number="4" value=""/>
+        <comment number="5" value=""/>
+        <comment number="6" value=""/>
+        <comment number="7" value=""/>
+        <comment number="8" value=""/>
+        <comment number="9" value=""/>
+      </title_block>
+    </sheet>
+  </design>
+  <components>
+    <comp ref="H1">
+      <value>Shield male</value>
+      <footprint>GSG:Male_08</footprint>
+      <fields>
+        <field name="Footprint">GSG:Male_08</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="GSG" part="Row8" description=""/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="Carrier-Sense-Env.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>672dba3c-9ea3-52b8-9597-0c87930150c1</tstamps>
+    </comp>
+    <comp ref="H2">
+      <value>Shield male</value>
+      <footprint>GSG:Male_09</footprint>
+      <fields>
+        <field name="Footprint">GSG:Male_09</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="GSG" part="Row9" description=""/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="Carrier-Sense-Env.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>49ec895a-c23f-56e6-a2a5-f7830817ac12</tstamps>
+    </comp>
+    <comp ref="H3">
+      <value>Shield male</value>
+      <footprint>GSG:Male_08</footprint>
+      <fields>
+        <field name="Footprint">GSG:Male_08</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="GSG" part="Row8" description=""/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="Carrier-Sense-Env.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>71c45775-6467-5c5d-86e8-0078b7ae33fb</tstamps>
+    </comp>
+    <comp ref="H4">
+      <value>Shield male</value>
+      <footprint>GSG:Male_10</footprint>
+      <fields>
+        <field name="Footprint">GSG:Male_10</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="GSG" part="Row10" description=""/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="Carrier-Sense-Env.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>2cc39bf5-725c-5e8c-9429-92a4c3d7ca54</tstamps>
+    </comp>
+    <comp ref="H5">
+      <value>Shield male</value>
+      <footprint>GSG:Male_12</footprint>
+      <fields>
+        <field name="Footprint">GSG:Male_12</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="GSG" part="Row12" description=""/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="Carrier-Sense-Env.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>e9dae1ff-e0ec-590f-a077-2ce4f58c3097</tstamps>
+    </comp>
+    <comp ref="J1">
+      <value>Male jumper</value>
+      <footprint>GSG:Male_08</footprint>
+      <fields>
+        <field name="Footprint">GSG:Male_08</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="GSG" part="Row8" description=""/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="Carrier-Sense-Env.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>ba9dc4f8-cb82-5f75-a355-6956fdb88ef0</tstamps>
+    </comp>
+    <comp ref="J2">
+      <value>Male jumper</value>
+      <footprint>GSG:Male_09</footprint>
+      <fields>
+        <field name="Footprint">GSG:Male_09</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="GSG" part="Row9" description=""/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="Carrier-Sense-Env.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>17e44ed2-7c87-50ea-ad01-44ef6d0b2fc1</tstamps>
+    </comp>
+    <comp ref="J3">
+      <value>Male jumper</value>
+      <footprint>GSG:Male_08</footprint>
+      <fields>
+        <field name="Footprint">GSG:Male_08</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="GSG" part="Row8" description=""/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="Carrier-Sense-Env.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>2bdcb5b4-0e41-523e-9664-2c216e057461</tstamps>
+    </comp>
+    <comp ref="J4">
+      <value>Male jumper</value>
+      <footprint>GSG:Male_10</footprint>
+      <fields>
+        <field name="Footprint">GSG:Male_10</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="GSG" part="Row10" description=""/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="Carrier-Sense-Env.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>df587ef6-a5b3-5f14-afd6-9b4f85be5798</tstamps>
+    </comp>
+    <comp ref="J5">
+      <value>Male jumper</value>
+      <footprint>GSG:Male_12</footprint>
+      <fields>
+        <field name="Footprint">GSG:Male_12</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="GSG" part="Row12" description=""/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="Carrier-Sense-Env.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>60a4b9b0-896a-5b6c-a132-2ced21fc5d7f</tstamps>
+    </comp>
+    <comp ref="TB1">
+      <value>MPT screw terminal</value>
+      <footprint>GSG:Terminal_08</footprint>
+      <fields>
+        <field name="Footprint">GSG:Terminal_08</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="GSG" part="Row8" description=""/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="Carrier-Sense-Env.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>c61998db-c3a4-5292-a3f0-cf584e0a0abc</tstamps>
+    </comp>
+    <comp ref="TB2">
+      <value>MPT screw terminal</value>
+      <footprint>GSG:Terminal_09</footprint>
+      <fields>
+        <field name="Footprint">GSG:Terminal_09</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="GSG" part="Row9" description=""/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="Carrier-Sense-Env.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>e2936ab4-525c-5c49-bba6-a992d680f7f8</tstamps>
+    </comp>
+    <comp ref="TB3">
+      <value>MPT screw terminal</value>
+      <footprint>GSG:Terminal_08</footprint>
+      <fields>
+        <field name="Footprint">GSG:Terminal_08</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="GSG" part="Row8" description=""/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="Carrier-Sense-Env.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>c01b5c08-dad2-5dd4-a021-e85578cf6543</tstamps>
+    </comp>
+    <comp ref="TB4">
+      <value>MPT screw terminal</value>
+      <footprint>GSG:Terminal_10</footprint>
+      <fields>
+        <field name="Footprint">GSG:Terminal_10</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="GSG" part="Row10" description=""/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="Carrier-Sense-Env.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>ebcbc449-0ce6-5697-b38b-6495feeffd35</tstamps>
+    </comp>
+    <comp ref="TB5">
+      <value>MPT screw terminal</value>
+      <footprint>GSG:Terminal_12</footprint>
+      <fields>
+        <field name="Footprint">GSG:Terminal_12</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="GSG" part="Row12" description=""/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="Carrier-Sense-Env.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>51b07d7e-7e9e-532b-824d-21f019c7f124</tstamps>
+    </comp>
+    <comp ref="W1">
+      <value>Nicla J1 solder posts</value>
+      <footprint>GSG:Post_08</footprint>
+      <fields>
+        <field name="Footprint">GSG:Post_08</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="GSG" part="Row8" description=""/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="Carrier-Sense-Env.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>bdca772c-62c0-5620-bdb2-c6b369bf6eb5</tstamps>
+    </comp>
+    <comp ref="W2">
+      <value>Nicla J2 solder posts</value>
+      <footprint>GSG:Post_09</footprint>
+      <fields>
+        <field name="Footprint">GSG:Post_09</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="GSG" part="Row9" description=""/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="Carrier-Sense-Env.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>952ac609-b078-5b85-b7c7-89e1db989e03</tstamps>
+    </comp>
+    <comp ref="W3">
+      <value>Harness solder lands</value>
+      <footprint>GSG:Wire_08</footprint>
+      <fields>
+        <field name="Footprint">GSG:Wire_08</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="GSG" part="Row8" description=""/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="Carrier-Sense-Env.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>1f08b773-e251-50c9-9067-8e545fc0b95e</tstamps>
+    </comp>
+    <comp ref="W4">
+      <value>Harness solder lands</value>
+      <footprint>GSG:Wire_10</footprint>
+      <fields>
+        <field name="Footprint">GSG:Wire_10</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="GSG" part="Row10" description=""/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="Carrier-Sense-Env.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>0fd20660-229b-593f-a7c1-aec99038d6c4</tstamps>
+    </comp>
+    <comp ref="W5">
+      <value>Harness solder lands</value>
+      <footprint>GSG:Wire_12</footprint>
+      <fields>
+        <field name="Footprint">GSG:Wire_12</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="GSG" part="Row12" description=""/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="Carrier-Sense-Env.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>b16ed385-f54e-5c54-86a4-fa9bb44a32ad</tstamps>
+    </comp>
+  </components>
+  <libparts>
+    <libpart lib="GSG" part="Row10">
+      <fields>
+        <field name="Reference">J</field>
+        <field name="Value">Row10</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+        <pin num="3" name="" type="passive"/>
+        <pin num="4" name="" type="passive"/>
+        <pin num="5" name="" type="passive"/>
+        <pin num="6" name="" type="passive"/>
+        <pin num="7" name="" type="passive"/>
+        <pin num="8" name="" type="passive"/>
+        <pin num="9" name="" type="passive"/>
+        <pin num="10" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="GSG" part="Row12">
+      <fields>
+        <field name="Reference">J</field>
+        <field name="Value">Row12</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+        <pin num="3" name="" type="passive"/>
+        <pin num="4" name="" type="passive"/>
+        <pin num="5" name="" type="passive"/>
+        <pin num="6" name="" type="passive"/>
+        <pin num="7" name="" type="passive"/>
+        <pin num="8" name="" type="passive"/>
+        <pin num="9" name="" type="passive"/>
+        <pin num="10" name="" type="passive"/>
+        <pin num="11" name="" type="passive"/>
+        <pin num="12" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="GSG" part="Row8">
+      <fields>
+        <field name="Reference">J</field>
+        <field name="Value">Row8</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+        <pin num="3" name="" type="passive"/>
+        <pin num="4" name="" type="passive"/>
+        <pin num="5" name="" type="passive"/>
+        <pin num="6" name="" type="passive"/>
+        <pin num="7" name="" type="passive"/>
+        <pin num="8" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="GSG" part="Row9">
+      <fields>
+        <field name="Reference">J</field>
+        <field name="Value">Row9</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+        <pin num="3" name="" type="passive"/>
+        <pin num="4" name="" type="passive"/>
+        <pin num="5" name="" type="passive"/>
+        <pin num="6" name="" type="passive"/>
+        <pin num="7" name="" type="passive"/>
+        <pin num="8" name="" type="passive"/>
+        <pin num="9" name="" type="passive"/>
+      </pins>
+    </libpart>
+  </libparts>
+  <libraries>
+    <library logical="GSG">
+      <uri>/tmp/tmp1u909etv/GSG.kicad_sym</uri>
+    </library>
+  </libraries>
+  <nets>
+    <net code="1" name="/A1_P201" class="Default">
+      <node ref="H1" pin="1" pintype="passive"/>
+      <node ref="J1" pin="1" pintype="passive"/>
+      <node ref="TB1" pin="1" pintype="passive"/>
+      <node ref="W1" pin="1" pintype="passive"/>
+    </net>
+    <net code="2" name="/A2_P012" class="Default">
+      <node ref="H1" pin="2" pintype="passive"/>
+      <node ref="J1" pin="2" pintype="passive"/>
+      <node ref="TB1" pin="2" pintype="passive"/>
+      <node ref="W1" pin="2" pintype="passive"/>
+    </net>
+    <net code="3" name="/A3_P103" class="Default">
+      <node ref="H1" pin="3" pintype="passive"/>
+      <node ref="J1" pin="3" pintype="passive"/>
+      <node ref="TB1" pin="3" pintype="passive"/>
+      <node ref="W1" pin="3" pintype="passive"/>
+    </net>
+    <net code="4" name="/A4_P101" class="Default">
+      <node ref="H1" pin="4" pintype="passive"/>
+      <node ref="J1" pin="4" pintype="passive"/>
+      <node ref="TB1" pin="4" pintype="passive"/>
+      <node ref="W1" pin="4" pintype="passive"/>
+    </net>
+    <net code="5" name="/A5_P100" class="Default">
+      <node ref="H1" pin="5" pintype="passive"/>
+      <node ref="J1" pin="5" pintype="passive"/>
+      <node ref="TB1" pin="5" pintype="passive"/>
+      <node ref="W1" pin="5" pintype="passive"/>
+    </net>
+    <net code="6" name="/A6_P102" class="Default">
+      <node ref="H1" pin="6" pintype="passive"/>
+      <node ref="J1" pin="6" pintype="passive"/>
+      <node ref="TB1" pin="6" pintype="passive"/>
+      <node ref="W1" pin="6" pintype="passive"/>
+    </net>
+    <net code="7" name="/A7_P013" class="Default">
+      <node ref="H1" pin="7" pintype="passive"/>
+      <node ref="J1" pin="7" pintype="passive"/>
+      <node ref="TB1" pin="7" pintype="passive"/>
+      <node ref="W1" pin="7" pintype="passive"/>
+    </net>
+    <net code="8" name="/A8_P014" class="Default">
+      <node ref="H1" pin="8" pintype="passive"/>
+      <node ref="J1" pin="8" pintype="passive"/>
+      <node ref="TB1" pin="8" pintype="passive"/>
+      <node ref="W1" pin="8" pintype="passive"/>
+    </net>
+    <net code="9" name="/B1_P101" class="Default">
+      <node ref="H2" pin="1" pintype="passive"/>
+      <node ref="J2" pin="1" pintype="passive"/>
+      <node ref="TB2" pin="1" pintype="passive"/>
+      <node ref="W2" pin="1" pintype="passive"/>
+    </net>
+    <net code="10" name="/B2_P100" class="Default">
+      <node ref="H2" pin="2" pintype="passive"/>
+      <node ref="J2" pin="2" pintype="passive"/>
+      <node ref="TB2" pin="2" pintype="passive"/>
+      <node ref="W2" pin="2" pintype="passive"/>
+    </net>
+    <net code="11" name="/B3_P109-TX" class="Default">
+      <node ref="H2" pin="3" pintype="passive"/>
+      <node ref="J2" pin="3" pintype="passive"/>
+      <node ref="TB2" pin="3" pintype="passive"/>
+      <node ref="W2" pin="3" pintype="passive"/>
+    </net>
+    <net code="12" name="/B4_P110-RX" class="Default">
+      <node ref="H2" pin="4" pintype="passive"/>
+      <node ref="J2" pin="4" pintype="passive"/>
+      <node ref="TB2" pin="4" pintype="passive"/>
+      <node ref="W2" pin="4" pintype="passive"/>
+    </net>
+    <net code="13" name="/B5_RST_EXT" class="Default">
+      <node ref="H2" pin="5" pintype="passive"/>
+      <node ref="J2" pin="5" pintype="passive"/>
+      <node ref="TB2" pin="5" pintype="passive"/>
+      <node ref="W2" pin="5" pintype="passive"/>
+    </net>
+    <net code="14" name="/B6_GND" class="Default">
+      <node ref="H2" pin="6" pintype="passive"/>
+      <node ref="J2" pin="6" pintype="passive"/>
+      <node ref="TB2" pin="6" pintype="passive"/>
+      <node ref="W2" pin="6" pintype="passive"/>
+    </net>
+    <net code="15" name="/B7_VCC3V3" class="Default">
+      <node ref="H2" pin="7" pintype="passive"/>
+      <node ref="J2" pin="7" pintype="passive"/>
+      <node ref="TB2" pin="7" pintype="passive"/>
+      <node ref="W2" pin="7" pintype="passive"/>
+    </net>
+    <net code="16" name="/B8_NC" class="Default">
+      <node ref="H2" pin="8" pintype="passive"/>
+      <node ref="J2" pin="8" pintype="passive"/>
+      <node ref="TB2" pin="8" pintype="passive"/>
+      <node ref="W2" pin="8" pintype="passive"/>
+    </net>
+    <net code="17" name="/B9_IN" class="Default">
+      <node ref="H2" pin="9" pintype="passive"/>
+      <node ref="J2" pin="9" pintype="passive"/>
+      <node ref="TB2" pin="9" pintype="passive"/>
+      <node ref="W2" pin="9" pintype="passive"/>
+    </net>
+    <net code="18" name="/C1_NC" class="Default">
+      <node ref="H3" pin="1" pintype="passive"/>
+      <node ref="J3" pin="1" pintype="passive"/>
+      <node ref="TB3" pin="1" pintype="passive"/>
+      <node ref="W3" pin="1" pintype="passive"/>
+    </net>
+    <net code="19" name="/C2_NC" class="Default">
+      <node ref="H3" pin="2" pintype="passive"/>
+      <node ref="J3" pin="2" pintype="passive"/>
+      <node ref="TB3" pin="2" pintype="passive"/>
+      <node ref="W3" pin="2" pintype="passive"/>
+    </net>
+    <net code="20" name="/C3_P108-SWDIO" class="Default">
+      <node ref="H3" pin="3" pintype="passive"/>
+      <node ref="J3" pin="3" pintype="passive"/>
+      <node ref="TB3" pin="3" pintype="passive"/>
+      <node ref="W3" pin="3" pintype="passive"/>
+    </net>
+    <net code="21" name="/C4_P300-CLK" class="Default">
+      <node ref="H3" pin="4" pintype="passive"/>
+      <node ref="J3" pin="4" pintype="passive"/>
+      <node ref="TB3" pin="4" pintype="passive"/>
+      <node ref="W3" pin="4" pintype="passive"/>
+    </net>
+    <net code="22" name="/C5_RESET" class="Default">
+      <node ref="H3" pin="5" pintype="passive"/>
+      <node ref="J3" pin="5" pintype="passive"/>
+      <node ref="TB3" pin="5" pintype="passive"/>
+      <node ref="W3" pin="5" pintype="passive"/>
+    </net>
+    <net code="23" name="/C6_NC" class="Default">
+      <node ref="H3" pin="6" pintype="passive"/>
+      <node ref="J3" pin="6" pintype="passive"/>
+      <node ref="TB3" pin="6" pintype="passive"/>
+      <node ref="W3" pin="6" pintype="passive"/>
+    </net>
+    <net code="24" name="/C7_NC" class="Default">
+      <node ref="H3" pin="7" pintype="passive"/>
+      <node ref="J3" pin="7" pintype="passive"/>
+      <node ref="TB3" pin="7" pintype="passive"/>
+      <node ref="W3" pin="7" pintype="passive"/>
+    </net>
+    <net code="25" name="/C8_NC" class="Default">
+      <node ref="H3" pin="8" pintype="passive"/>
+      <node ref="J3" pin="8" pintype="passive"/>
+      <node ref="TB3" pin="8" pintype="passive"/>
+      <node ref="W3" pin="8" pintype="passive"/>
+    </net>
+    <net code="26" name="/D1_SPARE" class="Default">
+      <node ref="H4" pin="1" pintype="passive"/>
+      <node ref="J4" pin="1" pintype="passive"/>
+      <node ref="TB4" pin="1" pintype="passive"/>
+      <node ref="W4" pin="1" pintype="passive"/>
+    </net>
+    <net code="27" name="/D2_SPARE" class="Default">
+      <node ref="H4" pin="2" pintype="passive"/>
+      <node ref="J4" pin="2" pintype="passive"/>
+      <node ref="TB4" pin="2" pintype="passive"/>
+      <node ref="W4" pin="2" pintype="passive"/>
+    </net>
+    <net code="28" name="/D3_SPARE" class="Default">
+      <node ref="H4" pin="3" pintype="passive"/>
+      <node ref="J4" pin="3" pintype="passive"/>
+      <node ref="TB4" pin="3" pintype="passive"/>
+      <node ref="W4" pin="3" pintype="passive"/>
+    </net>
+    <net code="29" name="/D4_SPARE" class="Default">
+      <node ref="H4" pin="4" pintype="passive"/>
+      <node ref="J4" pin="4" pintype="passive"/>
+      <node ref="TB4" pin="4" pintype="passive"/>
+      <node ref="W4" pin="4" pintype="passive"/>
+    </net>
+    <net code="30" name="/D5_SPARE" class="Default">
+      <node ref="H4" pin="5" pintype="passive"/>
+      <node ref="J4" pin="5" pintype="passive"/>
+      <node ref="TB4" pin="5" pintype="passive"/>
+      <node ref="W4" pin="5" pintype="passive"/>
+    </net>
+    <net code="31" name="/D6_VESLOV" class="Default">
+      <node ref="H4" pin="6" pintype="passive"/>
+      <node ref="J4" pin="6" pintype="passive"/>
+      <node ref="TB4" pin="6" pintype="passive"/>
+      <node ref="W4" pin="6" pintype="passive"/>
+    </net>
+    <net code="32" name="/D7_P112" class="Default">
+      <node ref="H4" pin="7" pintype="passive"/>
+      <node ref="J4" pin="7" pintype="passive"/>
+      <node ref="TB4" pin="7" pintype="passive"/>
+      <node ref="W4" pin="7" pintype="passive"/>
+    </net>
+    <net code="33" name="/D8_P100" class="Default">
+      <node ref="H4" pin="8" pintype="passive"/>
+      <node ref="J4" pin="8" pintype="passive"/>
+      <node ref="TB4" pin="8" pintype="passive"/>
+      <node ref="W4" pin="8" pintype="passive"/>
+    </net>
+    <net code="34" name="/D9_P101" class="Default">
+      <node ref="H4" pin="9" pintype="passive"/>
+      <node ref="J4" pin="9" pintype="passive"/>
+      <node ref="TB4" pin="9" pintype="passive"/>
+      <node ref="W4" pin="9" pintype="passive"/>
+    </net>
+    <net code="35" name="/D10_GND" class="Default">
+      <node ref="H4" pin="10" pintype="passive"/>
+      <node ref="J4" pin="10" pintype="passive"/>
+      <node ref="TB4" pin="10" pintype="passive"/>
+      <node ref="W4" pin="10" pintype="passive"/>
+    </net>
+    <net code="36" name="/E1_P103" class="Default">
+      <node ref="H5" pin="1" pintype="passive"/>
+      <node ref="J5" pin="1" pintype="passive"/>
+      <node ref="TB5" pin="1" pintype="passive"/>
+      <node ref="W5" pin="1" pintype="passive"/>
+    </net>
+    <net code="37" name="/E2_RST_EXT" class="Default">
+      <node ref="H5" pin="2" pintype="passive"/>
+      <node ref="J5" pin="2" pintype="passive"/>
+      <node ref="TB5" pin="2" pintype="passive"/>
+      <node ref="W5" pin="2" pintype="passive"/>
+    </net>
+    <net code="38" name="/E3_P100" class="Default">
+      <node ref="H5" pin="3" pintype="passive"/>
+      <node ref="J5" pin="3" pintype="passive"/>
+      <node ref="TB5" pin="3" pintype="passive"/>
+      <node ref="W5" pin="3" pintype="passive"/>
+    </net>
+    <net code="39" name="/E4_P101" class="Default">
+      <node ref="H5" pin="4" pintype="passive"/>
+      <node ref="J5" pin="4" pintype="passive"/>
+      <node ref="TB5" pin="4" pintype="passive"/>
+      <node ref="W5" pin="4" pintype="passive"/>
+    </net>
+    <net code="40" name="/E5_GND" class="Default">
+      <node ref="H5" pin="5" pintype="passive"/>
+      <node ref="J5" pin="5" pintype="passive"/>
+      <node ref="TB5" pin="5" pintype="passive"/>
+      <node ref="W5" pin="5" pintype="passive"/>
+    </net>
+    <net code="41" name="/E6_VCC3V3" class="Default">
+      <node ref="H5" pin="6" pintype="passive"/>
+      <node ref="J5" pin="6" pintype="passive"/>
+      <node ref="TB5" pin="6" pintype="passive"/>
+      <node ref="W5" pin="6" pintype="passive"/>
+    </net>
+    <net code="42" name="/E7_P914" class="Default">
+      <node ref="H5" pin="7" pintype="passive"/>
+      <node ref="J5" pin="7" pintype="passive"/>
+      <node ref="TB5" pin="7" pintype="passive"/>
+      <node ref="W5" pin="7" pintype="passive"/>
+    </net>
+    <net code="43" name="/E8_P012" class="Default">
+      <node ref="H5" pin="8" pintype="passive"/>
+      <node ref="J5" pin="8" pintype="passive"/>
+      <node ref="TB5" pin="8" pintype="passive"/>
+      <node ref="W5" pin="8" pintype="passive"/>
+    </net>
+    <net code="44" name="/E9_P013" class="Default">
+      <node ref="H5" pin="9" pintype="passive"/>
+      <node ref="J5" pin="9" pintype="passive"/>
+      <node ref="TB5" pin="9" pintype="passive"/>
+      <node ref="W5" pin="9" pintype="passive"/>
+    </net>
+    <net code="45" name="/E10_P201" class="Default">
+      <node ref="H5" pin="10" pintype="passive"/>
+      <node ref="J5" pin="10" pintype="passive"/>
+      <node ref="TB5" pin="10" pintype="passive"/>
+      <node ref="W5" pin="10" pintype="passive"/>
+    </net>
+    <net code="46" name="/E11_GND" class="Default">
+      <node ref="H5" pin="11" pintype="passive"/>
+      <node ref="J5" pin="11" pintype="passive"/>
+      <node ref="TB5" pin="11" pintype="passive"/>
+      <node ref="W5" pin="11" pintype="passive"/>
+    </net>
+    <net code="47" name="/E12_VCC3V3" class="Default">
+      <node ref="H5" pin="12" pintype="passive"/>
+      <node ref="J5" pin="12" pintype="passive"/>
+      <node ref="TB5" pin="12" pintype="passive"/>
+      <node ref="W5" pin="12" pintype="passive"/>
+    </net>
+  </nets>
+</export>

@@ -1,0 +1,21 @@
+applies_to,quantity_per_stack,manufacturer_or_supplier,order_number_or_design,description
+Sense ME,1,Arduino,ABX00050,Select the matching Nicla and carrier PCB.
+Vision,1,Arduino,ABX00051,Select the matching Nicla and carrier PCB.
+Voice,1,Arduino,ABX00061,Select the matching Nicla and carrier PCB.
+Sense Env,1,Arduino,ABX00089,Select the matching Nicla and carrier PCB.
+All,1,Green Shoe Garage,Rev A carrier PCB,Select exact model. Board BOM specifies all purchased header and terminal line items.
+All,1,Green Shoe Garage,Rev A Shield-Prototype or Shield-Blank,Choose one. Board BOM specifies all five underside female headers.
+All,17 cut pieces,Belden,8021,22 AWG uninsulated tinned copper. Cut 14.2 mm per post. W1/W2 items in carrier BOM are the same material.
+All,As routed,Jonard Tools,R30W-0100,"30 AWG insulated solid wire for castellated fins, battery pads, auxiliary test pads and PMOD according to pin map."
+All,1,JST,SHR-05V-S-B,"ESLOV J5 cable housing, five positions, 1.00 mm pitch."
+All,5,JST,ASSHSSH28K152,SH double-ended 28 AWG 152 mm lead. Cut one terminal off each lead for W4 solder termination.
+Sense ME / Vision / Voice,1,JST,ACHR-03V-S,"Battery socket J4 cable housing, three positions, 1.20 mm pitch."
+Sense ME / Vision / Voice,3,JST,ASACHSACH28W152,ACH double-ended 28 AWG 152 mm lead. Remove one crimp per lead. Use one lead per socket position.
+Sense Env,Optional 1,Samtec,TSM-106-01-L-DH-TR,Right-angle 2 x 6 PMOD header listed by Arduino. Direct-land harness is the verified configuration. Gauge selected right-angle plug if populated.
+All,4,McMaster-Carr,91290A115,"M3 x 10 mm alloy steel socket-head cap screw, carrier to base."
+All,4,McMaster-Carr,91290A113,"M3 x 8 mm alloy steel socket-head cap screw, bezel to posts."
+All,8,McMaster-Carr,90592A085,"M3 x 0.5 hex nut, standard 5.5 mm across flats and 2.4 mm thick. Verify size before substituting."
+All,As required,3M,5413,Optional polyimide tape for insulated lead retention under the carrier. Keep sensor and RF areas clear.
+All,About 36 g printed plus purge,Generic PETG,,"Unfilled PETG, 1.75 mm. One base and one bezel. See assembly guide for process."
+Sense ME / Vision / Voice,Bench accessory,Owner supplied,,Micro-B data cable. Check mould width and height against the specified simultaneous plug envelopes.
+Vision,1 supplied with module,Arduino,ABX00051 antenna accessory,Use native U.FL and place radiator outside frame. No RF extension on the carrier.

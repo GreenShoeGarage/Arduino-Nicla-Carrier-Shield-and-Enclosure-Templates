@@ -1,0 +1,154 @@
+{
+  "checker_version": 2,
+  "counts": {
+    "copper_layer_files": 2,
+    "drill_coordinate_records": 649,
+    "drill_files": 1,
+    "errors": 0,
+    "files": 8,
+    "gerber_files": 7,
+    "warnings": 0
+  },
+  "declared_hole_free": false,
+  "errors": [],
+  "fabrication_profile": "oshpark",
+  "files": [
+    {
+      "aperture_definition_count": 4,
+      "bytes": 19164,
+      "coordinate_command_count": 649,
+      "coordinate_format": {
+        "x": "46",
+        "y": "46",
+        "zero_omission": "L"
+      },
+      "file_function": "Copper,L2,Bot",
+      "kind": "gerber",
+      "name": "Shield-Prototype-B_Cu.gbl",
+      "role": "B.Cu",
+      "sha256": "06b22de8c90b08f077891e29480263a7f34ed2c1aaa6656995830a67cb651cb2",
+      "units": "mm"
+    },
+    {
+      "aperture_definition_count": 4,
+      "bytes": 16747,
+      "coordinate_command_count": 649,
+      "coordinate_format": {
+        "x": "46",
+        "y": "46",
+        "zero_omission": "L"
+      },
+      "file_function": "Soldermask,Bot",
+      "kind": "gerber",
+      "name": "Shield-Prototype-B_Mask.gbs",
+      "role": "B.Mask",
+      "sha256": "b3f45ff5a9c0906b34b1d10376a1bfa835850f7e5a5e9784dbd1a5e4de835bbd",
+      "units": "mm"
+    },
+    {
+      "aperture_definition_count": 4,
+      "bytes": 16757,
+      "coordinate_command_count": 649,
+      "coordinate_format": {
+        "x": "46",
+        "y": "46",
+        "zero_omission": "L"
+      },
+      "file_function": "Legend,Bot",
+      "kind": "gerber",
+      "name": "Shield-Prototype-B_Silkscreen.gbo",
+      "role": "B.Silkscreen",
+      "sha256": "3b9c7390ff92af21d81b74b8604f6bc551c1deaab5e5d255ce1e53ff89ff1b07",
+      "units": "mm"
+    },
+    {
+      "aperture_definition_count": 1,
+      "bytes": 699,
+      "coordinate_command_count": 8,
+      "coordinate_format": {
+        "x": "46",
+        "y": "46",
+        "zero_omission": "L"
+      },
+      "file_function": "Profile,NP",
+      "kind": "gerber",
+      "name": "Shield-Prototype-Edge_Cuts.gm1",
+      "role": "Edge.Cuts",
+      "sha256": "b79d72b82e831f574a2973cdf2ff50b6638990bc5fc1cb2d3b3f671cb8e7e052",
+      "units": "mm"
+    },
+    {
+      "aperture_definition_count": 5,
+      "bytes": 22105,
+      "coordinate_command_count": 743,
+      "coordinate_format": {
+        "x": "46",
+        "y": "46",
+        "zero_omission": "L"
+      },
+      "file_function": "Copper,L1,Top",
+      "kind": "gerber",
+      "name": "Shield-Prototype-F_Cu.gtl",
+      "role": "F.Cu",
+      "sha256": "32043bd58f090b7d1fbe97adc4757826c5dd4a383674fcdeae8c7383f94d922f",
+      "units": "mm"
+    },
+    {
+      "aperture_definition_count": 4,
+      "bytes": 16747,
+      "coordinate_command_count": 649,
+      "coordinate_format": {
+        "x": "46",
+        "y": "46",
+        "zero_omission": "L"
+      },
+      "file_function": "Soldermask,Top",
+      "kind": "gerber",
+      "name": "Shield-Prototype-F_Mask.gts",
+      "role": "F.Mask",
+      "sha256": "29eef40428193f047335e670ec7f10a134d913b8cef7addba20785fa36409e85",
+      "units": "mm"
+    },
+    {
+      "aperture_definition_count": 5,
+      "bytes": 77379,
+      "coordinate_command_count": 3123,
+      "coordinate_format": {
+        "x": "46",
+        "y": "46",
+        "zero_omission": "L"
+      },
+      "file_function": "Legend,Top",
+      "kind": "gerber",
+      "name": "Shield-Prototype-F_Silkscreen.gto",
+      "role": "F.Silkscreen",
+      "sha256": "ac8cba5373e7de2458d4f5ba2a9925a02638478c116f929cf0af0ef7393a5a78",
+      "units": "mm"
+    },
+    {
+      "bytes": 9460,
+      "coordinate_record_count": 649,
+      "kind": "excellon",
+      "name": "Shield-Prototype-PTH.drl",
+      "plating": "PTH",
+      "role": "drill",
+      "sha256": "4fa0d036c82f71afcdbe29ac72b08beb8a25653f9ba748da4a3c0ff9d3bb0aec",
+      "slot_record_count": 0,
+      "tool_count": 2,
+      "units": "mm"
+    }
+  ],
+  "layer_count_meaning": "fabricated copper layers",
+  "manual_checks_required": [
+    "Reopen the final ZIP in a CAM viewer; inspect every layer and drill overlay.",
+    "Verify board outline closure, cutouts, slots, polarity, dimensions, and layer order.",
+    "Verify the selected OSH Park service rules with current official documentation.",
+    "Check saved, zone-filled source with ERC, DRC, schematic parity, and electrical review.",
+    "Inspect the actual OSH Park upload preview before authorizing fabrication."
+  ],
+  "requested_copper_layers": 2,
+  "scope": "Structural packaging checks only. No geometry, dimensions, alignment, connectivity, design-rule, manufacturability, or electrical-function validation.",
+  "source": "Shield-Prototype-OSH-Park.zip (freshly extracted directory)",
+  "status": "structural_pass",
+  "warnings": []
+}

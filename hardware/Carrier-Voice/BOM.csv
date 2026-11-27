@@ -1,0 +1,22 @@
+ref,qty,part,manufacturer,description,side,footprint
+TB1,1,1725711,Phoenix Contact,MPT screw terminal,top,Terminal_08
+J1,1,TSW-108-07-G-S,Samtec,Male jumper,top,Male_08
+H1,1,TSW-108-07-G-S,Samtec,Shield male,top,Male_08
+W1,8,8021,Belden,Nicla J1 solder posts,top,Post_08
+TB2,1,1725724,Phoenix Contact,MPT screw terminal,top,Terminal_09
+J2,1,TSW-109-07-G-S,Samtec,Male jumper,top,Male_09
+H2,1,TSW-109-07-G-S,Samtec,Shield male,top,Male_09
+W2,9,8021,Belden,Nicla J2 solder posts,top,Post_09
+TB3,1,1725711,Phoenix Contact,MPT screw terminal,top,Terminal_08
+J3,1,TSW-108-07-G-S,Samtec,Male jumper,top,Male_08
+H3,1,TSW-108-07-G-S,Samtec,Shield male,top,Male_08
+W3,1,integral plated hole,,Harness solder lands,top,Wire_08
+TB4,1,1725737,Phoenix Contact,MPT screw terminal,top,Terminal_10
+J4,1,TSW-110-07-G-S,Samtec,Male jumper,top,Male_10
+H4,1,TSW-110-07-G-S,Samtec,Shield male,top,Male_10
+W4,1,integral plated hole,,Harness solder lands,top,Wire_10
+TB5,1,1725753,Phoenix Contact,MPT screw terminal,top,Terminal_12
+J5,1,TSW-112-07-G-S,Samtec,Male jumper,top,Male_12
+H5,1,TSW-112-07-G-S,Samtec,Shield male,top,Male_12
+W5,1,integral plated hole,,Harness solder lands,top,Wire_12
+MOD1,1,ABX00061,Arduino,Nicla Voice,top,Permanent J1 and J2 solder posts
