@@ -33,7 +33,7 @@ def make_mod(folder,kind,n):
         off=-2.54 if n==8 else 2.54
         coords=[(2.54*i,0,str(i+1)) for i in range(n)]+[(2.54*i,off,'') for i in range(n)]
     elif kind=='Grid':
-        coords=[(x-GRID_ORIGIN[0],y-GRID_ORIGIN[1],'') for x,y in grid()]
+        coords=[(x-GRID_ORIGIN[0],y-GRID_ORIGIN[1],'') for x,y in grid(n // GRID_ROWS)]
     elif kind=='Mount':coords=[(0,0,'')]
     else:coords=[(2.54*i,0,str(i+1)) for i in range(n)]
     pads=[];art=[]
@@ -57,9 +57,16 @@ def make_mod(folder,kind,n):
         (attr {"board_only exclude_from_pos_files exclude_from_bom" if kind in ('Grid','Mount') else 'through_hole'})
         {' '.join(art)} {' '.join(pads)})''');return name
 def board(model):
+    compact = model in ('s1-prototype', 's1-blank')
+    if compact:
+        model = model.removeprefix('s1-')
     shield=model in ('prototype','blank')
     title=('Shield-'+model.title()) if shield else 'Carrier-'+NAMES[model].replace(' ','-')
-    path=ROOT/'hardware'/title;fpdir=path/'GSG.pretty';fpdir.mkdir(parents=True,exist_ok=True)
+    project_root = ROOT
+    if compact:
+        title = 'S1-' + title
+        project_root = ROOT / 'compact-shields'
+    path=project_root/'hardware'/title;fpdir=path/'GSG.pretty';fpdir.mkdir(parents=True,exist_ok=True)
     path.joinpath('models').mkdir(exist_ok=True)
     b=k.BOARD(); ids={};info=[];root=uid(title);nets={}
     def silk(txt,x,y,size=.85,angle=0,layer=k.F_SilkS):
@@ -87,10 +94,14 @@ def board(model):
     def via(ch,x,y):
         v=k.PCB_VIA(b);v.SetPosition(vec(x,y));v.SetWidth(k.F_Cu,k.FromMM(.65));v.SetDrill(k.FromMM(.30));v.SetNet(nets[ch]);b.Add(v)
     outline=SHIELD if shield else CARRIER
+    if compact:
+        # The common S1 carrier's east edge is at x=63.50 mm.
+        outline = [(33.90,39.25),(62.10,39.25),(62.10,70.75),(33.90,70.75)]
     for a,z in zip(outline,outline[1:]+outline[:1]):
         e=k.PCB_SHAPE();e.SetShape(k.SHAPE_T_SEGMENT);e.SetStart(vec(*a));e.SetEnd(vec(*z));e.SetWidth(k.FromMM(.05));e.SetLayer(k.Edge_Cuts);b.Add(e)
     rows=contacts(model) if not shield else []
-    for idx,(bank,(n,x0,north)) in enumerate(BANKS.items(),1):
+    banks = {b: BANKS[b] for b in ('A', 'B')} if compact else BANKS
+    for idx,(bank,(n,x0,north)) in enumerate(banks.items(),1):
         channels=[bank+str(i) for i in range(1,n+1)]
         cs=channels if shield else [ch+'_'+next(r['signal'] for r in rows if r['channel']==ch) for ch in channels]
         o=180 if north else 0;sy=41 if north else 69
@@ -128,8 +139,15 @@ def board(model):
                 silk(bank+str(i),xx,38.80 if north else 71.20,.82)
                 silk(sig,xx,47.3 if north else 61.25,.82,90,k.B_SilkS)
     if shield:
-        silk('NICLA / C',96.4,41.3,.92)
-        if model=='prototype':piece('G1','Grid',GRID_COLS*GRID_ROWS,GRID_ORIGIN,0)
+        if compact:
+            silk('S1', 59.4, 41.0, .9)
+            for n in (8, 9):
+                filename = f'Socket_{n:02}.step'
+                shutil.copyfile(ROOT/'hardware'/'Shield-Blank'/'models'/filename, path/'models'/filename)
+        else:
+            silk('NICLA / C',96.4,41.3,.92)
+        columns = 11 if compact else GRID_COLS
+        if model=='prototype':piece('G1','Grid',columns*GRID_ROWS,GRID_ORIGIN,0)
     else:
         module_model='Nicla-'+MODELS[model]
         shell=json.loads((ROOT/'reference/arduino-step-envelopes-mm.json').read_text());mount_z=13.37-shell[model]['Board'][2]
@@ -156,7 +174,8 @@ def board(model):
     ns=sorted({x[2] for x in info});(path/'GSG.kicad_sym').write_text('(kicad_symbol_lib(version 20241209)(generator kicad_symbol_editor)\n'+'\n'.join(symdef(n,False) for n in ns)+')')
     (path/'fp-lib-table').write_text('(fp_lib_table(version 7)(lib(name "GSG")(type "KiCad")(uri "${KIPRJMOD}/GSG.pretty")(options "")(descr "Project footprints")))\n')
     (path/'sym-lib-table').write_text('(sym_lib_table(version 7)(lib(name "GSG")(type "KiCad")(uri "${KIPRJMOD}/GSG.kicad_sym")(options "")(descr "Passive interfaces")))\n')
-    sch=[f'(kicad_sch(version 20250114)(generator eeschema)(uuid {root})(paper "A3")(title_block(title "{title}")(rev "C")(company "Green Shoe Garage"))(lib_symbols '+''.join(symdef(n,True) for n in ns)+')']
+    revision = 'S1.0' if compact else 'C'
+    sch=[f'(kicad_sch(version 20250114)(generator eeschema)(uuid {root})(paper "A3")(title_block(title "{title}")(rev "{revision}")(company "Green Shoe Garage"))(lib_symbols '+''.join(symdef(n,True) for n in ns)+')']
     def annotation(txt,x,y,size):return f'(text "{txt}"(at {x} {y} 0)(effects(font(size {size} {size}))(justify left))(uuid {uid(title+txt)}))'
     sch.append(annotation('GREEN SHOE GARAGE  /  '+title,18,18,3.8));sch.append(annotation('Independent physical contacts. Read the model pin map before applying power.',18,26,1.6))
     for ref,kind,n,cs,foot,value in info:
@@ -183,6 +202,9 @@ def board(model):
         for ref,qty,mpn,detail in [('MH8',1,'TSW-108-07-G-D','Module J1 plus outer mechanical code row'),('MH9',1,'TSW-109-07-G-S','Module J2'),('PK',3,'PK-01-06','Six polarizers per wheel; install fourteen keys in W1 and W2')]:
             bom.append(dict(ref=ref,qty=qty,part=mpn,manufacturer='Samtec',description=detail,side='module underside' if ref!='PK' else 'carrier top',footprint='See Socket-Assembly.md'))
     csvout(path/'BOM.csv',bom)
+    if compact:
+        bom_path = path/'BOM.csv'
+        bom_path.write_bytes(bom_path.read_bytes().replace(b'\r\n', b'\n'))
     print(title,flush=True)
 if __name__=='__main__':
     for model in sys.argv[1:] or [*MODELS,'prototype','blank']:board(model)

@@ -1,0 +1,74 @@
+[
+  {
+    "carrier": "Vision",
+    "shield": "S1-Shield-Blank",
+    "stack": "vision-side-headers/mechanical/Compact-stack.step",
+    "rigid_intersections": 0,
+    "screw_count": 8,
+    "module_lift_mm": 20,
+    "east_edge_inset_mm": 1.4
+  },
+  {
+    "carrier": "Vision",
+    "shield": "S1-Shield-Prototype",
+    "stack": "vision-side-headers/mechanical/Compact-stack.step",
+    "rigid_intersections": 0,
+    "screw_count": 8,
+    "module_lift_mm": 20,
+    "east_edge_inset_mm": 1.4
+  },
+  {
+    "carrier": "Sense-ME",
+    "shield": "S1-Shield-Blank",
+    "stack": "side-header-carriers/sense-me/mechanical/Sense-ME-Compact-stack.step",
+    "rigid_intersections": 0,
+    "screw_count": 8,
+    "module_lift_mm": 20,
+    "east_edge_inset_mm": 1.4
+  },
+  {
+    "carrier": "Sense-ME",
+    "shield": "S1-Shield-Prototype",
+    "stack": "side-header-carriers/sense-me/mechanical/Sense-ME-Compact-stack.step",
+    "rigid_intersections": 0,
+    "screw_count": 8,
+    "module_lift_mm": 20,
+    "east_edge_inset_mm": 1.4
+  },
+  {
+    "carrier": "Voice",
+    "shield": "S1-Shield-Blank",
+    "stack": "side-header-carriers/voice/mechanical/Voice-Compact-stack.step",
+    "rigid_intersections": 0,
+    "screw_count": 8,
+    "module_lift_mm": 20,
+    "east_edge_inset_mm": 1.4
+  },
+  {
+    "carrier": "Voice",
+    "shield": "S1-Shield-Prototype",
+    "stack": "side-header-carriers/voice/mechanical/Voice-Compact-stack.step",
+    "rigid_intersections": 0,
+    "screw_count": 8,
+    "module_lift_mm": 20,
+    "east_edge_inset_mm": 1.4
+  },
+  {
+    "carrier": "Sense-Env",
+    "shield": "S1-Shield-Blank",
+    "stack": "side-header-carriers/sense-env/mechanical/Sense-Env-Compact-stack.step",
+    "rigid_intersections": 0,
+    "screw_count": 8,
+    "module_lift_mm": 20,
+    "east_edge_inset_mm": 1.4
+  },
+  {
+    "carrier": "Sense-Env",
+    "shield": "S1-Shield-Prototype",
+    "stack": "side-header-carriers/sense-env/mechanical/Sense-Env-Compact-stack.step",
+    "rigid_intersections": 0,
+    "screw_count": 8,
+    "module_lift_mm": 20,
+    "east_edge_inset_mm": 1.4
+  }
+]

@@ -1,6 +1,6 @@
 # Green Shoe Garage Arduino Nicla Bench System
 
-Eight carrier options from Green Shoe Garage cover the Nicla Sense ME, Vision, Voice and Sense Env. Each carrier brings module contacts to labeled 2.54 mm male headers and side-entry screw terminals. The S1 boards break out all 17 side-header positions. Both shields plug into the matching carrier through underside female sockets. On S1 carriers, shield banks A and B carry the module signals.
+Eight carrier options from Green Shoe Garage cover the Nicla Sense ME, Vision, Voice and Sense Env. Each carrier brings module contacts to labeled 2.54 mm male headers and side-entry screw terminals. The S1 boards break out all 17 side-header positions. The shields plug into the matching carrier through underside female sockets. On S1 carriers, shield banks A and B carry the module signals.
 
 | Family | Base board | Prototyping shield | Blank workspace shield |
 | --- | --- | --- | --- |
@@ -8,6 +8,8 @@ Eight carrier options from Green Shoe Garage cover the Nicla Sense ME, Vision, V
 | Arduino Nicla Vision (ABX00051) | [S1 carrier](vision-side-headers/README.md) breaks out the two side headers. The [Rev D carrier](vision-rev-d/README.md) uses a removable cartridge for 18 auxiliary contacts. [Enclosures and downloads](docs/Board-downloads.md#nicla-vision). | [Nicla Prototyping Shield](hardware/Shield-Prototype/) has a 27 × 8 grid of isolated holes. | [Nicla Blank Shield](hardware/Shield-Blank/) leaves 69.45 × 20.00 mm clear on both faces. |
 | Arduino Nicla Voice (ABX00061) | [S1 carrier](side-header-carriers/voice/README.md) breaks out the two side headers. The [Rev C carrier](hardware/Carrier-Voice/) adds a harness for the Voice auxiliary contacts. [Enclosures and downloads](docs/Board-downloads.md#nicla-voice). | [Nicla Prototyping Shield](hardware/Shield-Prototype/) has a 27 × 8 grid of isolated holes. | [Nicla Blank Shield](hardware/Shield-Blank/) leaves 69.45 × 20.00 mm clear on both faces. |
 | Arduino Nicla Sense Env (ABX00089) | [S1 carrier](side-header-carriers/sense-env/README.md) breaks out the two side headers. The [Rev C carrier](hardware/Carrier-Sense-Env/) adds a harness for auxiliary and PMOD contacts. [Enclosures and downloads](docs/Board-downloads.md#nicla-sense-env). | [Nicla Prototyping Shield](hardware/Shield-Prototype/) has a 27 × 8 grid of isolated holes. | [Nicla Blank Shield](hardware/Shield-Blank/) leaves 69.45 × 20.00 mm clear on both faces. |
+
+For the **78.6 × 66.6 mm compact S1 frame**, choose the [compact prototyping shield (11 × 8 grid) or compact blank workspace shield (27.20 × 20.00 mm)](compact-shields/README.md). The larger family shields in the table above use the wider frame.
 
 ## Nicla Vision direct-stack revision D
 
@@ -23,7 +25,7 @@ Download or clone the repository and open the chosen board’s `.kicad_pro` in K
 
 In Flux, select **Import → Project** and choose the KiCad ZIP for one board. For fabrication, the matching OSH Park ZIP contains its Gerbers and drills. The index also includes the schematic PDFs and orderable BOMs. [PCB downloads by model](docs/Board-downloads.md).
 
-The board projects include local symbols, footprints and STEP models. The Vision Rev D carrier uses four copper layers. Its cartridge, the S1 and Rev C carriers, and both shields use two. Live Flux import and OSH Park order previews remain unverified.
+The board projects include local symbols, footprints and STEP models. The Vision Rev D carrier uses four copper layers. Its cartridge, the S1 and Rev C carriers, and all four shields use two. Live Flux import and OSH Park order previews remain unverified.
 
 ## View PCB files on GitHub
 
@@ -48,6 +50,8 @@ When creating a GitHub repository from the release ZIP, commit the extracted fol
 | Sense Env carrier · Rev C | [View PCB](hardware/Carrier-Sense-Env/Carrier-Sense-Env.kicad_pcb) | [View schematic](hardware/Carrier-Sense-Env/Carrier-Sense-Env.kicad_sch) |
 | Prototyping shield | [View PCB](hardware/Shield-Prototype/Shield-Prototype.kicad_pcb) | [View schematic](hardware/Shield-Prototype/Shield-Prototype.kicad_sch) |
 | Blank workspace shield | [View PCB](hardware/Shield-Blank/Shield-Blank.kicad_pcb) | [View schematic](hardware/Shield-Blank/Shield-Blank.kicad_sch) |
+| Compact S1 prototyping shield | [View PCB](compact-shields/hardware/S1-Shield-Prototype/S1-Shield-Prototype.kicad_pcb) | [View schematic](compact-shields/hardware/S1-Shield-Prototype/S1-Shield-Prototype.kicad_sch) |
+| Compact S1 blank workspace shield | [View PCB](compact-shields/hardware/S1-Shield-Blank/S1-Shield-Blank.kicad_pcb) | [View schematic](compact-shields/hardware/S1-Shield-Blank/S1-Shield-Blank.kicad_sch) |
 
 The extension also opens committed Gerber and Excellon files and PCB fabrication ZIPs. [Gerber and drill downloads](docs/Board-downloads.md).
 
@@ -111,7 +115,7 @@ Select a 3D view or PCB layout to open the full-size image. The S1 renders show 
 
 ## Stack enclosures
 
-Print the base and removable open bezel for your Nicla model and carrier revision. The compact S1 frame holds the carrier alone. The wider frame takes either shield. Dimensions are nominal and exclude fasteners. The stack clearances were checked in CAD. Printed fit still awaits physical testing.
+Print the base and removable open bezel for your Nicla model and carrier revision. The compact S1 frame holds the carrier with either compact S1 shield. Use the wider frame for the larger family shields. Dimensions are nominal and exclude fasteners. The stack clearances were checked in CAD. Printed fit still awaits physical testing.
 
 | Compact S1 carrier enclosure | Nicla shield stack enclosure |
 | --- | --- |

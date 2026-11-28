@@ -45,6 +45,8 @@ ABX00089 · [S1 pin map](../side-header-carriers/sense-env/docs/Side-header-pin-
 | --- | --- | --- | --- |
 | [Prototyping shield](../hardware/Shield-Prototype/) | [KiCad / Flux ZIP](../downloads/Shield-Prototype/Shield-Prototype-KiCad-Flux.zip) | [OSH Park ZIP](../downloads/Shield-Prototype/Shield-Prototype-OSH-Park.zip) | [Schematic PDF](../docs/drawings/Shield-Prototype-schematic.pdf) · [BOM](../hardware/Shield-Prototype/BOM.csv) |
 | [Blank workspace shield](../hardware/Shield-Blank/) | [KiCad / Flux ZIP](../downloads/Shield-Blank/Shield-Blank-KiCad-Flux.zip) | [OSH Park ZIP](../downloads/Shield-Blank/Shield-Blank-OSH-Park.zip) | [Schematic PDF](../docs/drawings/Shield-Blank-schematic.pdf) · [BOM](../hardware/Shield-Blank/BOM.csv) |
+| [Compact S1 prototyping shield](../compact-shields/hardware/S1-Shield-Prototype/) | [KiCad / Flux ZIP](../compact-shields/downloads/S1-Shield-Prototype/S1-Shield-Prototype-KiCad-Flux.zip) | [OSH Park ZIP](../compact-shields/downloads/S1-Shield-Prototype/S1-Shield-Prototype-OSH-Park.zip) | [Schematic PDF](../compact-shields/docs/drawings/S1-Shield-Prototype-schematic.pdf) · [BOM](../compact-shields/hardware/S1-Shield-Prototype/BOM.csv) |
+| [Compact S1 blank workspace shield](../compact-shields/hardware/S1-Shield-Blank/) | [KiCad / Flux ZIP](../compact-shields/downloads/S1-Shield-Blank/S1-Shield-Blank-KiCad-Flux.zip) | [OSH Park ZIP](../compact-shields/downloads/S1-Shield-Blank/S1-Shield-Blank-OSH-Park.zip) | [Schematic PDF](../compact-shields/docs/drawings/S1-Shield-Blank-schematic.pdf) · [BOM](../compact-shields/hardware/S1-Shield-Blank/BOM.csv) |
 
 ## Earlier Vision carrier
 
@@ -54,7 +56,7 @@ ABX00089 · [S1 pin map](../side-header-carriers/sense-env/docs/Side-header-pin-
 
 ## Compact enclosures
 
-Carrier alone, 78.6 × 66.6 × 21.2 mm assembled.
+Carrier with or without a [compact S1 shield](../compact-shields/README.md), 78.6 × 66.6 × 21.2 mm frame dimensions.
 
 | Carrier | Print base | Print bezel | Editable CAD |
 | --- | --- | --- | --- |

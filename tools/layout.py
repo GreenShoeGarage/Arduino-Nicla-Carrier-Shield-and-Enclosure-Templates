@@ -17,4 +17,4 @@ GRID_COLS,GRID_ROWS=27,8
 def lane(bank,i):
     n,x,north=BANKS[bank];return round(x+(-1 if north else 1)*2.54*(i-1),4)
 def post(i):return round(MODULE[1]-1.27-2.54*(i-1),4)
-def grid():return [(round(GRID_ORIGIN[0]+2.54*c,4),round(GRID_ORIGIN[1]+2.54*r,4)) for r in range(GRID_ROWS) for c in range(GRID_COLS)]
+def grid(columns=GRID_COLS):return [(round(GRID_ORIGIN[0]+2.54*c,4),round(GRID_ORIGIN[1]+2.54*r,4)) for r in range(GRID_ROWS) for c in range(columns)]

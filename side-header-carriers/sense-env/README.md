@@ -29,8 +29,8 @@ Three 2.7 mm intake slots and a relieved upper rim expose the environmental sens
 
 | Installed hardware | Assembled frame, mm | Printable pair | Editable solids |
 | --- | --- | --- | --- |
-| Carrier and Nicla | 78.6 × 66.6 × 21.2 | [Base STL](mechanical/Sense-Env-Compact-Base.stl) · [Bezel STL](mechanical/Sense-Env-Compact-Bezel.stl) | [Base STEP](mechanical/Sense-Env-Compact-Base.step) · [Bezel STEP](mechanical/Sense-Env-Compact-Bezel.step) |
-| Carrier, Nicla and either family shield | 117.3 × 66.6 × 21.2 | [Base STL](mechanical/Sense-Env-Shield-Base.stl) · [Bezel STL](mechanical/Sense-Env-Shield-Bezel.stl) | [Base STEP](mechanical/Sense-Env-Shield-Base.step) · [Bezel STEP](mechanical/Sense-Env-Shield-Bezel.step) |
+| Carrier and Nicla, with or without a [compact S1 shield](../../compact-shields/README.md) | 78.6 × 66.6 × 21.2 | [Base STL](mechanical/Sense-Env-Compact-Base.stl) · [Bezel STL](mechanical/Sense-Env-Compact-Bezel.stl) | [Base STEP](mechanical/Sense-Env-Compact-Base.step) · [Bezel STEP](mechanical/Sense-Env-Compact-Bezel.step) |
+| Carrier, Nicla and either full-width family shield | 117.3 × 66.6 × 21.2 | [Base STL](mechanical/Sense-Env-Shield-Base.stl) · [Bezel STL](mechanical/Sense-Env-Shield-Bezel.stl) | [Base STEP](mechanical/Sense-Env-Shield-Base.step) · [Bezel STEP](mechanical/Sense-Env-Shield-Bezel.step) |
 
 The shield base supports the unused far-side socket bodies with two insulating rests. Support the shield by hand when pressing parts into its grid. [Editable enclosure source](../tools/enclosures.py) · [Assembled compact stack STEP](mechanical/Sense-Env-Compact-stack.step) · [Populated carrier STEP](mechanical/Sense-Env-Side-Headers.step)
 

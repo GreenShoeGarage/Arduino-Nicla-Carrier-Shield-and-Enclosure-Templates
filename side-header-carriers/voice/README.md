@@ -29,8 +29,8 @@ An 8 mm side inlet aligns with the onboard microphone. A 1.55 mm high passage ad
 
 | Installed hardware | Assembled frame, mm | Printable pair | Editable solids |
 | --- | --- | --- | --- |
-| Carrier and Nicla | 78.6 × 66.6 × 21.2 | [Base STL](mechanical/Voice-Compact-Base.stl) · [Bezel STL](mechanical/Voice-Compact-Bezel.stl) | [Base STEP](mechanical/Voice-Compact-Base.step) · [Bezel STEP](mechanical/Voice-Compact-Bezel.step) |
-| Carrier, Nicla and either family shield | 117.3 × 66.6 × 21.2 | [Base STL](mechanical/Voice-Shield-Base.stl) · [Bezel STL](mechanical/Voice-Shield-Bezel.stl) | [Base STEP](mechanical/Voice-Shield-Base.step) · [Bezel STEP](mechanical/Voice-Shield-Bezel.step) |
+| Carrier and Nicla, with or without a [compact S1 shield](../../compact-shields/README.md) | 78.6 × 66.6 × 21.2 | [Base STL](mechanical/Voice-Compact-Base.stl) · [Bezel STL](mechanical/Voice-Compact-Bezel.stl) | [Base STEP](mechanical/Voice-Compact-Base.step) · [Bezel STEP](mechanical/Voice-Compact-Bezel.step) |
+| Carrier, Nicla and either full-width family shield | 117.3 × 66.6 × 21.2 | [Base STL](mechanical/Voice-Shield-Base.stl) · [Bezel STL](mechanical/Voice-Shield-Bezel.stl) | [Base STEP](mechanical/Voice-Shield-Base.step) · [Bezel STEP](mechanical/Voice-Shield-Bezel.step) |
 
 The shield base supports the unused far-side socket bodies with two insulating rests. Support the shield by hand when pressing parts into its grid. [Editable enclosure source](../tools/enclosures.py) · [Assembled compact stack STEP](mechanical/Voice-Compact-stack.step) · [Populated carrier STEP](mechanical/Voice-Side-Headers.step)
 

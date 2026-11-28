@@ -38,7 +38,7 @@ def film(f):
     return layer
 def polygons(g):return list(g.geoms) if g.geom_type=='MultiPolygon' else ([] if g.is_empty else [g])
 def check(f):
-    title=f.parent.name;proof=ROOT/'verification'/title
+    title=f.parent.name;proof=f.parents[2]/'verification'/title
     board=json.loads((proof/'pad-centres.json').read_text());pads=board['pads']
     with TemporaryDirectory() as d:
         with ZipFile(f) as z:z.extractall(d)
