@@ -1,0 +1,14 @@
+{
+  "archive": "Carrier-Sense-Env-OSH-Park.zip",
+  "closed_outline_segments": 18,
+  "copper_islands_by_layer": [
+    81,
+    212
+  ],
+  "plated_drills": 230,
+  "nonplated_drills": 4,
+  "distinct_electrical_channels": 47,
+  "isolated_grid_holes": 0,
+  "result": "PASS",
+  "method": "Connected components of Gerber copper, united across plated drill coordinates; against native pad and net list. Full drill positions, sizes, plating and outline segments match. Mask openings at all contact centres and silk/mask overlap checked."
+}

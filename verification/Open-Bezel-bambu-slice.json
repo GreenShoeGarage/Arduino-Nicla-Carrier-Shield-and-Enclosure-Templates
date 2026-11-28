@@ -1,0 +1,43 @@
+{
+  "printer_model": "Bambu Lab H2S",
+  "nozzle_diameter": [
+    "0.4"
+  ],
+  "filament_type": [
+    "PETG"
+  ],
+  "filament_density": [
+    "1.27"
+  ],
+  "nozzle_temperature": [
+    "255",
+    "255",
+    "255"
+  ],
+  "layer_height": "0.2",
+  "wall_loops": "4",
+  "sparse_infill_density": "20%",
+  "sparse_infill_pattern": "gyroid",
+  "enable_support": "0",
+  "printable_area": [
+    "0x0",
+    "340x0",
+    "340x320",
+    "0x320"
+  ],
+  "tool": "Bambu Studio 02.09.02.62 CLI",
+  "STL_sha256": "704821118e12a61674d455aebc79d514ad775e8a6fc0eb05da0f393e51fc90e9",
+  "gcode_sha256": "7eaf26fe30229315ec23543895d6cdc23a3d9c6c4f075ef1306c9fa069fd67c4",
+  "summary": [
+    "model printing time: 8m 32s; total estimated time: 14m 11s",
+    "total layer number: 14",
+    "total filament weight [g] : 3.93",
+    "max_z_height: 2.80"
+  ],
+  "bed": "Textured PEI Plate",
+  "textured_plate_temperature_C": [
+    "70"
+  ],
+  "cli_result": "Success.",
+  "notes": "G-code deposited segments reviewed at four Z heights. CLI logged a T65535 template-parser diagnostic and could not create the graphical thumbnail. Printer execution and graphical Bambu Studio review were not performed."
+}

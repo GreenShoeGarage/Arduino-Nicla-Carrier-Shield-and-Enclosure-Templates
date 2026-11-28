@@ -1,0 +1,12 @@
+{
+  "board": "Vision-Side-Headers",
+  "physical_nets_with_names": 17,
+  "plated_drills": 110,
+  "nonplated_drills": 4,
+  "checked_copper_layers": [
+    ".gtl",
+    ".gbl"
+  ],
+  "resolution_mm": 0.03125,
+  "result": "PASS"
+}

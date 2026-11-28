@@ -1,0 +1,74 @@
+[
+  {
+    "assembly": "compact",
+    "rigid_intersections": [],
+    "native_access_conflicts": [],
+    "driver_wire_jumper_and_shield_pad_conflicts": [],
+    "module_lift_20mm": [],
+    "support_clearance_mm": [],
+    "terminal_driver_count": 17,
+    "wire_entries": 17,
+    "jumper_count": 17,
+    "shield_pads": 0,
+    "native_gauges": [
+      "J7 cable",
+      "J5 cable",
+      "J4 cable",
+      "camera",
+      "ToF",
+      "reset",
+      "U.FL",
+      "microphone"
+    ]
+  },
+  {
+    "assembly": "Blank",
+    "rigid_intersections": [],
+    "native_access_conflicts": [],
+    "driver_wire_jumper_and_shield_pad_conflicts": [],
+    "module_lift_20mm": [],
+    "support_clearance_mm": [
+      0.145,
+      0.145
+    ],
+    "terminal_driver_count": 17,
+    "wire_entries": 17,
+    "jumper_count": 17,
+    "shield_pads": 17,
+    "native_gauges": [
+      "J7 cable",
+      "J5 cable",
+      "J4 cable",
+      "camera",
+      "ToF",
+      "reset",
+      "U.FL",
+      "microphone"
+    ]
+  },
+  {
+    "assembly": "Prototype",
+    "rigid_intersections": [],
+    "native_access_conflicts": [],
+    "driver_wire_jumper_and_shield_pad_conflicts": [],
+    "module_lift_20mm": [],
+    "support_clearance_mm": [
+      0.145,
+      0.145
+    ],
+    "terminal_driver_count": 17,
+    "wire_entries": 17,
+    "jumper_count": 17,
+    "shield_pads": 17,
+    "native_gauges": [
+      "J7 cable",
+      "J5 cable",
+      "J4 cable",
+      "camera",
+      "ToF",
+      "reset",
+      "U.FL",
+      "microphone"
+    ]
+  }
+]

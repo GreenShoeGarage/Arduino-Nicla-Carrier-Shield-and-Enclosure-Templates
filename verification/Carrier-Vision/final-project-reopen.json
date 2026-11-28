@@ -1,0 +1,9 @@
+{
+  "project": "Carrier-Vision",
+  "archive_sha256": "2b9fdcce872cbee43092d45cdfd24b91a4a28544fdd81befb557122f3f19599f",
+  "archive_members": 39,
+  "project_content": "All packaged member bytes match editable source and all referenced PCB model files exist",
+  "erc": "PASS",
+  "drc_and_schematic_parity": "PASS",
+  "unconnected_pads": 0
+}

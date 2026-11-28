@@ -1,0 +1,166 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<export version="E">
+  <design>
+    <source>/tmp/tmphmjucvvt/Vision-Cartridge-D.kicad_sch</source>
+    <date>2026-11-28T06:59:59-0500</date>
+    <tool>Eeschema 9.0.2+dfsg-1</tool>
+    <sheet number="1" name="/" tstamps="/">
+      <title_block>
+        <title>Vision auxiliary cartridge</title>
+        <company>Green Shoe Garage</company>
+        <rev>D</rev>
+        <date/>
+        <source>Vision-Cartridge-D.kicad_sch</source>
+        <comment number="1" value=""/>
+        <comment number="2" value=""/>
+        <comment number="3" value=""/>
+        <comment number="4" value=""/>
+        <comment number="5" value=""/>
+        <comment number="6" value=""/>
+        <comment number="7" value=""/>
+        <comment number="8" value=""/>
+        <comment number="9" value=""/>
+      </title_block>
+    </sheet>
+  </design>
+  <components>
+    <comp ref="AUX2">
+      <value>TSW-109-07-G-D</value>
+      <footprint>GSG:VisionAuxPlug</footprint>
+      <fields>
+        <field name="Footprint">GSG:VisionAuxPlug</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="GSG" part="Row18" description=""/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="Vision-Cartridge-D.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>6230fec2-fc5b-5d56-bdf5-7d9588f39b75</tstamps>
+    </comp>
+    <comp ref="L1">
+      <value>Permanent module lead terminations</value>
+      <footprint>GSG:ModuleBondLands</footprint>
+      <fields>
+        <field name="Footprint">GSG:ModuleBondLands</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="GSG" part="Row18" description=""/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="Vision-Cartridge-D.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>9ee1a33d-d905-5ad5-b53e-cfc0d5bbbdac</tstamps>
+    </comp>
+  </components>
+  <libparts>
+    <libpart lib="GSG" part="Row18">
+      <fields>
+        <field name="Reference">J</field>
+        <field name="Value">Row18</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+        <pin num="3" name="" type="passive"/>
+        <pin num="4" name="" type="passive"/>
+        <pin num="5" name="" type="passive"/>
+        <pin num="6" name="" type="passive"/>
+        <pin num="7" name="" type="passive"/>
+        <pin num="8" name="" type="passive"/>
+        <pin num="9" name="" type="passive"/>
+        <pin num="10" name="" type="passive"/>
+        <pin num="11" name="" type="passive"/>
+        <pin num="12" name="" type="passive"/>
+        <pin num="13" name="" type="passive"/>
+        <pin num="14" name="" type="passive"/>
+        <pin num="15" name="" type="passive"/>
+        <pin num="16" name="" type="passive"/>
+        <pin num="17" name="" type="passive"/>
+        <pin num="18" name="" type="passive"/>
+      </pins>
+    </libpart>
+  </libparts>
+  <libraries>
+    <library logical="GSG">
+      <uri>/tmp/tmphmjucvvt/GSG.kicad_sym</uri>
+    </library>
+  </libraries>
+  <nets>
+    <net code="1" name="/C1_SDA-PMIC" class="Default">
+      <node ref="AUX2" pin="1" pintype="passive"/>
+      <node ref="L1" pin="1" pintype="passive"/>
+    </net>
+    <net code="2" name="/C2_SCL-PMIC" class="Default">
+      <node ref="AUX2" pin="2" pintype="passive"/>
+      <node ref="L1" pin="2" pintype="passive"/>
+    </net>
+    <net code="3" name="/C3_SWDIO" class="Default">
+      <node ref="AUX2" pin="3" pintype="passive"/>
+      <node ref="L1" pin="3" pintype="passive"/>
+    </net>
+    <net code="4" name="/C4_SWCLK" class="Default">
+      <node ref="AUX2" pin="4" pintype="passive"/>
+      <node ref="L1" pin="4" pintype="passive"/>
+    </net>
+    <net code="5" name="/C5_NRST" class="Default">
+      <node ref="AUX2" pin="5" pintype="passive"/>
+      <node ref="L1" pin="5" pintype="passive"/>
+    </net>
+    <net code="6" name="/C6_SWO" class="Default">
+      <node ref="AUX2" pin="6" pintype="passive"/>
+      <node ref="L1" pin="6" pintype="passive"/>
+    </net>
+    <net code="7" name="/C7_1V8" class="Default">
+      <node ref="AUX2" pin="7" pintype="passive"/>
+      <node ref="L1" pin="7" pintype="passive"/>
+    </net>
+    <net code="8" name="/D1_NTC" class="Default">
+      <node ref="AUX2" pin="8" pintype="passive"/>
+      <node ref="L1" pin="8" pintype="passive"/>
+    </net>
+    <net code="9" name="/D2_VBAT" class="Default">
+      <node ref="AUX2" pin="9" pintype="passive"/>
+      <node ref="L1" pin="9" pintype="passive"/>
+    </net>
+    <net code="10" name="/D3_VBAT" class="Default">
+      <node ref="AUX2" pin="10" pintype="passive"/>
+      <node ref="L1" pin="10" pintype="passive"/>
+    </net>
+    <net code="11" name="/D4_NTC" class="Default">
+      <node ref="AUX2" pin="11" pintype="passive"/>
+      <node ref="L1" pin="11" pintype="passive"/>
+    </net>
+    <net code="12" name="/D5_GND" class="Default">
+      <node ref="AUX2" pin="12" pintype="passive"/>
+      <node ref="L1" pin="12" pintype="passive"/>
+    </net>
+    <net code="13" name="/D6_VESLOV" class="Default">
+      <node ref="AUX2" pin="13" pintype="passive"/>
+      <node ref="L1" pin="13" pintype="passive"/>
+    </net>
+    <net code="14" name="/D7_INT" class="Default">
+      <node ref="AUX2" pin="14" pintype="passive"/>
+      <node ref="L1" pin="14" pintype="passive"/>
+    </net>
+    <net code="15" name="/D8_SCL" class="Default">
+      <node ref="AUX2" pin="15" pintype="passive"/>
+      <node ref="L1" pin="15" pintype="passive"/>
+    </net>
+    <net code="16" name="/D9_SDA" class="Default">
+      <node ref="AUX2" pin="16" pintype="passive"/>
+      <node ref="L1" pin="16" pintype="passive"/>
+    </net>
+    <net code="17" name="/D10_GND" class="Default">
+      <node ref="AUX2" pin="17" pintype="passive"/>
+      <node ref="L1" pin="17" pintype="passive"/>
+    </net>
+    <net code="18" name="/E1_3V3-TP" class="Default">
+      <node ref="AUX2" pin="18" pintype="passive"/>
+      <node ref="L1" pin="18" pintype="passive"/>
+    </net>
+  </nets>
+</export>

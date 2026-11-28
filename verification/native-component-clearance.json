@@ -1,0 +1,18 @@
+{
+  "sense-me": {
+    "checked_named_components": 89,
+    "header_to_native_component_interference": []
+  },
+  "vision": {
+    "checked_named_components": 146,
+    "header_to_native_component_interference": []
+  },
+  "voice": {
+    "checked_named_components": 127,
+    "header_to_native_component_interference": []
+  },
+  "sense-env": {
+    "checked_named_components": 32,
+    "header_to_native_component_interference": []
+  }
+}

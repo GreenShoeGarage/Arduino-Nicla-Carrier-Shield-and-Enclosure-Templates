@@ -1,0 +1,82 @@
+{
+  "carrier_1": {
+    "plastic_intersection_mm3": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "thread_overlap_with_nut_mm": 2.05
+  },
+  "carrier_2": {
+    "plastic_intersection_mm3": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "thread_overlap_with_nut_mm": 2.05
+  },
+  "carrier_3": {
+    "plastic_intersection_mm3": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "thread_overlap_with_nut_mm": 2.05
+  },
+  "carrier_4": {
+    "plastic_intersection_mm3": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "thread_overlap_with_nut_mm": 2.05
+  },
+  "bezel_1": {
+    "plastic_intersection_mm3": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "thread_overlap_with_nut_mm": 2.4
+  },
+  "bezel_2": {
+    "plastic_intersection_mm3": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "thread_overlap_with_nut_mm": 2.4
+  },
+  "bezel_3": {
+    "plastic_intersection_mm3": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "thread_overlap_with_nut_mm": 2.4
+  },
+  "bezel_4": {
+    "plastic_intersection_mm3": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "thread_overlap_with_nut_mm": 2.4
+  },
+  "terminal_body_to_installed_bezel_mm": {
+    "TB2": 3.056,
+    "TB4": 2.04,
+    "TB5": 3.056,
+    "TB1": 3.25,
+    "TB3": 3.25
+  },
+  "method": "Nominal exported BReps. Each row checks seated nut/base, screw/base, screw/bezel, nut insertion envelope/base, then axial thread overlap. All four carriers share terminal hardware placement."
+}

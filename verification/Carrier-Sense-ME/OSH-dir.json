@@ -1,0 +1,167 @@
+{
+  "checker_version": 2,
+  "counts": {
+    "copper_layer_files": 2,
+    "drill_coordinate_records": 234,
+    "drill_files": 2,
+    "errors": 0,
+    "files": 9,
+    "gerber_files": 7,
+    "warnings": 0
+  },
+  "declared_hole_free": false,
+  "errors": [],
+  "fabrication_profile": "oshpark",
+  "files": [
+    {
+      "aperture_definition_count": 9,
+      "bytes": 16505,
+      "coordinate_command_count": 334,
+      "coordinate_format": {
+        "x": "46",
+        "y": "46",
+        "zero_omission": "L"
+      },
+      "file_function": "Copper,L2,Bot",
+      "kind": "gerber",
+      "name": "Carrier-Sense-ME-B_Cu.gbl",
+      "role": "B.Cu",
+      "sha256": "4ee9377b1fd030ca62bbdf73f9fa32dc9956751a9098dd08fcc689fe3ebf4c0c",
+      "units": "mm"
+    },
+    {
+      "aperture_definition_count": 8,
+      "bytes": 7011,
+      "coordinate_command_count": 209,
+      "coordinate_format": {
+        "x": "46",
+        "y": "46",
+        "zero_omission": "L"
+      },
+      "file_function": "Soldermask,Bot",
+      "kind": "gerber",
+      "name": "Carrier-Sense-ME-B_Mask.gbs",
+      "role": "B.Mask",
+      "sha256": "573a4c91fc794c262b878be827b69430e4b35fc436856c9f249c909582ac328b",
+      "units": "mm"
+    },
+    {
+      "aperture_definition_count": 9,
+      "bytes": 91478,
+      "coordinate_command_count": 3723,
+      "coordinate_format": {
+        "x": "46",
+        "y": "46",
+        "zero_omission": "L"
+      },
+      "file_function": "Legend,Bot",
+      "kind": "gerber",
+      "name": "Carrier-Sense-ME-B_Silkscreen.gbo",
+      "role": "B.Silkscreen",
+      "sha256": "d3fac05737939c9ca4517b905351e8b9e6555adee34e2c52f1878860fccd3e95",
+      "units": "mm"
+    },
+    {
+      "aperture_definition_count": 1,
+      "bytes": 1375,
+      "coordinate_command_count": 36,
+      "coordinate_format": {
+        "x": "46",
+        "y": "46",
+        "zero_omission": "L"
+      },
+      "file_function": "Profile,NP",
+      "kind": "gerber",
+      "name": "Carrier-Sense-ME-Edge_Cuts.gm1",
+      "role": "Edge.Cuts",
+      "sha256": "15632aba4af624f251f9c573058854c11a462f069f5224dad5ddd2c13cacd169",
+      "units": "mm"
+    },
+    {
+      "aperture_definition_count": 9,
+      "bytes": 22095,
+      "coordinate_command_count": 544,
+      "coordinate_format": {
+        "x": "46",
+        "y": "46",
+        "zero_omission": "L"
+      },
+      "file_function": "Copper,L1,Top",
+      "kind": "gerber",
+      "name": "Carrier-Sense-ME-F_Cu.gtl",
+      "role": "F.Cu",
+      "sha256": "182b42873c92189158fc9b2fe6142480256a8a09c286a2f25e748414014171cc",
+      "units": "mm"
+    },
+    {
+      "aperture_definition_count": 8,
+      "bytes": 7011,
+      "coordinate_command_count": 209,
+      "coordinate_format": {
+        "x": "46",
+        "y": "46",
+        "zero_omission": "L"
+      },
+      "file_function": "Soldermask,Top",
+      "kind": "gerber",
+      "name": "Carrier-Sense-ME-F_Mask.gts",
+      "role": "F.Mask",
+      "sha256": "cad0c23ea3e2d964dc810d80fcd88af8287c86c76cc35e76f40f120938231b71",
+      "units": "mm"
+    },
+    {
+      "aperture_definition_count": 10,
+      "bytes": 138448,
+      "coordinate_command_count": 5669,
+      "coordinate_format": {
+        "x": "46",
+        "y": "46",
+        "zero_omission": "L"
+      },
+      "file_function": "Legend,Top",
+      "kind": "gerber",
+      "name": "Carrier-Sense-ME-F_Silkscreen.gto",
+      "role": "F.Silkscreen",
+      "sha256": "1f2efad7c2e02c89a3f4d8c86ea1901a8ba899ac1bc3893fa709526e87e41683",
+      "units": "mm"
+    },
+    {
+      "bytes": 395,
+      "coordinate_record_count": 4,
+      "kind": "excellon",
+      "name": "Carrier-Sense-ME-NPTH.drl",
+      "plating": "NPTH",
+      "role": "drill",
+      "sha256": "c9f7bc5f0a61de02237ca2f3150ea7ec53304751076022969cd3f0e97be137eb",
+      "slot_record_count": 0,
+      "tool_count": 1,
+      "units": "mm"
+    },
+    {
+      "bytes": 3536,
+      "coordinate_record_count": 230,
+      "kind": "excellon",
+      "name": "Carrier-Sense-ME-PTH.drl",
+      "plating": "PTH",
+      "role": "drill",
+      "sha256": "2a81142412e7832ccf316ddc08b1c14d2477b3f4f5d5bc0306e88ca03b0d27f0",
+      "slot_record_count": 0,
+      "tool_count": 4,
+      "units": "mm"
+    }
+  ],
+  "layer_count_meaning": "fabricated copper layers",
+  "manual_checks_required": [
+    "Reopen the final ZIP in a CAM viewer; inspect every layer and drill overlay.",
+    "Verify board outline closure, cutouts, slots, polarity, dimensions, and layer order.",
+    "Verify the selected OSH Park service rules with current official documentation.",
+    "Check saved, zone-filled source with ERC, DRC, schematic parity, and electrical review.",
+    "Inspect the actual OSH Park upload preview before authorizing fabrication."
+  ],
+  "requested_copper_layers": 2,
+  "scope": "Structural packaging checks only. No geometry, dimensions, alignment, connectivity, design-rule, manufacturability, or electrical-function validation.",
+  "source": "Carrier-Sense-ME-OSH-Park.zip (extracted)",
+  "status": "structural_pass",
+  "warnings": [],
+  "tested_zip_sha256": "39541f8bb0f5461ae94d69382bb7f115baccb9bc0964c1503a4b343ca7396271"
+}
