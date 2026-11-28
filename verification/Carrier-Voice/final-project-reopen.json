@@ -1,7 +1,7 @@
 {
   "project": "Carrier-Voice",
-  "archive_sha256": "12d60712aeb08194de15e07bd3ba8dddbb6ce5774b6201dfc8ccd302bf4df651",
-  "archive_members": 39,
+  "archive_sha256": "40993903b288cf16db7a6ad9765093681074109d6eda146e4c5e20a6f142240e",
+  "archive_members": 35,
   "project_content": "All packaged member bytes match editable source and all referenced PCB model files exist",
   "erc": "PASS",
   "drc_and_schematic_parity": "PASS",

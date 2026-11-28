@@ -20,7 +20,7 @@ def page(n,title,sub):
     txt(c,15,195,'GREEN SHOE GARAGE   /   NICLA BENCH SYSTEM',size=9,font='Helvetica-Bold')
     txt(c,15,182,title,size=22,font='Helvetica-Bold');txt(c,15,173,sub,size=9)
     line(c,15,166,282,166,bd)
-    txt(c,15,9,'REV C   /   NOMINAL MILLIMETRES   /   PRINT AT ACTUAL SIZE',size=8);txt(c,276,9,f'{n}/5',size=8)
+    txt(c,15,9,'REV B   /   NOMINAL MILLIMETRES   /   PRINT AT ACTUAL SIZE',size=8);txt(c,276,9,f'{n}/5',size=8)
     line(c,18,25,68,25,green,.9);line(c,18,23,18,27);line(c,68,23,68,27);txt(c,23,28,'Verify this bar measures 50 mm.',size=8)
 def notes(rows):
     for i,(h,a) in enumerate(rows):
@@ -34,14 +34,14 @@ def drawing(board,tx,ty):
         x,y=point(r['x'],r['y']);circle(c,x,y,r['dia']/2,warm if ref.startswith('M') else grey)
         if ref.endswith('.1') and not ref.startswith(('G','M')):c.rect((x-.94)*mm,(y-.94)*mm,1.88*mm,1.88*mm,stroke=1)
     return point,d
-page(1,'Carrier and module fit','Component side. All four carriers share the drilled profile and the same J1/J2 socket locations.')
+page(1,'Carrier and module fit','Component side. All four carriers share the drilled profile and the same J1/J2 post locations.')
 xy,d=drawing('Carrier-Vision',53,168)
 poly(c,[xy(x,y) for x,y in [(6.11,43.14),(28.97,43.14),(28.97,66),(6.11,66)]],warm,.7)
 for bank,(n,x,north) in BANKS.items():
     qx,qy=xy(x+(-1 if north else 1)*(n-1)*1.27,30 if north else 80)
     txt(c,qx-3,qy+(7.5 if north else -7.8),'TB '+bank,size=7.5)
 x,y=xy(6.11,66);txt(c,x-12,y-8,'Nicla J1/J2',size=7)
-notes([('108.80 x 58.00 mm',['Two-layer FR-4, nominal 1.6 mm.','Four 3.20 mm mounting holes.']),('Nicla socket footprint',['2.54 mm pitch, 20.32 mm row centres.','Open slot beneath the module.']),('Orange outline',['22.86 mm square Nicla board.','Vision camera flex extends north.']),('Bench banks',['North: B and E. South: A, C and D.','Square pad denotes pin 1.'])]);c.showPage()
+notes([('106.40 x 58.00 mm',['Two-layer FR-4, nominal 1.6 mm.','Four 3.20 mm mounting holes.']),('Nicla post footprint',['2.54 mm pitch, 20.32 mm row centres.','Open slot beneath the module.']),('Orange outline',['22.86 mm square Nicla board.','Vision camera flex extends north.']),('Bench banks',['North: B and E. South: A, C and D.','Square pad denotes pin 1.'])]);c.showPage()
 for num,b in [(2,'Shield-Prototype'),(3,'Shield-Blank')]:
  page(num,'Prototyping shield' if num==2 else 'Blank workspace shield','Top face. Socket bodies mount on the underside. Pad numbers refer to their electrical mating positions.')
  xy,d=drawing(b,28,160);bare=json.loads((ROOT/'verification/shield-workspace.json').read_text())['blank_mm_top_view']
@@ -78,13 +78,13 @@ def module(tx,ty,underside):
 module(41,98,False);module(108,98,True)
 txt(c,38,130,'COMPONENT SIDE',font='Helvetica-Bold',size=8);txt(c,104,130,'UNDERSIDE',font='Helvetica-Bold',size=8)
 txt(c,32,84,'Datum edge at the bottom of each view. J2 fins are between consecutive J2 holes.',size=8)
-notes([('For J3/J4/J5/PMOD',['Use the model pin map and the','manufacturer pin-1 marking.']),('Vision',['The camera cable protrudes','8.66 mm beyond the north edge.']),('Sense Env',['Airflow slots remain open.','Its J3 is a 12-contact PMOD.']),('Removable module',['Inner rows carry 8 + 9 signals.','Outer rows enforce the SKU code.','See the socket assembly drawing.'])]);c.save()
+notes([('For J3/J4/J5/PMOD',['Use the model pin map and the','manufacturer pin-1 marking.']),('Vision',['The camera cable protrudes','8.66 mm beyond the north edge.']),('Sense Env',['Airflow slots remain open.','Its J3 is a 12-contact PMOD.']),('Module post length',['Cut 17 posts to 14.2 mm.','Set module top 11.0 mm above','the carrier top before soldering.'])]);c.save()
 # Model selection bench cards. Slot IDs are printed on both shields.
 c=Canvas(str(P/'Bench-pin-cards.pdf'),pagesize=landscape(A4))
 for m in MODELS:
     ls=list(csv.DictReader((ROOT/'docs/pinmaps'/(m+'.csv')).open()))
     txt(c,14,193,'GREEN SHOE GARAGE   /   BENCH PIN CARD',font='Helvetica-Bold',size=10)
-    txt(c,14,178,'Nicla '+NAMES[m],font='Helvetica-Bold',size=25);txt(c,14,167,MODELS[m]+'   /   Rev C   /   Channel ID is printed alongside each shield solder pad.',size=10)
+    txt(c,14,178,'Nicla '+NAMES[m],font='Helvetica-Bold',size=25);txt(c,14,167,MODELS[m]+'   /   Rev B   /   Channel ID is printed alongside each shield solder pad.',size=10)
     for b_i,b in enumerate(BANKS):
         xx=14+55*b_i;txt(c,xx,150,'BANK '+b,font='Helvetica-Bold',size=12)
         for i,r in enumerate([r for r in ls if r['channel'].startswith(b)]):

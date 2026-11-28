@@ -1,14 +1,14 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <export version="E">
   <design>
-    <source>/tmp/tmpn6oafz1m/Carrier-Sense-Env.kicad_sch</source>
-    <date>2026-11-26T23:44:48-0500</date>
+    <source>/tmp/tmpxwjjhoh7/Carrier-Sense-Env.kicad_sch</source>
+    <date>2026-11-26T23:23:17-0500</date>
     <tool>Eeschema 9.0.2+dfsg-1</tool>
     <sheet number="1" name="/" tstamps="/">
       <title_block>
         <title>Carrier-Sense-Env</title>
         <company>Green Shoe Garage</company>
-        <rev>C</rev>
+        <rev>B</rev>
         <date/>
         <source>Carrier-Sense-Env.kicad_sch</source>
         <comment number="1" value=""/>
@@ -36,7 +36,7 @@
       <property name="Sheetname" value=""/>
       <property name="Sheetfile" value="Carrier-Sense-Env.kicad_sch"/>
       <sheetpath names="/" tstamps="/"/>
-      <tstamps>f3a3d0b9-1d62-5217-8f05-9f08bcf4a59c</tstamps>
+      <tstamps>3ec03af3-cca5-5835-96ce-f9d940d574d7</tstamps>
     </comp>
     <comp ref="H2">
       <value>Shield male</value>
@@ -50,7 +50,7 @@
       <property name="Sheetname" value=""/>
       <property name="Sheetfile" value="Carrier-Sense-Env.kicad_sch"/>
       <sheetpath names="/" tstamps="/"/>
-      <tstamps>6dc578df-557a-5e98-98aa-29fda9b59526</tstamps>
+      <tstamps>35dc462e-43d8-5d8c-8002-ace1ef69af79</tstamps>
     </comp>
     <comp ref="H3">
       <value>Shield male</value>
@@ -64,7 +64,7 @@
       <property name="Sheetname" value=""/>
       <property name="Sheetfile" value="Carrier-Sense-Env.kicad_sch"/>
       <sheetpath names="/" tstamps="/"/>
-      <tstamps>72744011-b6b8-5fff-b31c-22ae2abffebb</tstamps>
+      <tstamps>e7765701-3169-56d9-8ffc-293c63104196</tstamps>
     </comp>
     <comp ref="H4">
       <value>Shield male</value>
@@ -78,7 +78,7 @@
       <property name="Sheetname" value=""/>
       <property name="Sheetfile" value="Carrier-Sense-Env.kicad_sch"/>
       <sheetpath names="/" tstamps="/"/>
-      <tstamps>81f625f6-4cf8-59f6-bdcd-83d3a2e4f174</tstamps>
+      <tstamps>1ea12773-ce81-56cc-b435-5843dafa3086</tstamps>
     </comp>
     <comp ref="H5">
       <value>Shield male</value>
@@ -92,7 +92,7 @@
       <property name="Sheetname" value=""/>
       <property name="Sheetfile" value="Carrier-Sense-Env.kicad_sch"/>
       <sheetpath names="/" tstamps="/"/>
-      <tstamps>9a367b5b-ad99-52d3-be42-14f7d8082bdf</tstamps>
+      <tstamps>311c9535-3a99-500b-b29e-82edf511e756</tstamps>
     </comp>
     <comp ref="J1">
       <value>Male jumper</value>
@@ -106,7 +106,7 @@
       <property name="Sheetname" value=""/>
       <property name="Sheetfile" value="Carrier-Sense-Env.kicad_sch"/>
       <sheetpath names="/" tstamps="/"/>
-      <tstamps>a948e750-8108-582d-9995-6f05e076a84f</tstamps>
+      <tstamps>beb18aa5-0bf5-5d56-9b8b-f271bb4f7660</tstamps>
     </comp>
     <comp ref="J2">
       <value>Male jumper</value>
@@ -120,7 +120,7 @@
       <property name="Sheetname" value=""/>
       <property name="Sheetfile" value="Carrier-Sense-Env.kicad_sch"/>
       <sheetpath names="/" tstamps="/"/>
-      <tstamps>67999543-d38d-545c-bef5-09f6a48da931</tstamps>
+      <tstamps>edfc3a71-1b9f-56a5-b664-cbfc1d141e0b</tstamps>
     </comp>
     <comp ref="J3">
       <value>Male jumper</value>
@@ -134,7 +134,7 @@
       <property name="Sheetname" value=""/>
       <property name="Sheetfile" value="Carrier-Sense-Env.kicad_sch"/>
       <sheetpath names="/" tstamps="/"/>
-      <tstamps>34f843ae-b325-5051-ab8c-fda11b702e4c</tstamps>
+      <tstamps>24bd44cf-e55e-57f1-94bc-6910c7989a5c</tstamps>
     </comp>
     <comp ref="J4">
       <value>Male jumper</value>
@@ -148,7 +148,7 @@
       <property name="Sheetname" value=""/>
       <property name="Sheetfile" value="Carrier-Sense-Env.kicad_sch"/>
       <sheetpath names="/" tstamps="/"/>
-      <tstamps>84234cf4-0bd6-5a58-993a-88c9f4c2b594</tstamps>
+      <tstamps>41ae48bc-cb67-5776-81c4-512722a634d5</tstamps>
     </comp>
     <comp ref="J5">
       <value>Male jumper</value>
@@ -162,7 +162,7 @@
       <property name="Sheetname" value=""/>
       <property name="Sheetfile" value="Carrier-Sense-Env.kicad_sch"/>
       <sheetpath names="/" tstamps="/"/>
-      <tstamps>4758bc3c-37b8-5b73-a526-d3b9bee6a85e</tstamps>
+      <tstamps>90c099b3-f9e8-5ec6-977b-8db579d32394</tstamps>
     </comp>
     <comp ref="TB1">
       <value>MPT screw terminal</value>
@@ -176,7 +176,7 @@
       <property name="Sheetname" value=""/>
       <property name="Sheetfile" value="Carrier-Sense-Env.kicad_sch"/>
       <sheetpath names="/" tstamps="/"/>
-      <tstamps>9d7f793b-7b70-5ffd-bc9f-11d88967e2ee</tstamps>
+      <tstamps>256add3c-1be2-5891-aef7-974279ec5d8e</tstamps>
     </comp>
     <comp ref="TB2">
       <value>MPT screw terminal</value>
@@ -190,7 +190,7 @@
       <property name="Sheetname" value=""/>
       <property name="Sheetfile" value="Carrier-Sense-Env.kicad_sch"/>
       <sheetpath names="/" tstamps="/"/>
-      <tstamps>b10fbd09-93a3-53a9-8881-66b6294a742a</tstamps>
+      <tstamps>55523ed7-01a3-5569-ab9a-0f860828c0ef</tstamps>
     </comp>
     <comp ref="TB3">
       <value>MPT screw terminal</value>
@@ -204,7 +204,7 @@
       <property name="Sheetname" value=""/>
       <property name="Sheetfile" value="Carrier-Sense-Env.kicad_sch"/>
       <sheetpath names="/" tstamps="/"/>
-      <tstamps>5431f146-cc3e-5888-be1f-49394a1aa48a</tstamps>
+      <tstamps>22720a6e-fd60-5922-97e8-66a64078dfa3</tstamps>
     </comp>
     <comp ref="TB4">
       <value>MPT screw terminal</value>
@@ -218,7 +218,7 @@
       <property name="Sheetname" value=""/>
       <property name="Sheetfile" value="Carrier-Sense-Env.kicad_sch"/>
       <sheetpath names="/" tstamps="/"/>
-      <tstamps>4abf41b2-b9a9-5e7f-8810-0125f006ab22</tstamps>
+      <tstamps>94705c1b-a2aa-5415-ae4c-7f58ca9e6fe0</tstamps>
     </comp>
     <comp ref="TB5">
       <value>MPT screw terminal</value>
@@ -232,13 +232,13 @@
       <property name="Sheetname" value=""/>
       <property name="Sheetfile" value="Carrier-Sense-Env.kicad_sch"/>
       <sheetpath names="/" tstamps="/"/>
-      <tstamps>29a55a5c-546f-5ce3-9045-466d58a332b3</tstamps>
+      <tstamps>eb9ad371-cfee-5b66-84cd-5503f2dc9d82</tstamps>
     </comp>
     <comp ref="W1">
-      <value>W1 keyed female Nicla J1</value>
-      <footprint>GSG:Dock_08</footprint>
+      <value>Nicla J1 solder posts</value>
+      <footprint>GSG:Post_08</footprint>
       <fields>
-        <field name="Footprint">GSG:Dock_08</field>
+        <field name="Footprint">GSG:Post_08</field>
         <field name="Datasheet"/>
         <field name="Description"/>
       </fields>
@@ -246,13 +246,13 @@
       <property name="Sheetname" value=""/>
       <property name="Sheetfile" value="Carrier-Sense-Env.kicad_sch"/>
       <sheetpath names="/" tstamps="/"/>
-      <tstamps>66479654-3248-57a7-9c0c-1d3a9da39e09</tstamps>
+      <tstamps>9c972157-7ddb-5745-a475-4969d5b83618</tstamps>
     </comp>
     <comp ref="W2">
-      <value>W2 female Nicla J2</value>
-      <footprint>GSG:Dock_09</footprint>
+      <value>Nicla J2 solder posts</value>
+      <footprint>GSG:Post_09</footprint>
       <fields>
-        <field name="Footprint">GSG:Dock_09</field>
+        <field name="Footprint">GSG:Post_09</field>
         <field name="Datasheet"/>
         <field name="Description"/>
       </fields>
@@ -260,7 +260,7 @@
       <property name="Sheetname" value=""/>
       <property name="Sheetfile" value="Carrier-Sense-Env.kicad_sch"/>
       <sheetpath names="/" tstamps="/"/>
-      <tstamps>33e875f2-2333-5b15-8ecc-fe99acb46685</tstamps>
+      <tstamps>54b4e736-d0ed-58a6-8f20-41cccbe26ab3</tstamps>
     </comp>
     <comp ref="W3">
       <value>Harness solder lands</value>
@@ -274,7 +274,7 @@
       <property name="Sheetname" value=""/>
       <property name="Sheetfile" value="Carrier-Sense-Env.kicad_sch"/>
       <sheetpath names="/" tstamps="/"/>
-      <tstamps>d72109f1-8754-5519-ab79-e6c6fda1c25a</tstamps>
+      <tstamps>2a230105-2f13-56a6-9642-51b3b8224d25</tstamps>
     </comp>
     <comp ref="W4">
       <value>Harness solder lands</value>
@@ -288,7 +288,7 @@
       <property name="Sheetname" value=""/>
       <property name="Sheetfile" value="Carrier-Sense-Env.kicad_sch"/>
       <sheetpath names="/" tstamps="/"/>
-      <tstamps>2af513af-5666-5c6c-817b-b15bee991e6b</tstamps>
+      <tstamps>241f61d0-86e7-5d49-b036-1ca736c9d8e2</tstamps>
     </comp>
     <comp ref="W5">
       <value>Harness solder lands</value>
@@ -302,7 +302,7 @@
       <property name="Sheetname" value=""/>
       <property name="Sheetfile" value="Carrier-Sense-Env.kicad_sch"/>
       <sheetpath names="/" tstamps="/"/>
-      <tstamps>5f87c839-155c-55f6-befe-eb91bc8e4cc0</tstamps>
+      <tstamps>a83bfbf3-ac97-5e29-a151-d9d0c1c1d0d4</tstamps>
     </comp>
   </components>
   <libparts>
@@ -392,7 +392,7 @@
   </libparts>
   <libraries>
     <library logical="GSG">
-      <uri>/tmp/tmpn6oafz1m/GSG.kicad_sym</uri>
+      <uri>/tmp/tmpxwjjhoh7/GSG.kicad_sym</uri>
     </library>
   </libraries>
   <nets>

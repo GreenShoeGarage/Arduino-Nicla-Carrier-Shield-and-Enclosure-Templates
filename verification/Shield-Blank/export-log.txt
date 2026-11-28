@@ -16,7 +16,6 @@ Checking for labels on more than one wire...
 Checking for undefined netclasses...
 Found 0 violations
 Saved ERC Report to REPO/verification/Shield-Blank/ERC.rpt
-23:44:58: Error: Failed to remove lock file '/tmp/org.kicad.kicad/instances/kicad-cli-9.0' (error 2: No such file or directory)
 
 kicad-cli pcb drc --schematic-parity --exit-code-violations -o REPO/verification/Shield-Blank/DRC-and-parity.rpt EXTRACTED_ZIP/Shield-Blank.kicad_pcb
 Found 0 violations
@@ -116,9 +115,9 @@ Build BVH for holes and vias
 Load Raytracing: board
 Load Raytracing: layers
 Loading 3D models...
-Reload time 0.094 s
+Reload time 0.067 s
 Rendering: 100 %
-Rendering time 0.235 s
+Rendering time 0.216 s
 Successfully created 3D render image
 
 kicad-cli pcb render --width 1600 --height 1120 --side bottom --background opaque -o REPO/docs/previews/Shield-Blank-bottom.jpg EXTRACTED_ZIP/Shield-Blank.kicad_pcb
@@ -193,7 +192,7 @@ Build BVH for holes and vias
 Load Raytracing: board
 Load Raytracing: layers
 Loading 3D models...
-Reload time 0.121 s
+Reload time 0.059 s
 Rendering: 100 %
-Rendering time 0.188 s
+Rendering time 0.215 s
 Successfully created 3D render image

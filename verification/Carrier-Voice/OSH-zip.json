@@ -2,7 +2,7 @@
   "checker_version": 2,
   "counts": {
     "copper_layer_files": 2,
-    "drill_coordinate_records": 234,
+    "drill_coordinate_records": 217,
     "drill_files": 2,
     "errors": 0,
     "files": 9,
@@ -15,8 +15,8 @@
   "files": [
     {
       "aperture_definition_count": 9,
-      "bytes": 16489,
-      "coordinate_command_count": 334,
+      "bytes": 14746,
+      "coordinate_command_count": 263,
       "coordinate_format": {
         "x": "46",
         "y": "46",
@@ -26,13 +26,13 @@
       "kind": "gerber",
       "name": "Carrier-Voice-B_Cu.gbl",
       "role": "B.Cu",
-      "sha256": "58fea7f03586cdd893bf38b0ad9b730b06aff88b8bb6a0b646d2d45bcd9e6b70",
+      "sha256": "c9f3c2bea935083c11f1028f579f53afda37fc967512adf67f7608037dff4531",
       "units": "mm"
     },
     {
       "aperture_definition_count": 8,
-      "bytes": 7008,
-      "coordinate_command_count": 209,
+      "bytes": 6603,
+      "coordinate_command_count": 192,
       "coordinate_format": {
         "x": "46",
         "y": "46",
@@ -42,13 +42,13 @@
       "kind": "gerber",
       "name": "Carrier-Voice-B_Mask.gbs",
       "role": "B.Mask",
-      "sha256": "85e94b0a4e99ee46e38d92b7b1e20015c2cb45b9d589f3afbdadeb1687ec9de2",
+      "sha256": "9795c7849e7475aa092ac41ddde39ee1dc4fb2b83d42d1621bf19ff327891bb9",
       "units": "mm"
     },
     {
       "aperture_definition_count": 9,
-      "bytes": 92195,
-      "coordinate_command_count": 3753,
+      "bytes": 91790,
+      "coordinate_command_count": 3736,
       "coordinate_format": {
         "x": "46",
         "y": "46",
@@ -58,12 +58,12 @@
       "kind": "gerber",
       "name": "Carrier-Voice-B_Silkscreen.gbo",
       "role": "B.Silkscreen",
-      "sha256": "755a22c93fadadaf5f29a39c620a958451b25e151782a001dd9f8f199e0b31fa",
+      "sha256": "b4777ac9d34e601ee620f96f5b19562f046fc71f290d525f40a4328b844e5339",
       "units": "mm"
     },
     {
       "aperture_definition_count": 1,
-      "bytes": 1372,
+      "bytes": 1368,
       "coordinate_command_count": 36,
       "coordinate_format": {
         "x": "46",
@@ -74,13 +74,13 @@
       "kind": "gerber",
       "name": "Carrier-Voice-Edge_Cuts.gm1",
       "role": "Edge.Cuts",
-      "sha256": "f067b59453c3e488e8e166d78f197a898df42b55089420debdaeac31a271d867",
+      "sha256": "08db9cdf0ecf7026b7a5d89955f80b347b912b446da8c34bb8603f1ec45ca2d8",
       "units": "mm"
     },
     {
       "aperture_definition_count": 9,
-      "bytes": 22077,
-      "coordinate_command_count": 544,
+      "bytes": 21262,
+      "coordinate_command_count": 511,
       "coordinate_format": {
         "x": "46",
         "y": "46",
@@ -90,13 +90,13 @@
       "kind": "gerber",
       "name": "Carrier-Voice-F_Cu.gtl",
       "role": "F.Cu",
-      "sha256": "1892e10c2d3e871186f2ce0be4ef0f91591986b57d95e99db998f8ce0dffe7f0",
+      "sha256": "f45ba2ff57385d32e8d875eea45e509f7666a24bf885a895d658593418864db1",
       "units": "mm"
     },
     {
       "aperture_definition_count": 8,
-      "bytes": 7008,
-      "coordinate_command_count": 209,
+      "bytes": 6603,
+      "coordinate_command_count": 192,
       "coordinate_format": {
         "x": "46",
         "y": "46",
@@ -106,13 +106,13 @@
       "kind": "gerber",
       "name": "Carrier-Voice-F_Mask.gts",
       "role": "F.Mask",
-      "sha256": "b3659949cb0b0c49f19ab1ad5494d39b8a1fb995407350a128ac9ca466eb6d80",
+      "sha256": "7d95deea62d05ccca988ad4e525370b0c58d013b94b276a04a39d2d966dbed31",
       "units": "mm"
     },
     {
       "aperture_definition_count": 10,
-      "bytes": 137101,
-      "coordinate_command_count": 5613,
+      "bytes": 136840,
+      "coordinate_command_count": 5602,
       "coordinate_format": {
         "x": "46",
         "y": "46",
@@ -122,7 +122,7 @@
       "kind": "gerber",
       "name": "Carrier-Voice-F_Silkscreen.gto",
       "role": "F.Silkscreen",
-      "sha256": "daf2583105df937406ac8229b2b5c5e33765eac582fe1d38473d9e2eb0b4d4a1",
+      "sha256": "d7c0b9dc9a9bf9a2b7fefd95fdac5595dd6ddb0e2613ba3a23ee2b06f21ab1da",
       "units": "mm"
     },
     {
@@ -132,19 +132,19 @@
       "name": "Carrier-Voice-NPTH.drl",
       "plating": "NPTH",
       "role": "drill",
-      "sha256": "171a6088c128f0aa85ec0a62a0323a178b6be58b093dce7bae26fe904d242972",
+      "sha256": "d4dc1ef7873e5af404cabb62f6414129edd8b07503607216cd756783d516b4f4",
       "slot_record_count": 0,
       "tool_count": 1,
       "units": "mm"
     },
     {
-      "bytes": 3536,
-      "coordinate_record_count": 230,
+      "bytes": 3297,
+      "coordinate_record_count": 213,
       "kind": "excellon",
       "name": "Carrier-Voice-PTH.drl",
       "plating": "PTH",
       "role": "drill",
-      "sha256": "f8b711e53daffbe25e56e122e3a0f6234323bb09419f3a56291017882d5835cb",
+      "sha256": "a5546d3868e256cd8e4fe39ebca69bcce74809ef7511f64925b4a7d75cfb39e4",
       "slot_record_count": 0,
       "tool_count": 4,
       "units": "mm"
@@ -163,5 +163,5 @@
   "source": "Carrier-Voice-OSH-Park.zip",
   "status": "structural_pass",
   "warnings": [],
-  "tested_zip_sha256": "e07767a503856c277ff3fe65dca2fb8de02b2575f505c2bcb04c702e0c6b3481"
+  "tested_zip_sha256": "b22c442fe9fe43edad7a3606cfc9b40e7f7f1fd962bc45a9372540875a50e0b0"
 }

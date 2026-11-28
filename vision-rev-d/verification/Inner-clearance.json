@@ -1,6 +1,0 @@
-{
-  "minimum_mm": 0.445,
-  "OSH_Park_requirement_mm": 0.254,
-  "result": "PASS",
-  "basis": "All plated barrels vs foreign copper on both inner layers. Rectangular pad envelope is conservative for rounded terminals."
-}

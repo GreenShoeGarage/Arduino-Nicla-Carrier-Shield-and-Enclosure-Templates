@@ -1,4 +1,0 @@
-ref,qty,part,manufacturer,description,side,footprint
-AUX2,1,TSW-109-07-G-D,Samtec,"18-pin plug, set post projection to 4.50 mm before soldering",bottom,VisionAuxPlug
-L1,1,integral plated lands,,18 numbered module wire terminations,top,ModuleBondLands
-CL1,1,integral plated lands,,Nine separate capture holes for the existing Vision J2 posts,top,VisionJ2Anchor

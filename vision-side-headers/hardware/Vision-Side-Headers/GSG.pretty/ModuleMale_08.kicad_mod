@@ -1,1 +1,0 @@
-(footprint "ModuleMale_08"(version 20241229)(generator "pcbnew")(layer "F.Cu")(attr board_only exclude_from_pos_files exclude_from_bom)(model "${KIPRJMOD}/models/ModuleMale_08.step"(offset(xyz 0 0 8.53))(scale(xyz 1 1 1))(rotate(xyz 0 0 0))))

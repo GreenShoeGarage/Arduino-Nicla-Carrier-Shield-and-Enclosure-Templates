@@ -3,8 +3,9 @@ Sense ME,1,Arduino,ABX00050,Select the matching Nicla and carrier PCB.
 Vision,1,Arduino,ABX00051,Select the matching Nicla and carrier PCB.
 Voice,1,Arduino,ABX00061,Select the matching Nicla and carrier PCB.
 Sense Env,1,Arduino,ABX00089,Select the matching Nicla and carrier PCB.
-All,1,Green Shoe Garage,Rev C carrier PCB,Select exact model. Board BOM specifies all purchased header and terminal line items.
-All,1,Green Shoe Garage,Rev C Shield-Prototype or Shield-Blank,Choose one. Board BOM specifies all five underside female headers.
+All,1,Green Shoe Garage,Rev B carrier PCB,Select exact model. Board BOM specifies all purchased header and terminal line items.
+All,1,Green Shoe Garage,Rev B Shield-Prototype or Shield-Blank,Choose one. Board BOM specifies all five underside female headers.
+All,17 cut pieces,Belden,8021,22 AWG uninsulated tinned copper. Cut 14.2 mm per post. W1/W2 items in carrier BOM are the same material.
 All,As routed,Jonard Tools,R30W-0100,"30 AWG insulated solid wire for castellated fins, battery pads, auxiliary test pads and PMOD according to pin map."
 All,1,JST,SHR-05V-S-B,"ESLOV J5 cable housing, five positions, 1.00 mm pitch."
 All,5,JST,ASSHSSH28K152,SH double-ended 28 AWG 152 mm lead. Cut one terminal off each lead for W4 solder termination.
@@ -18,24 +19,3 @@ All,As required,3M,5413,Optional polyimide tape for insulated lead retention und
 All,About 13 g printed plus purge,Generic PETG,,"Unfilled PETG, 1.75 mm. One base and one bezel. See assembly guide for process."
 Sense ME / Vision / Voice,Bench accessory,Owner supplied,,Micro-B data cable. Check mould width and height against the specified simultaneous plug envelopes.
 Vision,1 supplied with module,Arduino,ABX00051 antenna accessory,Use native U.FL and place radiator outside frame. No RF extension on the carrier.
-All,1,Samtec,TSW-108-07-G-D,MH8 on the removable module. Prepare the three non-electrical keys according to the model code. See carrier BOM.
-All,1,Samtec,TSW-109-07-G-S,MH9 on removable Nicla. Adjust all nine signal post protrusions in a jig. See carrier BOM.
-All,1 each,Samtec,SSW-108-01-G-D / SSW-109-01-G-D,"W1 and W2 female carrier docks. 8 + 9 signal contacts, with outboard polarization rows. Same items as carrier BOM."
-All,3 wheels,Samtec,PK-01-06,Six socket polarizers per wheel. Install 5 in W1 and 9 in W2.
-All,As routed,Alpha Wire,5852 SL005,28 AWG stranded PTFE for external Micro-Fit harness and carrier-side wires. Splice fine pad leads away from the module and strain-relieve.
-sense-me,1,Molex,43025-1200,AUX 12-circuit keyed housing. Carrier side: recessed female contacts.
-sense-me,1,Molex,43020-1200,AUX 12-circuit keyed housing. Removable module side: male contacts.
-sense-me,12,Molex,43030-0011,"AUX female carrier contacts; 26–30 AWG stranded, gold."
-sense-me,12,Molex,43031-0011,"AUX male module contacts; 26–30 AWG stranded, gold."
-vision,1,Molex,43025-1000,AUX 10-circuit keyed housing. Carrier side: recessed female contacts.
-vision,1,Molex,43020-1000,AUX 10-circuit keyed housing. Removable module side: male contacts.
-vision,10,Molex,43030-0011,"AUX female carrier contacts; 26–30 AWG stranded, gold."
-vision,10,Molex,43031-0011,"AUX male module contacts; 26–30 AWG stranded, gold."
-voice,1,Molex,43025-1400,AUX 14-circuit keyed housing. Carrier side: recessed female contacts.
-voice,1,Molex,43020-1400,AUX 14-circuit keyed housing. Removable module side: male contacts.
-voice,9,Molex,43030-0011,"AUX female carrier contacts; 26–30 AWG stranded, gold."
-voice,9,Molex,43031-0011,"AUX male module contacts; 26–30 AWG stranded, gold."
-sense-env,1,Molex,43025-2000,AUX 20-circuit keyed housing. Carrier side: recessed female contacts.
-sense-env,1,Molex,43020-2000,AUX 20-circuit keyed housing. Removable module side: male contacts.
-sense-env,20,Molex,43030-0011,"AUX female carrier contacts; 26–30 AWG stranded, gold."
-sense-env,20,Molex,43031-0011,"AUX male module contacts; 26–30 AWG stranded, gold."

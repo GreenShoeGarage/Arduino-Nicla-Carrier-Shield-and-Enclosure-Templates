@@ -26,7 +26,7 @@
       "kind": "gerber",
       "name": "Shield-Prototype-B_Cu.gbl",
       "role": "B.Cu",
-      "sha256": "5e09de792f73ed7ab7c628914c49e49580c5b63f7656ffd93ebd0b6bec2300a8",
+      "sha256": "d27732c809e1bb98f7049d65eabc4537b6c5f19e4cbad16a3a23316a0b26482f",
       "units": "mm"
     },
     {
@@ -42,7 +42,7 @@
       "kind": "gerber",
       "name": "Shield-Prototype-B_Mask.gbs",
       "role": "B.Mask",
-      "sha256": "e1b7396784791c8f34dfc80260269f4097c9401d5f48ad95c5f9e2acfff56b3a",
+      "sha256": "126e15abde3f0257c0ea8825e628ce020d1479fb0aaa4f6b611d50d546a9b4be",
       "units": "mm"
     },
     {
@@ -58,7 +58,7 @@
       "kind": "gerber",
       "name": "Shield-Prototype-B_Silkscreen.gbo",
       "role": "B.Silkscreen",
-      "sha256": "b0eb6e5239eac04a07c142d7b0216aa354cb2c3abceaaa30bdea59d685e12002",
+      "sha256": "3f5fb38b4068b8506aca080d9e5b6d926584bedfb40f6094b9834bdecd4627c7",
       "units": "mm"
     },
     {
@@ -74,7 +74,7 @@
       "kind": "gerber",
       "name": "Shield-Prototype-Edge_Cuts.gm1",
       "role": "Edge.Cuts",
-      "sha256": "8b9a5d92042cefd93b890ec99d55f2808ac9e306100b6f78f85e94b4e39eda00",
+      "sha256": "11df9fd43caa876a73b94a00305fedb3b3b21da8e8f46ed5b0e154e561c7e831",
       "units": "mm"
     },
     {
@@ -90,7 +90,7 @@
       "kind": "gerber",
       "name": "Shield-Prototype-F_Cu.gtl",
       "role": "F.Cu",
-      "sha256": "784791b4e269720391076a8a06aa93efe45d9e5eb4cc0dad29671a2113a8b8f6",
+      "sha256": "2e9f2a16b45100de764c63b213992b8aaa0a5b70c3f6a729fbfcd88e4c0110f3",
       "units": "mm"
     },
     {
@@ -106,13 +106,13 @@
       "kind": "gerber",
       "name": "Shield-Prototype-F_Mask.gts",
       "role": "F.Mask",
-      "sha256": "aacb70a19f32b38f7106290945ec611749bd5605c54520874ccb19a1dad7654a",
+      "sha256": "f5fa568d5037b79a8aa56f9d52a1d13baa767132466776da630b06645caf37ad",
       "units": "mm"
     },
     {
       "aperture_definition_count": 5,
-      "bytes": 63762,
-      "coordinate_command_count": 2614,
+      "bytes": 63906,
+      "coordinate_command_count": 2620,
       "coordinate_format": {
         "x": "46",
         "y": "46",
@@ -122,7 +122,7 @@
       "kind": "gerber",
       "name": "Shield-Prototype-F_Silkscreen.gto",
       "role": "F.Silkscreen",
-      "sha256": "ad2d24f5e652fd66cd4faa626761a36e5c574acbac2612a8dedcb908866aa65f",
+      "sha256": "b5e4a530d14dcbf3b862bbca62eeb55e99e0d3c83bfb775f0dbc8aaf39648d4f",
       "units": "mm"
     },
     {
@@ -132,7 +132,7 @@
       "name": "Shield-Prototype-PTH.drl",
       "plating": "PTH",
       "role": "drill",
-      "sha256": "e573220dac0dc6d06d05624dc9dab40379947fe626a96ca60c7901a035898cf3",
+      "sha256": "6188c9cb6fc9acf57c1138285f53945dff43e37fb05c62d6cb38402ca142845c",
       "slot_record_count": 0,
       "tool_count": 2,
       "units": "mm"
@@ -151,5 +151,5 @@
   "source": "Shield-Prototype-OSH-Park.zip (extracted)",
   "status": "structural_pass",
   "warnings": [],
-  "tested_zip_sha256": "60a95865f1f8e9317d430d6a0ec5eb4e659d663a2eefecdce2b2302ef3283669"
+  "tested_zip_sha256": "19d9ceb640ad4f1b1b404c6f08ad9fca44f4e8a87c4aae2d297d0125602779db"
 }

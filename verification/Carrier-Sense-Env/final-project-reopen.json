@@ -1,7 +1,7 @@
 {
   "project": "Carrier-Sense-Env",
-  "archive_sha256": "178d4820617e8f09140e18223606f7a2755c1e04db240de2e462167bdbee7284",
-  "archive_members": 39,
+  "archive_sha256": "3c800e7833d9134919d266af33265a64ae046657a2a45a98c1ddb895f5b8d8bf",
+  "archive_members": 35,
   "project_content": "All packaged member bytes match editable source and all referenced PCB model files exist",
   "erc": "PASS",
   "drc_and_schematic_parity": "PASS",

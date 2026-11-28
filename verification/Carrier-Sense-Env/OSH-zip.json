@@ -2,7 +2,7 @@
   "checker_version": 2,
   "counts": {
     "copper_layer_files": 2,
-    "drill_coordinate_records": 234,
+    "drill_coordinate_records": 217,
     "drill_files": 2,
     "errors": 0,
     "files": 9,
@@ -15,8 +15,8 @@
   "files": [
     {
       "aperture_definition_count": 9,
-      "bytes": 16464,
-      "coordinate_command_count": 334,
+      "bytes": 14716,
+      "coordinate_command_count": 263,
       "coordinate_format": {
         "x": "46",
         "y": "46",
@@ -26,13 +26,13 @@
       "kind": "gerber",
       "name": "Carrier-Sense-Env-B_Cu.gbl",
       "role": "B.Cu",
-      "sha256": "60e943693f3a2d311bfe41c957516ba3ed7bb7d0316e2775704d3c290f49fdca",
+      "sha256": "af64363abee2b9f747acc55baed36d9dac9502a8a642359fbd1f88689fa4c9c6",
       "units": "mm"
     },
     {
       "aperture_definition_count": 8,
-      "bytes": 7007,
-      "coordinate_command_count": 209,
+      "bytes": 6602,
+      "coordinate_command_count": 192,
       "coordinate_format": {
         "x": "46",
         "y": "46",
@@ -42,13 +42,13 @@
       "kind": "gerber",
       "name": "Carrier-Sense-Env-B_Mask.gbs",
       "role": "B.Mask",
-      "sha256": "27e553a35744317a72b51d2cf95bfd7227ae82190fe96e657101c54664b0a49d",
+      "sha256": "3bfd07121ef5af13552a40996b7f5aaa744e2b71efe391aa100a4e8283348aa8",
       "units": "mm"
     },
     {
       "aperture_definition_count": 9,
-      "bytes": 105053,
-      "coordinate_command_count": 4289,
+      "bytes": 104648,
+      "coordinate_command_count": 4272,
       "coordinate_format": {
         "x": "46",
         "y": "46",
@@ -58,12 +58,12 @@
       "kind": "gerber",
       "name": "Carrier-Sense-Env-B_Silkscreen.gbo",
       "role": "B.Silkscreen",
-      "sha256": "8eb0d1b9f4788c91030a997718378253ff007d2af1084ea00a3b10fd8b70b081",
+      "sha256": "5afca13a0e8bceb9dd7c9a883b838e941baac683f8a81df88cb488b0b9527603",
       "units": "mm"
     },
     {
       "aperture_definition_count": 1,
-      "bytes": 1376,
+      "bytes": 1372,
       "coordinate_command_count": 36,
       "coordinate_format": {
         "x": "46",
@@ -74,13 +74,13 @@
       "kind": "gerber",
       "name": "Carrier-Sense-Env-Edge_Cuts.gm1",
       "role": "Edge.Cuts",
-      "sha256": "4c94b5cf0063578e35c51b3e45b83b371339b40c292549ae8897fca78a7e0f3e",
+      "sha256": "060261b06c33d781b33152d74305c42ff99c4c7b81d5fcab9b0e99cd13354ed8",
       "units": "mm"
     },
     {
       "aperture_definition_count": 9,
-      "bytes": 22036,
-      "coordinate_command_count": 544,
+      "bytes": 21216,
+      "coordinate_command_count": 511,
       "coordinate_format": {
         "x": "46",
         "y": "46",
@@ -90,13 +90,13 @@
       "kind": "gerber",
       "name": "Carrier-Sense-Env-F_Cu.gtl",
       "role": "F.Cu",
-      "sha256": "c488c93f725e7576d3bf70909d73fe5bf4e3b7cc3c831647b6e642843652c10d",
+      "sha256": "da0fd54d70a6d02503d94fb47663570b0c197d92fa9370f6c40a8945deb0053d",
       "units": "mm"
     },
     {
       "aperture_definition_count": 8,
-      "bytes": 7007,
-      "coordinate_command_count": 209,
+      "bytes": 6602,
+      "coordinate_command_count": 192,
       "coordinate_format": {
         "x": "46",
         "y": "46",
@@ -106,13 +106,13 @@
       "kind": "gerber",
       "name": "Carrier-Sense-Env-F_Mask.gts",
       "role": "F.Mask",
-      "sha256": "54369ff9db06e3bb1532028eb47a167eb2c9d57d36a2dfd00d36de64301130e3",
+      "sha256": "789975d7c93dd8939a538e37ac208091e11c69e99c068e052952b90737597887",
       "units": "mm"
     },
     {
       "aperture_definition_count": 10,
-      "bytes": 139308,
-      "coordinate_command_count": 5705,
+      "bytes": 139047,
+      "coordinate_command_count": 5694,
       "coordinate_format": {
         "x": "46",
         "y": "46",
@@ -122,7 +122,7 @@
       "kind": "gerber",
       "name": "Carrier-Sense-Env-F_Silkscreen.gto",
       "role": "F.Silkscreen",
-      "sha256": "4a7b9f8762484de3246de9f11ea2961abca4097d30dbe3d71bac5962fcc09275",
+      "sha256": "fc8b9ec9b580841444b2203e1f5e084994bdb8592bbb5ec76e7346c9f7ae8aa5",
       "units": "mm"
     },
     {
@@ -132,19 +132,19 @@
       "name": "Carrier-Sense-Env-NPTH.drl",
       "plating": "NPTH",
       "role": "drill",
-      "sha256": "c9f7bc5f0a61de02237ca2f3150ea7ec53304751076022969cd3f0e97be137eb",
+      "sha256": "5576f66569df091cd5f4f339ebe76f51160ce356655c67cb5fd968446b90392f",
       "slot_record_count": 0,
       "tool_count": 1,
       "units": "mm"
     },
     {
-      "bytes": 3536,
-      "coordinate_record_count": 230,
+      "bytes": 3297,
+      "coordinate_record_count": 213,
       "kind": "excellon",
       "name": "Carrier-Sense-Env-PTH.drl",
       "plating": "PTH",
       "role": "drill",
-      "sha256": "2a81142412e7832ccf316ddc08b1c14d2477b3f4f5d5bc0306e88ca03b0d27f0",
+      "sha256": "6a087b832b1f237729f0a22f196d13ab293ef0401d6234314df37581d9493853",
       "slot_record_count": 0,
       "tool_count": 4,
       "units": "mm"
@@ -163,5 +163,5 @@
   "source": "Carrier-Sense-Env-OSH-Park.zip",
   "status": "structural_pass",
   "warnings": [],
-  "tested_zip_sha256": "70effc730cbc5bc64d78d6c7191077bafc0570fc3596543e93d7f72bfb6f4360"
+  "tested_zip_sha256": "3330b5f0e69cc6a48c750993b762f9b88b363961cc377650c7e4c84ed136d854"
 }

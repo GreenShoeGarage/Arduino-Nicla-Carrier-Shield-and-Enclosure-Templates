@@ -14,7 +14,7 @@ def collect(f):
             ref=fp.GetReference()
             for j,a in enumerate(fp.Pads()):
                 q=a.GetPosition();diam=a.GetDrillSize().x;net=a.GetNetname().lstrip('/')
-                key=ref+'.'+(a.GetNumber() or ('key'+str(j+1) if ref in ('W1','W2') else str(j+1)))
+                key=ref+'.'+(a.GetNumber() or str(j+1))
                 pads[key]=dict(x=mm(q.x),y=mm(q.y),dia=mm(diam),net=net,back=fp.GetLayer()==k.B_Cu)
                 box=a.GetBoundingBox()
                 obstacles.append([mm(box.GetLeft()),mm(box.GetTop()),mm(box.GetRight()),mm(box.GetBottom())])

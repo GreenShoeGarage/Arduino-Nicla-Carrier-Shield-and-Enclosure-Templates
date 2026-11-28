@@ -5,7 +5,7 @@ import hashlib,uuid,json,shutil,sys,csv,math,re
 from pathlib import Path
 from layout import *
 from contacts import contacts,csvout
-def uid(s):return str(uuid.uuid5(uuid.NAMESPACE_URL,'gsg/nicla/revC/'+s))
+def uid(s):return str(uuid.uuid5(uuid.NAMESPACE_URL,'gsg/nicla/revB/'+s))
 def form(s):return str(round(s,5))
 def vec(x,y):return k.VECTOR2I(k.FromMM(x),k.FromMM(y))
 def effects(sz=1.27,hide=False):
@@ -28,11 +28,7 @@ def make_mod(folder,kind,n):
         # Local envelope STEP is generated with the project, one source per footprint.
         t=re.sub(r'\$\{KICAD9_3DMODEL_DIR\}/[^"]+\.step',r'${KIPRJMOD}/models/'+name+'.step',t)
         f.write_text(t);return name
-    if kind=='Dock':
-        # The electrical row is numbered in Nicla order; isolated outer tails are unnumbered.
-        off=-2.54 if n==8 else 2.54
-        coords=[(2.54*i,0,str(i+1)) for i in range(n)]+[(2.54*i,off,'') for i in range(n)]
-    elif kind=='Grid':
+    if kind=='Grid':
         coords=[(x-GRID_ORIGIN[0],y-GRID_ORIGIN[1],'') for x,y in grid()]
     elif kind=='Mount':coords=[(0,0,'')]
     else:coords=[(2.54*i,0,str(i+1)) for i in range(n)]
@@ -42,10 +38,9 @@ def make_mod(folder,kind,n):
         dia=3.2 if kind=='Mount' else (1.6 if kind in ('Grid','Land','Wire') else 1.7)
         shape='rect' if i=='1' else 'circle'
         pads.append(f'(pad "{i}" {"np_thru_hole" if kind=="Mount" else "thru_hole"} {shape} (at {form(x)} {form(y)}) (size {dia} {dia}) (drill {drill}) (layers "*.Cu" "*.Mask"))')
-    if kind in ('Male','Socket','Post','Dock'):
+    if kind in ('Male','Socket','Post'):
         for layer,half,lw in [('F.Fab',1.27,.1),('F.CrtYd',1.52,.05)]:
-            lo=min(0,off) if kind=='Dock' else 0;hi=max(0,off) if kind=='Dock' else 0
-            art.append(f'(fp_rect (start {-half} {lo-half})(end {form((n-1)*2.54+half)} {hi+half})(stroke(width {lw})(type default))(fill none)(layer "{layer}"))')
+            art.append(f'(fp_rect (start {-half} {-half})(end {form((n-1)*2.54+half)} {half})(stroke(width {lw})(type default))(fill none)(layer "{layer}"))')
         art.append(f'(model "${{KIPRJMOD}}/models/{name}.step"(offset(xyz 0 0 0))(scale(xyz 1 1 1))(rotate(xyz 0 0 0)))')
     else:
         # Define a courtyard around the pads (one contiguous field for the grid).
@@ -74,7 +69,6 @@ def board(model):
         if chs is not None:
             fp.SetPath(k.KIID_PATH('/'+uid(title+'/'+ref)))
             for p in fp.Pads():
-                if not p.GetNumber():continue
                 ch=chs[int(p.GetNumber())-1]
                 if ch not in nets:
                     net=k.NETINFO_ITEM(b,'/'+ch);b.Add(net);nets[ch]=net
@@ -109,18 +103,18 @@ def board(model):
             hp=piece('H'+str(idx),'Male',n,(x0,sy),o,cs,value='Shield male')
             if bank in 'AB':
                 xx=7.38 if bank=='A' else 27.7
-                wp=piece('W'+str(idx),'Dock',n,(xx,post(1)),90,cs,value='W1 keyed female Nicla J1' if bank=='A' else 'W2 female Nicla J2')
+                wp=piece('W'+str(idx),'Post',n,(xx,post(1)),90,cs,value='Nicla J1 solder posts' if bank=='A' else 'Nicla J2 solder posts')
             else:wp=piece('W'+str(idx),'Wire',n,(x0,53.30 if north else 55.84),o,cs,value='Harness solder lands')
             for i,ch in enumerate(cs,1):
                 xx=lane(bank,i);yy=post(i);assert all(abs(v[i][0]-xx)<1e-4 for v in [tp,jp,hp])
                 trace(ch,tp[i],jp[i],k.F_Cu);trace(ch,jp[i],hp[i],k.F_Cu)
                 if bank=='A':
-                    spine=-2.05+.70*(i-1);cy=78.70-.66*(i-1)
-                    trace(ch,wp[i],(6.11,yy+1.27),k.F_Cu);trace(ch,(6.11,yy+1.27),(spine,yy+1.27),k.F_Cu);via(ch,spine,yy+1.27)
-                    trace(ch,(spine,yy+1.27),(spine,cy),k.B_Cu);trace(ch,(spine,cy),(xx,cy),k.B_Cu)
+                    spine=.80+.70*(i-1);cy=78.70-.66*(i-1)
+                    trace(ch,wp[i],(spine,yy),k.F_Cu);via(ch,spine,yy)
+                    trace(ch,(spine,yy),(spine,cy),k.B_Cu);trace(ch,(spine,cy),(xx,cy),k.B_Cu)
                     via(ch,xx,cy);trace(ch,(xx,cy),hp[i],k.F_Cu)
                 elif bank=='B':
-                    trace(ch,wp[i],(28.97,yy+1.27),k.B_Cu);trace(ch,(28.97,yy+1.27),(31.51,yy+1.27),k.B_Cu);trace(ch,(31.51,yy+1.27),(32.78,yy),k.B_Cu);trace(ch,(32.78,yy),(xx,yy),k.B_Cu);via(ch,xx,yy);trace(ch,(xx,yy),hp[i],k.F_Cu)
+                    trace(ch,wp[i],(xx,yy),k.B_Cu);via(ch,xx,yy);trace(ch,(xx,yy),hp[i],k.F_Cu)
                 else:trace(ch,wp[i],hp[i],k.F_Cu)
                 sig=ch.split('_',1)[1]
                 # The outside edge ID serves the terminal and the ID between H/J serves the jumper.
@@ -128,35 +122,28 @@ def board(model):
                 silk(bank+str(i),xx,38.80 if north else 71.20,.82)
                 silk(sig,xx,47.3 if north else 61.25,.82,90,k.B_SilkS)
     if shield:
-        silk('NICLA / C',96.4,41.3,.92)
+        silk('NICLA / B',96.4,41.3,.92)
         if model=='prototype':piece('G1','Grid',GRID_COLS*GRID_ROWS,GRID_ORIGIN,0)
     else:
         module_model='Nicla-'+MODELS[model]
-        shell=json.loads((ROOT/'reference/arduino-step-envelopes-mm.json').read_text());mount_z=13.37-shell[model]['Board'][2]
         md=f'''(footprint "{module_model}"(version 20241229)(generator "pcbnew")(layer "F.Cu")(attr board_only exclude_from_pos_files exclude_from_bom)
             (property "Reference" "MOD**"(at 0 0)(layer "F.SilkS"){effects(1,True)})
             (property "Value" "{module_model}"(at 0 0)(layer "F.Fab"){effects(1,True)})
-            (model "${{KIPRJMOD}}/models/{module_model}.step"(offset(xyz 0 0 {mount_z:.5f}))(scale(xyz 1 1 1))(rotate(xyz 0 0 0))))'''
+            (model "${{KIPRJMOD}}/models/{module_model}.step"(offset(xyz 0 0 11))(scale(xyz 1 1 1))(rotate(xyz 0 0 0))))'''
         (fpdir/(module_model+'.kicad_mod')).write_text(md)
         f=k.FootprintLoad(str(fpdir),module_model);f.SetFPID(k.LIB_ID('GSG',module_model));f.SetReference('MOD1');f.SetPosition(vec(*MODULE));f.Reference().SetVisible(False);b.Add(f)
-        for number in (8,9):
-            # Separate removable bodies make the module/connector assembly explicit in STEP.
-            name=f'ModuleMale_{number:02}'
-            mod=f'(footprint "{name}"(version 20241229)(generator "pcbnew")(layer "F.Cu")(attr board_only exclude_from_pos_files exclude_from_bom)(model "${{KIPRJMOD}}/models/{name}.step"(offset(xyz 0 0 8.53))(scale(xyz 1 1 1))(rotate(xyz 0 0 0))))'
-            (fpdir/(name+'.kicad_mod')).write_text(mod)
-            part=k.FootprintLoad(str(fpdir),name);part.SetFPID(k.LIB_ID('GSG',name));part.SetReference('MH'+str(number));part.SetPosition(vec(*MODULE));part.Reference().SetVisible(False);part.Value().SetVisible(False);b.Add(part)
         for j,xy in enumerate(HOLES):piece('M'+str(j+1),'Mount',1,xy,0)
         silk('NICLA '+NAMES[model].upper(),20.8,73.6,1.05)
-        silk(MODELS[model]+' / REV C',20.8,76.0,.85)
+        silk(MODELS[model]+' / REV B',20.8,76.0,.85)
         silk('GREEN SHOE GARAGE',44.5,58,.85)
-        silk('J2.1',33.15,post(1),.81);silk('J2.9',33.15,post(9),.81)
+        silk('J2.1',30.65,post(1),.81);silk('J2.9',30.65,post(9),.81)
         silk('J1.1',5.4,68,.81)
     k.SaveBoard(str(path/(title+'.kicad_pcb')),b)
     # Logical design. All long parallel pin rows use explicitly named one-contact nets.
     ns=sorted({x[2] for x in info});(path/'GSG.kicad_sym').write_text('(kicad_symbol_lib(version 20241209)(generator kicad_symbol_editor)\n'+'\n'.join(symdef(n,False) for n in ns)+')')
     (path/'fp-lib-table').write_text('(fp_lib_table(version 7)(lib(name "GSG")(type "KiCad")(uri "${KIPRJMOD}/GSG.pretty")(options "")(descr "Project footprints")))\n')
     (path/'sym-lib-table').write_text('(sym_lib_table(version 7)(lib(name "GSG")(type "KiCad")(uri "${KIPRJMOD}/GSG.kicad_sym")(options "")(descr "Passive interfaces")))\n')
-    sch=[f'(kicad_sch(version 20250114)(generator eeschema)(uuid {root})(paper "A3")(title_block(title "{title}")(rev "C")(company "Green Shoe Garage"))(lib_symbols '+''.join(symdef(n,True) for n in ns)+')']
+    sch=[f'(kicad_sch(version 20250114)(generator eeschema)(uuid {root})(paper "A3")(title_block(title "{title}")(rev "B")(company "Green Shoe Garage"))(lib_symbols '+''.join(symdef(n,True) for n in ns)+')']
     def annotation(txt,x,y,size):return f'(text "{txt}"(at {x} {y} 0)(effects(font(size {size} {size}))(justify left))(uuid {uid(title+txt)}))'
     sch.append(annotation('GREEN SHOE GARAGE  /  '+title,18,18,3.8));sch.append(annotation('Independent physical contacts. Read the model pin map before applying power.',18,26,1.6))
     for ref,kind,n,cs,foot,value in info:
@@ -176,12 +163,9 @@ def board(model):
     (path/(title+'.kicad_pro')).write_text(json.dumps(pro,indent=2))
     bom=[]
     for ref,kind,n,cs,foot,value in info:
-        mpn={'Dock':f'SSW-1{n:02}-01-G-D','Male':f'TSW-1{n:02}-07-G-S','Socket':f'SSW-1{n:02}-01-G-S','Terminal':{8:'1725711',9:'1725724',10:'1725737',12:'1725753'}[n],'Post':'8021','Wire':'integral plated hole','Land':'integral plated hole'}[kind]
-        bom.append(dict(ref=ref,qty=n if kind=='Post' else 1,part=mpn,manufacturer='Samtec' if kind in ('Dock','Socket','Male') else ('Phoenix Contact' if kind=='Terminal' else ('Belden' if kind=='Post' else '')),description=value,side='bottom' if kind=='Socket' else 'top',footprint=foot))
-    if not shield:bom.append(dict(ref='MOD1',qty=1,part=MODELS[model],manufacturer='Arduino',description='Nicla '+NAMES[model],side='top',footprint='Removable Nicla with MH8 and MH9 mating headers'))
-    if not shield:
-        for ref,qty,mpn,detail in [('MH8',1,'TSW-108-07-G-D','Module J1 plus outer mechanical code row'),('MH9',1,'TSW-109-07-G-S','Module J2'),('PK',3,'PK-01-06','Six polarizers per wheel; install fourteen keys in W1 and W2')]:
-            bom.append(dict(ref=ref,qty=qty,part=mpn,manufacturer='Samtec',description=detail,side='module underside' if ref!='PK' else 'carrier top',footprint='See Socket-Assembly.md'))
+        mpn={'Male':f'TSW-1{n:02}-07-G-S','Socket':f'SSW-1{n:02}-01-G-S','Terminal':{8:'1725711',9:'1725724',10:'1725737',12:'1725753'}[n],'Post':'8021','Wire':'integral plated hole','Land':'integral plated hole'}[kind]
+        bom.append(dict(ref=ref,qty=n if kind=='Post' else 1,part=mpn,manufacturer='Samtec' if kind in ('Socket','Male') else ('Phoenix Contact' if kind=='Terminal' else ('Belden' if kind=='Post' else '')),description=value,side='bottom' if kind=='Socket' else 'top',footprint=foot))
+    if not shield:bom.append(dict(ref='MOD1',qty=1,part=MODELS[model],manufacturer='Arduino',description='Nicla '+NAMES[model],side='top',footprint='Permanent J1 and J2 solder posts'))
     csvout(path/'BOM.csv',bom)
     print(title,flush=True)
 if __name__=='__main__':

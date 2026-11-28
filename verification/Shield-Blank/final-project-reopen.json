@@ -1,6 +1,6 @@
 {
   "project": "Shield-Blank",
-  "archive_sha256": "4396cfe714daf94ac38cd2fa4006c7b45dd9d1cd194694724531f57a61cd848e",
+  "archive_sha256": "c611e498e27f4e0e4231e584c111f2b9b5dac88188eaa4854dc85d7e50badc4d",
   "archive_members": 19,
   "project_content": "All packaged member bytes match editable source and all referenced PCB model files exist",
   "erc": "PASS",

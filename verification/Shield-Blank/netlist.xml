@@ -1,14 +1,14 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <export version="E">
   <design>
-    <source>/tmp/tmp5w8z33d3/Shield-Blank.kicad_sch</source>
-    <date>2026-11-26T23:44:59-0500</date>
+    <source>/tmp/tmp7pb0jlu1/Shield-Blank.kicad_sch</source>
+    <date>2026-11-26T23:23:27-0500</date>
     <tool>Eeschema 9.0.2+dfsg-1</tool>
     <sheet number="1" name="/" tstamps="/">
       <title_block>
         <title>Shield-Blank</title>
         <company>Green Shoe Garage</company>
-        <rev>C</rev>
+        <rev>B</rev>
         <date/>
         <source>Shield-Blank.kicad_sch</source>
         <comment number="1" value=""/>
@@ -36,7 +36,7 @@
       <property name="Sheetname" value=""/>
       <property name="Sheetfile" value="Shield-Blank.kicad_sch"/>
       <sheetpath names="/" tstamps="/"/>
-      <tstamps>ac8c4960-3abe-501f-9988-b772881e2bf8</tstamps>
+      <tstamps>c99b47e9-7e1e-5624-b1e8-5726b2daf7d0</tstamps>
     </comp>
     <comp ref="P2">
       <value>Top solder pads</value>
@@ -50,7 +50,7 @@
       <property name="Sheetname" value=""/>
       <property name="Sheetfile" value="Shield-Blank.kicad_sch"/>
       <sheetpath names="/" tstamps="/"/>
-      <tstamps>b114f73f-7e9b-5952-b872-65e41e9c5d74</tstamps>
+      <tstamps>6fd7f3b6-6bfb-531f-bb88-883a18fd9cf2</tstamps>
     </comp>
     <comp ref="P3">
       <value>Top solder pads</value>
@@ -64,7 +64,7 @@
       <property name="Sheetname" value=""/>
       <property name="Sheetfile" value="Shield-Blank.kicad_sch"/>
       <sheetpath names="/" tstamps="/"/>
-      <tstamps>f238ab55-6420-5796-8c4b-a8723e034838</tstamps>
+      <tstamps>0aa5b38f-c0ff-5778-b135-784b7ea615b8</tstamps>
     </comp>
     <comp ref="P4">
       <value>Top solder pads</value>
@@ -78,7 +78,7 @@
       <property name="Sheetname" value=""/>
       <property name="Sheetfile" value="Shield-Blank.kicad_sch"/>
       <sheetpath names="/" tstamps="/"/>
-      <tstamps>38d4bade-2bf2-58b6-aa40-fcb6bbc82349</tstamps>
+      <tstamps>416688a1-dc26-53f3-886b-2c09aa9e54a6</tstamps>
     </comp>
     <comp ref="P5">
       <value>Top solder pads</value>
@@ -92,7 +92,7 @@
       <property name="Sheetname" value=""/>
       <property name="Sheetfile" value="Shield-Blank.kicad_sch"/>
       <sheetpath names="/" tstamps="/"/>
-      <tstamps>2495456c-86d2-5cd9-9280-207d43e9d13b</tstamps>
+      <tstamps>2307e8bd-5218-50fc-a031-eaba719aa856</tstamps>
     </comp>
     <comp ref="X1">
       <value>SSW underside</value>
@@ -106,7 +106,7 @@
       <property name="Sheetname" value=""/>
       <property name="Sheetfile" value="Shield-Blank.kicad_sch"/>
       <sheetpath names="/" tstamps="/"/>
-      <tstamps>7cf724fe-4d8e-5354-b6f7-c9336146e3da</tstamps>
+      <tstamps>3726ee2f-0caf-588d-ad78-84693d65b642</tstamps>
     </comp>
     <comp ref="X2">
       <value>SSW underside</value>
@@ -120,7 +120,7 @@
       <property name="Sheetname" value=""/>
       <property name="Sheetfile" value="Shield-Blank.kicad_sch"/>
       <sheetpath names="/" tstamps="/"/>
-      <tstamps>13e89cd2-a7f9-5f4f-8aa2-08473f75b7ac</tstamps>
+      <tstamps>abda35eb-2bcc-5852-94a0-90644922db93</tstamps>
     </comp>
     <comp ref="X3">
       <value>SSW underside</value>
@@ -134,7 +134,7 @@
       <property name="Sheetname" value=""/>
       <property name="Sheetfile" value="Shield-Blank.kicad_sch"/>
       <sheetpath names="/" tstamps="/"/>
-      <tstamps>762891b4-7fc3-597f-8f4f-a883741402b2</tstamps>
+      <tstamps>d137b29a-85ad-568c-901e-015efea269c7</tstamps>
     </comp>
     <comp ref="X4">
       <value>SSW underside</value>
@@ -148,7 +148,7 @@
       <property name="Sheetname" value=""/>
       <property name="Sheetfile" value="Shield-Blank.kicad_sch"/>
       <sheetpath names="/" tstamps="/"/>
-      <tstamps>014432d4-26ee-5df8-80f8-9869a4550933</tstamps>
+      <tstamps>68488aae-f4a8-50ca-b0f6-d499cdde1837</tstamps>
     </comp>
     <comp ref="X5">
       <value>SSW underside</value>
@@ -162,7 +162,7 @@
       <property name="Sheetname" value=""/>
       <property name="Sheetfile" value="Shield-Blank.kicad_sch"/>
       <sheetpath names="/" tstamps="/"/>
-      <tstamps>0e581351-62b0-5dd3-b891-aa89940a5478</tstamps>
+      <tstamps>b851ca47-f8e3-504c-9e4c-9f97a3f6dda5</tstamps>
     </comp>
   </components>
   <libparts>
@@ -252,7 +252,7 @@
   </libparts>
   <libraries>
     <library logical="GSG">
-      <uri>/tmp/tmp5w8z33d3/GSG.kicad_sym</uri>
+      <uri>/tmp/tmp7pb0jlu1/GSG.kicad_sym</uri>
     </library>
   </libraries>
   <nets>
