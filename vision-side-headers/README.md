@@ -33,10 +33,10 @@ B8 has its own copper route and bench positions. The contact on the Vision is NC
 
 | Configuration | Printed parts | Size and use |
 | --- | --- | --- |
-| Carrier on its own | [Compact base](mechanical/Base-compact.stl) · [Compact open bezel](mechanical/Bezel-compact.stl) | 78.6 × 66.6 × 21.2 mm assembled, excluding screws and electronics. [Compact stack STEP](mechanical/Compact-stack.step) |
+| Carrier with or without a [compact S1 shield](../compact-shields/README.md) | [Compact base](mechanical/Base-compact.stl) · [Compact open bezel](mechanical/Bezel-compact.stl) | 78.6 × 66.6 × 21.2 mm assembled, excluding screws and electronics. [Compact stack STEP](mechanical/Compact-stack.step) |
 | Carrier with a family shield | [Side-header shield base](mechanical/Base-shields.stl) · [Standard family open bezel](../mechanical/Open-Bezel.stl) | 117.3 × 66.6 × 21.2 mm. The revised base locates all four carrier holes and provides two insulating rests beneath the shield’s far-side socket bodies. [Prototype](../downloads/Shield-Prototype) · [Blank](../downloads/Shield-Blank) |
 
-When using either shield, mate X1/X2 to H1/H2. Only shield banks A and B reach the Vision through this carrier. X3/X4/X5 have no electrical mates. Install the normal shield sockets if you want the two insulating rests to support the far end. The compact frame is for the bare carrier. Both bases use four M3 × 10 PCB screws, four M3 × 8 bezel screws and eight M3 hex nuts. [Editable frame source](tools/frame.py) · [Mechanical STEP and STL files](mechanical)
+When using any of these shields, mate X1/X2 to H1/H2. Only shield banks A and B reach the Vision through this carrier. The full-width shields also have X3/X4/X5, which have no electrical mates on the S1 carrier. With a full-width shield, install the far-side sockets to engage the two insulating rests in the wider base. The compact S1 shields use only X1 and X2. Both bases use four M3 × 10 PCB screws, four M3 × 8 bezel screws and eight M3 hex nuts. [Editable frame source](tools/frame.py) · [Mechanical STEP and STL files](mechanical)
 
 ## Assemble and power up
 

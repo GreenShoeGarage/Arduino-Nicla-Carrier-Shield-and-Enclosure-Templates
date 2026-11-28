@@ -29,8 +29,8 @@ Four 2.45 mm intake channels through the north base rail feed the underside of t
 
 | Installed hardware | Assembled frame, mm | Printable pair | Editable solids |
 | --- | --- | --- | --- |
-| Carrier and Nicla | 78.6 × 66.6 × 21.2 | [Base STL](mechanical/Sense-ME-Compact-Base.stl) · [Bezel STL](mechanical/Sense-ME-Compact-Bezel.stl) | [Base STEP](mechanical/Sense-ME-Compact-Base.step) · [Bezel STEP](mechanical/Sense-ME-Compact-Bezel.step) |
-| Carrier, Nicla and either family shield | 117.3 × 66.6 × 21.2 | [Base STL](mechanical/Sense-ME-Shield-Base.stl) · [Bezel STL](mechanical/Sense-ME-Shield-Bezel.stl) | [Base STEP](mechanical/Sense-ME-Shield-Base.step) · [Bezel STEP](mechanical/Sense-ME-Shield-Bezel.step) |
+| Carrier and Nicla, with or without a [compact S1 shield](../../compact-shields/README.md) | 78.6 × 66.6 × 21.2 | [Base STL](mechanical/Sense-ME-Compact-Base.stl) · [Bezel STL](mechanical/Sense-ME-Compact-Bezel.stl) | [Base STEP](mechanical/Sense-ME-Compact-Base.step) · [Bezel STEP](mechanical/Sense-ME-Compact-Bezel.step) |
+| Carrier, Nicla and either full-width family shield | 117.3 × 66.6 × 21.2 | [Base STL](mechanical/Sense-ME-Shield-Base.stl) · [Bezel STL](mechanical/Sense-ME-Shield-Bezel.stl) | [Base STEP](mechanical/Sense-ME-Shield-Base.step) · [Bezel STEP](mechanical/Sense-ME-Shield-Bezel.step) |
 
 The shield base supports the unused far-side socket bodies with two insulating rests. Support the shield by hand when pressing parts into its grid. [Editable enclosure source](../tools/enclosures.py) · [Assembled compact stack STEP](mechanical/Sense-ME-Compact-stack.step) · [Populated carrier STEP](mechanical/Sense-ME-Side-Headers.step)
 

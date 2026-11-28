@@ -28,6 +28,8 @@ def verify(path):
             'side-header-carriers/voice/': ('Voice-Side-Headers',),
             'side-header-carriers/sense-env/': ('Sense-Env-Side-Headers',)
         }
+        if any(name.startswith('compact-shields/') for name in expected):
+            projects['compact-shields/'] = ('S1-Shield-Prototype', 'S1-Shield-Blank')
         checked = 0
         for directory, boards in projects.items():
             for board in boards:
