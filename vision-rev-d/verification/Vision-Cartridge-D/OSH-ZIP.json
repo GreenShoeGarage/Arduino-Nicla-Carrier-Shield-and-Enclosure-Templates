@@ -1,0 +1,154 @@
+{
+  "checker_version": 2,
+  "counts": {
+    "copper_layer_files": 2,
+    "drill_coordinate_records": 45,
+    "drill_files": 1,
+    "errors": 0,
+    "files": 8,
+    "gerber_files": 7,
+    "warnings": 0
+  },
+  "declared_hole_free": false,
+  "errors": [],
+  "fabrication_profile": "oshpark",
+  "files": [
+    {
+      "aperture_definition_count": 6,
+      "bytes": 4563,
+      "coordinate_command_count": 99,
+      "coordinate_format": {
+        "x": "46",
+        "y": "46",
+        "zero_omission": "L"
+      },
+      "file_function": "Copper,L2,Bot",
+      "kind": "gerber",
+      "name": "Vision-Cartridge-D-B_Cu.gbl",
+      "role": "B.Cu",
+      "sha256": "9259abf8aff56936e0b73c174a2e51837cac3e2e8278565f2943155e7f5d9148",
+      "units": "mm"
+    },
+    {
+      "aperture_definition_count": 5,
+      "bytes": 1740,
+      "coordinate_command_count": 45,
+      "coordinate_format": {
+        "x": "46",
+        "y": "46",
+        "zero_omission": "L"
+      },
+      "file_function": "Soldermask,Bot",
+      "kind": "gerber",
+      "name": "Vision-Cartridge-D-B_Mask.gbs",
+      "role": "B.Mask",
+      "sha256": "a15e955e210bb5f76093f82ea6f4842d2bf3b0a1185c5d25800de07883821238",
+      "units": "mm"
+    },
+    {
+      "aperture_definition_count": 5,
+      "bytes": 1750,
+      "coordinate_command_count": 45,
+      "coordinate_format": {
+        "x": "46",
+        "y": "46",
+        "zero_omission": "L"
+      },
+      "file_function": "Legend,Bot",
+      "kind": "gerber",
+      "name": "Vision-Cartridge-D-B_Silkscreen.gbo",
+      "role": "B.Silkscreen",
+      "sha256": "9012f4e6194482f1273f975a93585dd33c7e0ede504a3749ea45aada2ef3fece",
+      "units": "mm"
+    },
+    {
+      "aperture_definition_count": 1,
+      "bytes": 789,
+      "coordinate_command_count": 12,
+      "coordinate_format": {
+        "x": "46",
+        "y": "46",
+        "zero_omission": "L"
+      },
+      "file_function": "Profile,NP",
+      "kind": "gerber",
+      "name": "Vision-Cartridge-D-Edge_Cuts.gm1",
+      "role": "Edge.Cuts",
+      "sha256": "3fc9c89e8581e0a1b6a452d400721de34c3486a9965d151951b391aed2455374",
+      "units": "mm"
+    },
+    {
+      "aperture_definition_count": 6,
+      "bytes": 4565,
+      "coordinate_command_count": 99,
+      "coordinate_format": {
+        "x": "46",
+        "y": "46",
+        "zero_omission": "L"
+      },
+      "file_function": "Copper,L1,Top",
+      "kind": "gerber",
+      "name": "Vision-Cartridge-D-F_Cu.gtl",
+      "role": "F.Cu",
+      "sha256": "3afd7898c23da4d56a930a2058fee313627a9cb1f7649ddbf71213b204d7d8a2",
+      "units": "mm"
+    },
+    {
+      "aperture_definition_count": 5,
+      "bytes": 1740,
+      "coordinate_command_count": 45,
+      "coordinate_format": {
+        "x": "46",
+        "y": "46",
+        "zero_omission": "L"
+      },
+      "file_function": "Soldermask,Top",
+      "kind": "gerber",
+      "name": "Vision-Cartridge-D-F_Mask.gts",
+      "role": "F.Mask",
+      "sha256": "7bf6629d3d87a8f17dc178e38898418280febd491220ece37be144f138bf6aba",
+      "units": "mm"
+    },
+    {
+      "aperture_definition_count": 6,
+      "bytes": 7120,
+      "coordinate_command_count": 269,
+      "coordinate_format": {
+        "x": "46",
+        "y": "46",
+        "zero_omission": "L"
+      },
+      "file_function": "Legend,Top",
+      "kind": "gerber",
+      "name": "Vision-Cartridge-D-F_Silkscreen.gto",
+      "role": "F.Silkscreen",
+      "sha256": "f8b1b90ee4a673c7faa1501a33503c4537fa75adcb1ee4c531d7e7dac346a1c8",
+      "units": "mm"
+    },
+    {
+      "bytes": 1008,
+      "coordinate_record_count": 45,
+      "kind": "excellon",
+      "name": "Vision-Cartridge-D-PTH.drl",
+      "plating": "PTH",
+      "role": "drill",
+      "sha256": "7bd6544938881a450af042046f68aa3db609d51df2453ae10383084713ede184",
+      "slot_record_count": 0,
+      "tool_count": 2,
+      "units": "mm"
+    }
+  ],
+  "layer_count_meaning": "fabricated copper layers",
+  "manual_checks_required": [
+    "Reopen the final ZIP in a CAM viewer; inspect every layer and drill overlay.",
+    "Verify board outline closure, cutouts, slots, polarity, dimensions, and layer order.",
+    "Verify the selected OSH Park service rules with current official documentation.",
+    "Check saved, zone-filled source with ERC, DRC, schematic parity, and electrical review.",
+    "Inspect the actual OSH Park upload preview before authorizing fabrication."
+  ],
+  "requested_copper_layers": 2,
+  "scope": "Structural packaging checks only. No geometry, dimensions, alignment, connectivity, design-rule, manufacturability, or electrical-function validation.",
+  "source": "/workspace/scratch/80541a8d8494/vision-fix/Green-Shoe-Garage-Arduino-Nicla-Bench-System/vision-rev-d/downloads/Vision-Cartridge-D/Vision-Cartridge-D-OSH-Park.zip",
+  "status": "structural_pass",
+  "warnings": []
+}

@@ -1,0 +1,50 @@
+[
+  {
+    "file": "Sense-Env-Compact-Base.stl",
+    "mm_extent": [
+      78.6,
+      66.6,
+      18.4
+    ],
+    "watertight": true,
+    "consistent_winding": true,
+    "volume_mm3": 7274.582,
+    "triangles": 8554
+  },
+  {
+    "file": "Sense-Env-Shield-Bezel.stl",
+    "mm_extent": [
+      117.3,
+      66.6,
+      2.8
+    ],
+    "watertight": true,
+    "consistent_winding": true,
+    "volume_mm3": 3182.806,
+    "triangles": 3292
+  },
+  {
+    "file": "Sense-Env-Compact-Bezel.stl",
+    "mm_extent": [
+      78.6,
+      66.6,
+      2.8
+    ],
+    "watertight": true,
+    "consistent_winding": true,
+    "volume_mm3": 2407.514,
+    "triangles": 3248
+  },
+  {
+    "file": "Sense-Env-Shield-Base.stl",
+    "mm_extent": [
+      117.3,
+      66.6,
+      18.4
+    ],
+    "watertight": true,
+    "consistent_winding": true,
+    "volume_mm3": 8928.738,
+    "triangles": 9668
+  }
+]

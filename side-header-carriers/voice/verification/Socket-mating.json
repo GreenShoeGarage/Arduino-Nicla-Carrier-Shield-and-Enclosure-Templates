@@ -1,0 +1,232 @@
+{
+  "contacts": 17,
+  "insertion_mm": [
+    4.48,
+    4.48
+  ],
+  "retained_keys": [
+    1,
+    5,
+    8
+  ],
+  "key_lead_mm": 1.34,
+  "basis": "17 cylindrical bores recovered from the imported Arduino STEP",
+  "mating_tests": [
+    {
+      "host": "sense-me",
+      "reversed": false,
+      "offset": -1,
+      "blocked_at": [
+        2,
+        7
+      ]
+    },
+    {
+      "host": "sense-me",
+      "reversed": false,
+      "offset": 0,
+      "blocked_at": [
+        3
+      ]
+    },
+    {
+      "host": "sense-me",
+      "reversed": false,
+      "offset": 1,
+      "blocked_at": [
+        2,
+        4
+      ]
+    },
+    {
+      "host": "sense-me",
+      "reversed": true,
+      "offset": -1,
+      "blocked_at": [
+        5,
+        7
+      ]
+    },
+    {
+      "host": "sense-me",
+      "reversed": true,
+      "offset": 0,
+      "blocked_at": [
+        1,
+        6,
+        8
+      ]
+    },
+    {
+      "host": "sense-me",
+      "reversed": true,
+      "offset": 1,
+      "blocked_at": [
+        2,
+        7,
+        9
+      ]
+    },
+    {
+      "host": "vision",
+      "reversed": false,
+      "offset": -1,
+      "blocked_at": [
+        3,
+        7
+      ]
+    },
+    {
+      "host": "vision",
+      "reversed": false,
+      "offset": 0,
+      "blocked_at": [
+        4
+      ]
+    },
+    {
+      "host": "vision",
+      "reversed": false,
+      "offset": 1,
+      "blocked_at": [
+        2
+      ]
+    },
+    {
+      "host": "vision",
+      "reversed": true,
+      "offset": -1,
+      "blocked_at": [
+        4,
+        7
+      ]
+    },
+    {
+      "host": "vision",
+      "reversed": true,
+      "offset": 0,
+      "blocked_at": [
+        1,
+        5,
+        8
+      ]
+    },
+    {
+      "host": "vision",
+      "reversed": true,
+      "offset": 1,
+      "blocked_at": [
+        2,
+        6,
+        9
+      ]
+    },
+    {
+      "host": "voice",
+      "reversed": false,
+      "offset": -1,
+      "blocked_at": [
+        4,
+        7
+      ]
+    },
+    {
+      "host": "voice",
+      "reversed": false,
+      "offset": 0,
+      "blocked_at": []
+    },
+    {
+      "host": "voice",
+      "reversed": false,
+      "offset": 1,
+      "blocked_at": [
+        2,
+        6
+      ]
+    },
+    {
+      "host": "voice",
+      "reversed": true,
+      "offset": -1,
+      "blocked_at": [
+        3,
+        7
+      ]
+    },
+    {
+      "host": "voice",
+      "reversed": true,
+      "offset": 0,
+      "blocked_at": [
+        1,
+        4,
+        8
+      ]
+    },
+    {
+      "host": "voice",
+      "reversed": true,
+      "offset": 1,
+      "blocked_at": [
+        2,
+        5,
+        9
+      ]
+    },
+    {
+      "host": "sense-env",
+      "reversed": false,
+      "offset": -1,
+      "blocked_at": [
+        7
+      ]
+    },
+    {
+      "host": "sense-env",
+      "reversed": false,
+      "offset": 0,
+      "blocked_at": [
+        6
+      ]
+    },
+    {
+      "host": "sense-env",
+      "reversed": false,
+      "offset": 1,
+      "blocked_at": [
+        2,
+        7
+      ]
+    },
+    {
+      "host": "sense-env",
+      "reversed": true,
+      "offset": -1,
+      "blocked_at": [
+        2,
+        7
+      ]
+    },
+    {
+      "host": "sense-env",
+      "reversed": true,
+      "offset": 0,
+      "blocked_at": [
+        1,
+        3,
+        8
+      ]
+    },
+    {
+      "host": "sense-env",
+      "reversed": true,
+      "offset": 1,
+      "blocked_at": [
+        2,
+        4,
+        9
+      ]
+    }
+  ]
+}

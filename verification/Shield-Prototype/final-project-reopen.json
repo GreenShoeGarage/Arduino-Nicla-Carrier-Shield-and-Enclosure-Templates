@@ -1,6 +1,6 @@
 {
   "project": "Shield-Prototype",
-  "archive_sha256": "a1034b6b5a5b28ec873f6786ed0c8a96cbfea7fcfc33e55b5429b3eb31bdd2fb",
+  "archive_sha256": "aeb58e4e3370b36ce91756169c45a0e778fa9c359c9072dc324e46957f364800",
   "archive_members": 20,
   "project_content": "All packaged member bytes match editable source and all referenced PCB model files exist",
   "erc": "PASS",

@@ -115,9 +115,9 @@ Build BVH for holes and vias
 Load Raytracing: board
 Load Raytracing: layers
 Loading 3D models...
-Reload time 0.142 s
+Reload time 0.171 s
 Rendering: 100 %
-Rendering time 0.294 s
+Rendering time 0.269 s
 Successfully created 3D render image
 
 kicad-cli pcb render --width 1600 --height 1120 --side bottom --background opaque -o REPO/docs/previews/Shield-Prototype-bottom.jpg EXTRACTED_ZIP/Shield-Prototype.kicad_pcb
@@ -192,7 +192,7 @@ Build BVH for holes and vias
 Load Raytracing: board
 Load Raytracing: layers
 Loading 3D models...
-Reload time 0.103 s
+Reload time 0.104 s
 Rendering: 100 %
-Rendering time 0.204 s
+Rendering time 0.220 s
 Successfully created 3D render image

@@ -1,0 +1,13 @@
+{
+  "dimensions_mm": [
+    28.0,
+    9.0,
+    6.5
+  ],
+  "watertight": true,
+  "valid_step": true,
+  "blind_pin_stops": 9,
+  "blind_depth_mm": 4.5,
+  "stl_sha256": "33c96eaf6a7e8efbb38e56c0e4eb551c00815e9d0fad5bd931093a8143e67797",
+  "acceptance": "Check printed gauge with an actual Samtec pin and caliper before setting headers."
+}

@@ -1,0 +1,166 @@
+{
+  "checker_version": 2,
+  "counts": {
+    "copper_layer_files": 2,
+    "drill_coordinate_records": 114,
+    "drill_files": 2,
+    "errors": 0,
+    "files": 9,
+    "gerber_files": 7,
+    "warnings": 0
+  },
+  "declared_hole_free": false,
+  "errors": [],
+  "fabrication_profile": "oshpark",
+  "files": [
+    {
+      "aperture_definition_count": 5,
+      "bytes": 9391,
+      "coordinate_command_count": 230,
+      "coordinate_format": {
+        "x": "46",
+        "y": "46",
+        "zero_omission": "L"
+      },
+      "file_function": "Copper,L2,Bot",
+      "kind": "gerber",
+      "name": "Voice-Side-Headers-B_Cu.gbl",
+      "role": "B.Cu",
+      "sha256": "c376aafa3753683599a01aef83687016b1ed9f7f880b35abfad9f274a4482fbf",
+      "units": "mm"
+    },
+    {
+      "aperture_definition_count": 4,
+      "bytes": 3594,
+      "coordinate_command_count": 105,
+      "coordinate_format": {
+        "x": "46",
+        "y": "46",
+        "zero_omission": "L"
+      },
+      "file_function": "Soldermask,Bot",
+      "kind": "gerber",
+      "name": "Voice-Side-Headers-B_Mask.gbs",
+      "role": "B.Mask",
+      "sha256": "243e71522adcdb3a05973c41b7a64a0ac11252e3be6b89f508aa509c04f9177a",
+      "units": "mm"
+    },
+    {
+      "aperture_definition_count": 5,
+      "bytes": 32476,
+      "coordinate_command_count": 1307,
+      "coordinate_format": {
+        "x": "46",
+        "y": "46",
+        "zero_omission": "L"
+      },
+      "file_function": "Legend,Bot",
+      "kind": "gerber",
+      "name": "Voice-Side-Headers-B_Silkscreen.gbo",
+      "role": "B.Silkscreen",
+      "sha256": "5fb5f15ba4e906b75412946744a15528ba1786e03e7e73a1b1f077f96aaa467c",
+      "units": "mm"
+    },
+    {
+      "aperture_definition_count": 1,
+      "bytes": 1071,
+      "coordinate_command_count": 24,
+      "coordinate_format": {
+        "x": "46",
+        "y": "46",
+        "zero_omission": "L"
+      },
+      "file_function": "Profile,NP",
+      "kind": "gerber",
+      "name": "Voice-Side-Headers-Edge_Cuts.gm1",
+      "role": "Edge.Cuts",
+      "sha256": "de39622f1e5e8fa56a0ce197841e493c3b07f03613ebd36528a8b76296c86624",
+      "units": "mm"
+    },
+    {
+      "aperture_definition_count": 5,
+      "bytes": 10105,
+      "coordinate_command_count": 260,
+      "coordinate_format": {
+        "x": "46",
+        "y": "46",
+        "zero_omission": "L"
+      },
+      "file_function": "Copper,L1,Top",
+      "kind": "gerber",
+      "name": "Voice-Side-Headers-F_Cu.gtl",
+      "role": "F.Cu",
+      "sha256": "7e7312a0fa8e7f920784277bc49df069ee8a6c4fc5222d9c63249878188ed08f",
+      "units": "mm"
+    },
+    {
+      "aperture_definition_count": 4,
+      "bytes": 3594,
+      "coordinate_command_count": 105,
+      "coordinate_format": {
+        "x": "46",
+        "y": "46",
+        "zero_omission": "L"
+      },
+      "file_function": "Soldermask,Top",
+      "kind": "gerber",
+      "name": "Voice-Side-Headers-F_Mask.gts",
+      "role": "F.Mask",
+      "sha256": "feaded400bbdd31b03136b8562e853da65e5f39e4ff8c5912f2fec1588cf6583",
+      "units": "mm"
+    },
+    {
+      "aperture_definition_count": 7,
+      "bytes": 92381,
+      "coordinate_command_count": 3795,
+      "coordinate_format": {
+        "x": "46",
+        "y": "46",
+        "zero_omission": "L"
+      },
+      "file_function": "Legend,Top",
+      "kind": "gerber",
+      "name": "Voice-Side-Headers-F_Silkscreen.gto",
+      "role": "F.Silkscreen",
+      "sha256": "cc0ab11ee1d2a4b1198deab783abc3cfeea93393907dcfc4c692b326f966432e",
+      "units": "mm"
+    },
+    {
+      "bytes": 395,
+      "coordinate_record_count": 4,
+      "kind": "excellon",
+      "name": "Voice-Side-Headers-NPTH.drl",
+      "plating": "NPTH",
+      "role": "drill",
+      "sha256": "ead391adc97ca43a8ba2c6dc13470093d498a8b320bc9fdbcf892a0de838a37d",
+      "slot_record_count": 0,
+      "tool_count": 1,
+      "units": "mm"
+    },
+    {
+      "bytes": 1900,
+      "coordinate_record_count": 110,
+      "kind": "excellon",
+      "name": "Voice-Side-Headers-PTH.drl",
+      "plating": "PTH",
+      "role": "drill",
+      "sha256": "4b9ffd39822ab1f91b96a678fe2a1b29d6de457e2a2572c26e7952f3cfee9296",
+      "slot_record_count": 0,
+      "tool_count": 3,
+      "units": "mm"
+    }
+  ],
+  "layer_count_meaning": "fabricated copper layers",
+  "manual_checks_required": [
+    "Reopen the final ZIP in a CAM viewer; inspect every layer and drill overlay.",
+    "Verify board outline closure, cutouts, slots, polarity, dimensions, and layer order.",
+    "Verify the selected OSH Park service rules with current official documentation.",
+    "Check saved, zone-filled source with ERC, DRC, schematic parity, and electrical review.",
+    "Inspect the actual OSH Park upload preview before authorizing fabrication."
+  ],
+  "requested_copper_layers": 2,
+  "scope": "Structural packaging checks only. No geometry, dimensions, alignment, connectivity, design-rule, manufacturability, or electrical-function validation.",
+  "source": "individual fabrication ZIP",
+  "status": "structural_pass",
+  "warnings": []
+}

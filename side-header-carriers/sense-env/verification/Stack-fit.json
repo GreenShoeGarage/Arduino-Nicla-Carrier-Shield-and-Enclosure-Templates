@@ -1,0 +1,68 @@
+[
+  {
+    "assembly": "compact",
+    "rigid_intersections": [],
+    "native_access_conflicts": [],
+    "driver_wire_jumper_and_shield_pad_conflicts": [],
+    "module_lift_20mm": [],
+    "support_clearance_mm": [],
+    "terminal_driver_count": 17,
+    "wire_entries": 17,
+    "jumper_count": 17,
+    "shield_pads": 0,
+    "native_gauges": [
+      "J5 plug",
+      "reset probe",
+      "U1 sensor airspace",
+      "U2 sensor airspace",
+      "U3 sensor airspace",
+      "optional PMOD body envelope"
+    ]
+  },
+  {
+    "assembly": "Blank",
+    "rigid_intersections": [],
+    "native_access_conflicts": [],
+    "driver_wire_jumper_and_shield_pad_conflicts": [],
+    "module_lift_20mm": [],
+    "support_clearance_mm": [
+      0.145,
+      0.145
+    ],
+    "terminal_driver_count": 17,
+    "wire_entries": 17,
+    "jumper_count": 17,
+    "shield_pads": 17,
+    "native_gauges": [
+      "J5 plug",
+      "reset probe",
+      "U1 sensor airspace",
+      "U2 sensor airspace",
+      "U3 sensor airspace",
+      "optional PMOD body envelope"
+    ]
+  },
+  {
+    "assembly": "Prototype",
+    "rigid_intersections": [],
+    "native_access_conflicts": [],
+    "driver_wire_jumper_and_shield_pad_conflicts": [],
+    "module_lift_20mm": [],
+    "support_clearance_mm": [
+      0.145,
+      0.145
+    ],
+    "terminal_driver_count": 17,
+    "wire_entries": 17,
+    "jumper_count": 17,
+    "shield_pads": 17,
+    "native_gauges": [
+      "J5 plug",
+      "reset probe",
+      "U1 sensor airspace",
+      "U2 sensor airspace",
+      "U3 sensor airspace",
+      "optional PMOD body envelope"
+    ]
+  }
+]

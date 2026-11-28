@@ -1,63 +1,124 @@
-# Green Shoe Garage Arduino Nicla Bench System · Compact Rev B
+# Green Shoe Garage Arduino Nicla Bench System
 
-![Revision A and compact Rev B carrier and enclosure at the same scale](docs/previews/compact-comparison.png)
-![Assembled Nicla Vision bench with the prototype shield](docs/previews/stack-assembled.jpg)
-![Exploded stack with base, board, shield, bezel and fasteners](docs/previews/stack-exploded.jpg)
+Eight carrier options from Green Shoe Garage cover the Nicla Sense ME, Vision, Voice and Sense Env. Each carrier brings module contacts to labeled 2.54 mm male headers and side-entry screw terminals. The S1 boards break out all 17 side-header positions. Both shields plug into the matching carrier through underside female sockets. On S1 carriers, shield banks A and B carry the module signals.
 
-| Arduino Nicla | Dedicated carrier and contact map | Interchangeable shields | Enclosure | Carrier downloads |
-| --- | --- | --- | --- | --- |
-| **Sense ME** · ABX00050 | [Carrier-Sense-ME](hardware/Carrier-Sense-ME) · [Pin CSV](docs/pinmaps/sense-me.csv) | [Prototype](downloads/Shield-Prototype) · [Blank](downloads/Shield-Blank) | [Base](mechanical/Base.stl) · [Bezel](mechanical/Open-Bezel.stl) | [KiCad / Flux](downloads/Carrier-Sense-ME/Carrier-Sense-ME-KiCad-Flux.zip) · [Gerber / drill](downloads/Carrier-Sense-ME/Carrier-Sense-ME-OSH-Park.zip) |
-| **Vision** · ABX00051 | [Carrier-Vision](hardware/Carrier-Vision) · [Pin CSV](docs/pinmaps/vision.csv) | [Prototype](downloads/Shield-Prototype) · [Blank](downloads/Shield-Blank) | [Base](mechanical/Base.stl) · [Bezel](mechanical/Open-Bezel.stl) | [KiCad / Flux](downloads/Carrier-Vision/Carrier-Vision-KiCad-Flux.zip) · [Gerber / drill](downloads/Carrier-Vision/Carrier-Vision-OSH-Park.zip) |
-| **Voice** · ABX00061 | [Carrier-Voice](hardware/Carrier-Voice) · [Pin CSV](docs/pinmaps/voice.csv) | [Prototype](downloads/Shield-Prototype) · [Blank](downloads/Shield-Blank) | [Base](mechanical/Base.stl) · [Bezel](mechanical/Open-Bezel.stl) | [KiCad / Flux](downloads/Carrier-Voice/Carrier-Voice-KiCad-Flux.zip) · [Gerber / drill](downloads/Carrier-Voice/Carrier-Voice-OSH-Park.zip) |
-| **Sense Env** · ABX00089 | [Carrier-Sense-Env](hardware/Carrier-Sense-Env) · [Pin CSV](docs/pinmaps/sense-env.csv) | [Prototype](downloads/Shield-Prototype) · [Blank](downloads/Shield-Blank) | [Base](mechanical/Base.stl) · [Bezel](mechanical/Open-Bezel.stl) | [KiCad / Flux](downloads/Carrier-Sense-Env/Carrier-Sense-Env-KiCad-Flux.zip) · [Gerber / drill](downloads/Carrier-Sense-Env/Carrier-Sense-Env-OSH-Park.zip) |
-
-**Compact Rev B** places each 22.86 mm Nicla in an open fork cut to its 8- and 9-pin mounting rows. A 28 mm gate in the bezel opens directly onto the module’s native south-facing connectors. Banks B and E face north. A, C and D face south. Jumper positions sit immediately behind their terminal banks. The separate compact shield fits alongside the module, keeping the camera, sensor surfaces and microphone paths open.
-
-| Part | Previous Rev A | Compact Rev B | Reduction in bench footprint |
+| Family | Base board | Prototyping shield | Blank workspace shield |
 | --- | --- | --- | --- |
-| Carrier PCB, overall | 148.7 × 102.0 mm | **106.4 × 58.0 mm** | **59.3%** |
-| Either shield | 94.0 × 56.0 mm | **70.45 × 31.50 mm** | **57.8%** |
-| Printed enclosure, assembled | 169 × 130 × 27.2 mm | **117.3 × 66.6 × 21.2 mm** | **64.4%** |
+| Arduino Nicla Sense ME (ABX00050) | [S1 carrier](side-header-carriers/sense-me/README.md) breaks out the two side headers. The [Rev C carrier](hardware/Carrier-Sense-ME/) uses a separate harness for auxiliary contacts. [Enclosures and downloads](docs/Board-downloads.md#nicla-sense-me). | [Nicla Prototyping Shield](hardware/Shield-Prototype/) has a 27 × 8 grid of isolated holes. | [Nicla Blank Shield](hardware/Shield-Blank/) leaves 69.45 × 20.00 mm clear on both faces. |
+| Arduino Nicla Vision (ABX00051) | [S1 carrier](vision-side-headers/README.md) breaks out the two side headers. The [Rev D carrier](vision-rev-d/README.md) uses a removable cartridge for 18 auxiliary contacts. [Enclosures and downloads](docs/Board-downloads.md#nicla-vision). | [Nicla Prototyping Shield](hardware/Shield-Prototype/) has a 27 × 8 grid of isolated holes. | [Nicla Blank Shield](hardware/Shield-Blank/) leaves 69.45 × 20.00 mm clear on both faces. |
+| Arduino Nicla Voice (ABX00061) | [S1 carrier](side-header-carriers/voice/README.md) breaks out the two side headers. The [Rev C carrier](hardware/Carrier-Voice/) adds a harness for the Voice auxiliary contacts. [Enclosures and downloads](docs/Board-downloads.md#nicla-voice). | [Nicla Prototyping Shield](hardware/Shield-Prototype/) has a 27 × 8 grid of isolated holes. | [Nicla Blank Shield](hardware/Shield-Blank/) leaves 69.45 × 20.00 mm clear on both faces. |
+| Arduino Nicla Sense Env (ABX00089) | [S1 carrier](side-header-carriers/sense-env/README.md) breaks out the two side headers. The [Rev C carrier](hardware/Carrier-Sense-Env/) adds a harness for auxiliary and PMOD contacts. [Enclosures and downloads](docs/Board-downloads.md#nicla-sense-env). | [Nicla Prototyping Shield](hardware/Shield-Prototype/) has a 27 × 8 grid of isolated holes. | [Nicla Blank Shield](hardware/Shield-Blank/) leaves 69.45 × 20.00 mm clear on both faces. |
 
-Footprint is overall width × depth. The printed enclosure height excludes screw heads and exposed electronics. The new carrier uses 5,088 mm² of laminate inside its routed outline before drilling. **Use a compact Rev B carrier, shield and enclosure together.** The header assignments retain their channel IDs, but the socket positions and mounting pattern have moved. [Measured comparison](verification/size-comparison.json)
+## Nicla Vision direct-stack revision D
 
-## Choose a shield
+[Assembly and wiring drawing (PDF)](vision-rev-d/docs/Vision-D-wiring-and-fit.pdf) · [Cartridge wiring BOM](vision-rev-d/docs/Module-side-cables-BOM.csv) · [Flux project ZIPs](docs/Board-downloads.md#nicla-vision)
 
-| Shield | Usable work area | Electrical access |
+![Nicla Vision seated and exploded. W1 and W2 remain on the carrier, J1 and J2 lift with the module, and the cartridge mates to AUX1.](vision-rev-d/docs/Module-socket-stack.png)
+
+The carrier’s female W1 and W2 sockets receive the male pins on the underside of the Vision. W1 carries eight side-header positions and W2 carries nine. They feed shield banks A and B. Ten pickup leads and two JST pigtails bring 18 auxiliary contacts to the cartridge. Its third plug mates with the carrier’s AUX1 socket. From there, PCB traces reach the jumpers, screw terminals and shield pads. [Follow C3 (SWDIO) from the Vision to the terminal](vision-rev-d/docs/Vision-Carrier-D-C3.png).
+
+## Open a board
+
+Download or clone the repository and open the chosen board’s `.kicad_pro` in KiCad 9. Launch the Schematic Editor or PCB Editor from the project window. Copy the full board folder when moving a design so its project-relative library paths still resolve.
+
+In Flux, select **Import → Project** and choose the KiCad ZIP for one board. For fabrication, the matching OSH Park ZIP contains its Gerbers and drills. The index also includes the schematic PDFs and orderable BOMs. [PCB downloads by model](docs/Board-downloads.md).
+
+The board projects include local symbols, footprints and STEP models. The Vision Rev D carrier uses four copper layers. Its cartridge, the S1 and Rev C carriers, and both shields use two. Live Flux import and OSH Park order previews remain unverified.
+
+## View PCB files on GitHub
+
+Gerber Viewer for GitHub displays an interactive KiCanvas preview on a KiCad PCB or schematic file page.
+
+1. Enable the [Gerber Viewer for GitHub Chrome extension](https://chromewebstore.google.com/detail/gerber-viewer-for-github/kjempphffigplmkbpjamikbfgpmdfbfn).
+2. Open this repository in that browser and follow a PCB or schematic link below.
+3. Zoom into a connector and toggle the copper, silkscreen and outline layers to follow its signal path.
+
+When creating a GitHub repository from the release ZIP, commit the extracted folders so each board and schematic has an individual file page.
+
+| Board | PCB layout | Schematic |
 | --- | --- | --- |
-| Prototyping | 27 columns × 8 rows on 2.54 mm centres. All 216 plated holes are individually isolated, with 0.90 mm drills. | Five underside female sockets and 47 separate, labeled top solder pads. |
-| Blank | Continuous 69.45 × 20.00 mm rectangle clear on both faces inside a 70.45 × 31.50 mm board. | Same sockets and top pads. The centre is available for custom Flux or KiCad footprints and routes. |
+| Sense ME side-header carrier · S1 | [View PCB](side-header-carriers/sense-me/hardware/Sense-ME-Side-Headers/Sense-ME-Side-Headers.kicad_pcb) | [View schematic](side-header-carriers/sense-me/hardware/Sense-ME-Side-Headers/Sense-ME-Side-Headers.kicad_sch) |
+| Sense ME carrier · Rev C | [View PCB](hardware/Carrier-Sense-ME/Carrier-Sense-ME.kicad_pcb) | [View schematic](hardware/Carrier-Sense-ME/Carrier-Sense-ME.kicad_sch) |
+| Vision side-header carrier · S1 | [View PCB](vision-side-headers/hardware/Vision-Side-Headers/Vision-Side-Headers.kicad_pcb) | [View schematic](vision-side-headers/hardware/Vision-Side-Headers/Vision-Side-Headers.kicad_sch) |
+| Vision carrier · Rev D | [View PCB](vision-rev-d/hardware/Vision-Carrier-D/Vision-Carrier-D.kicad_pcb) | [View schematic](vision-rev-d/hardware/Vision-Carrier-D/Vision-Carrier-D.kicad_sch) |
+| Vision cartridge · Rev D | [View PCB](vision-rev-d/hardware/Vision-Cartridge-D/Vision-Cartridge-D.kicad_pcb) | [View schematic](vision-rev-d/hardware/Vision-Cartridge-D/Vision-Cartridge-D.kicad_sch) |
+| Voice side-header carrier · S1 | [View PCB](side-header-carriers/voice/hardware/Voice-Side-Headers/Voice-Side-Headers.kicad_pcb) | [View schematic](side-header-carriers/voice/hardware/Voice-Side-Headers/Voice-Side-Headers.kicad_sch) |
+| Voice carrier · Rev C | [View PCB](hardware/Carrier-Voice/Carrier-Voice.kicad_pcb) | [View schematic](hardware/Carrier-Voice/Carrier-Voice.kicad_sch) |
+| Sense Env side-header carrier · S1 | [View PCB](side-header-carriers/sense-env/hardware/Sense-Env-Side-Headers/Sense-Env-Side-Headers.kicad_pcb) | [View schematic](side-header-carriers/sense-env/hardware/Sense-Env-Side-Headers/Sense-Env-Side-Headers.kicad_sch) |
+| Sense Env carrier · Rev C | [View PCB](hardware/Carrier-Sense-Env/Carrier-Sense-Env.kicad_pcb) | [View schematic](hardware/Carrier-Sense-Env/Carrier-Sense-Env.kicad_sch) |
+| Prototyping shield | [View PCB](hardware/Shield-Prototype/Shield-Prototype.kicad_pcb) | [View schematic](hardware/Shield-Prototype/Shield-Prototype.kicad_sch) |
+| Blank workspace shield | [View PCB](hardware/Shield-Blank/Shield-Blank.kicad_pcb) | [View schematic](hardware/Shield-Blank/Shield-Blank.kicad_sch) |
 
-Each carrier has five male jumper banks and five 2.54 mm-pitch Phoenix side-entry screw-terminal banks. Headers H1–H5 are dedicated to the shield, leaving the jumper rows available. Each native contact's route, voltage and direction are in the model CSV. The printable pin cards sit beside the bench. NC and factory positions have their own labeled stations. Their population rules, native-only interfaces and equivalent onboard nets are called out by model. [Bench pin cards](docs/drawings/Bench-pin-cards.pdf) · [Compatibility and source decisions](docs/Compatibility.md)
+The extension also opens committed Gerber and Excellon files and PCB fabrication ZIPs. [Gerber and drill downloads](docs/Board-downloads.md).
 
-## PCB downloads
+## Routing verification
 
-| PCB | Editable package | Fabrication package | Schematic PDF | Board views | Parts |
-| --- | --- | --- | --- | --- | --- |
-| [Carrier-Sense-ME](hardware/Carrier-Sense-ME) | [KiCad / Flux ZIP](downloads/Carrier-Sense-ME/Carrier-Sense-ME-KiCad-Flux.zip) | [OSH Park ZIP](downloads/Carrier-Sense-ME/Carrier-Sense-ME-OSH-Park.zip) | [Schematic](docs/drawings/Carrier-Sense-ME-schematic.pdf) | [Top](docs/previews/Carrier-Sense-ME-top.jpg) · [Underside](docs/previews/Carrier-Sense-ME-bottom.jpg) | [BOM](hardware/Carrier-Sense-ME/BOM.csv) |
-| [Carrier-Vision](hardware/Carrier-Vision) | [KiCad / Flux ZIP](downloads/Carrier-Vision/Carrier-Vision-KiCad-Flux.zip) | [OSH Park ZIP](downloads/Carrier-Vision/Carrier-Vision-OSH-Park.zip) | [Schematic](docs/drawings/Carrier-Vision-schematic.pdf) | [Top](docs/previews/Carrier-Vision-top.jpg) · [Underside](docs/previews/Carrier-Vision-bottom.jpg) | [BOM](hardware/Carrier-Vision/BOM.csv) |
-| [Carrier-Voice](hardware/Carrier-Voice) | [KiCad / Flux ZIP](downloads/Carrier-Voice/Carrier-Voice-KiCad-Flux.zip) | [OSH Park ZIP](downloads/Carrier-Voice/Carrier-Voice-OSH-Park.zip) | [Schematic](docs/drawings/Carrier-Voice-schematic.pdf) | [Top](docs/previews/Carrier-Voice-top.jpg) · [Underside](docs/previews/Carrier-Voice-bottom.jpg) | [BOM](hardware/Carrier-Voice/BOM.csv) |
-| [Carrier-Sense-Env](hardware/Carrier-Sense-Env) | [KiCad / Flux ZIP](downloads/Carrier-Sense-Env/Carrier-Sense-Env-KiCad-Flux.zip) | [OSH Park ZIP](downloads/Carrier-Sense-Env/Carrier-Sense-Env-OSH-Park.zip) | [Schematic](docs/drawings/Carrier-Sense-Env-schematic.pdf) | [Top](docs/previews/Carrier-Sense-Env-top.jpg) · [Underside](docs/previews/Carrier-Sense-Env-bottom.jpg) | [BOM](hardware/Carrier-Sense-Env/BOM.csv) |
-| [Shield-Prototype](hardware/Shield-Prototype) | [KiCad / Flux ZIP](downloads/Shield-Prototype/Shield-Prototype-KiCad-Flux.zip) | [OSH Park ZIP](downloads/Shield-Prototype/Shield-Prototype-OSH-Park.zip) | [Schematic](docs/drawings/Shield-Prototype-schematic.pdf) | [Top](docs/previews/Shield-Prototype-top.jpg) · [Underside](docs/previews/Shield-Prototype-bottom.jpg) | [BOM](hardware/Shield-Prototype/BOM.csv) |
-| [Shield-Blank](hardware/Shield-Blank) | [KiCad / Flux ZIP](downloads/Shield-Blank/Shield-Blank-KiCad-Flux.zip) | [OSH Park ZIP](downloads/Shield-Blank/Shield-Blank-OSH-Park.zip) | [Schematic](docs/drawings/Shield-Blank-schematic.pdf) | [Top](docs/previews/Shield-Blank-top.jpg) · [Underside](docs/previews/Shield-Blank-bottom.jpg) | [BOM](hardware/Shield-Blank/BOM.csv) |
+KiCad ERC, DRC and schematic-to-PCB parity passed for the released projects with zero unrouted pads. The S1 audits traced all 17 physical positions on each carrier through the exported copper and plated drills to its jumper, terminal and both shields’ numbered pads. Physical continuity, connector retention and powered operation still require bench checks.
 
-Open the extracted project’s `.kicad_pro` in KiCad 9. For Flux, choose **Import → Project** and select the individual KiCad ZIP from the table. Compare the imported outline, net count, connector faces and custom models with the native renders before editing. The Gerber ZIP is a separate two-layer manufacturing input. [Flux KiCad project import](https://docs.flux.ai/Introduction/kicad-to-flux)
+| Family | Verification report | Continuity checklist | Complete verification package |
+| --- | --- | --- | --- |
+| Nicla Sense ME | [S1](side-header-carriers/sense-me/README.md#verification) · [Rev C](verification/README.md) | [S1 side headers](side-header-carriers/sense-me/verification/17-checked-contacts.csv) · [Rev C contacts](docs/pinmaps/sense-me.csv) | [S1 reports](side-header-carriers/sense-me/verification/) · [Rev C reports](verification/Carrier-Sense-ME/) |
+| Nicla Vision | [S1](vision-side-headers/README.md#verification) · [Rev D](vision-rev-d/docs/Verification.md) | [S1 side headers](vision-side-headers/verification/17-checked-contacts.csv) · [Rev D contacts](vision-rev-d/verification/End-to-end.csv) | [S1 reports](vision-side-headers/verification/) · [Rev D reports](vision-rev-d/verification/) |
+| Nicla Voice | [S1](side-header-carriers/voice/README.md#verification) · [Rev C](verification/README.md) | [S1 side headers](side-header-carriers/voice/verification/17-checked-contacts.csv) · [Rev C contacts](docs/pinmaps/voice.csv) | [S1 reports](side-header-carriers/voice/verification/) · [Rev C reports](verification/Carrier-Voice/) |
+| Nicla Sense Env | [S1](side-header-carriers/sense-env/README.md#verification) · [Rev C](verification/README.md) | [S1 side headers](side-header-carriers/sense-env/verification/17-checked-contacts.csv) · [Rev C contacts](docs/pinmaps/sense-env.csv) | [S1 reports](side-header-carriers/sense-env/verification/) · [Rev C reports](verification/Carrier-Sense-Env/) |
+| Shared shields | [Shield routing](verification/README.md) | [Bench pin cards (PDF)](docs/drawings/Bench-pin-cards.pdf) | [Prototyping shield](verification/Shield-Prototype/) · [Blank shield](verification/Shield-Blank/) |
 
-## Enclosure and assembly
+The Vision Rev D report identifies the module pickup for each auxiliary signal and the reserved positions. The family compatibility notes record voltage domains, keying, keepouts and open fit questions, including the Sense Env header bores omitted from Arduino’s STEP. [Compatibility notes](docs/Compatibility.md) · [Earlier Vision Rev C design](Rev-C-reference.md).
 
-| Item | Files |
+## Board gallery
+
+Select a 3D view or PCB layout to open the full-size image. The S1 renders show each Nicla seated in its carrier sockets. Component-side layouts are shown in the tables. Expand the solder-side layouts to inspect traces from underneath.
+
+### Arduino Nicla side-header carriers
+
+| Board | 3D view | PCB layout |
+| --- | --- | --- |
+| [Sense ME side-header carrier · S1](side-header-carriers/sense-me/hardware/Sense-ME-Side-Headers/) · [Exploded socket view](side-header-carriers/sense-me/docs/Module-socket-stack.png) | [![Sense ME seated in carrier sockets](side-header-carriers/sense-me/docs/Populated-top.png)](side-header-carriers/sense-me/docs/Populated-top.png) | [![Sense ME S1 component-side artwork](side-header-carriers/sense-me/docs/Layout-top.png)](side-header-carriers/sense-me/docs/Layout-top.png) |
+| [Vision side-header carrier · S1](vision-side-headers/hardware/Vision-Side-Headers/) · [Exploded socket view](vision-side-headers/docs/Module-socket-stack.png) | [![Vision side-header carrier · S1 populated 3D view](vision-side-headers/docs/Populated-top.png)](vision-side-headers/docs/Populated-top.png) | [![Vision side-header carrier · S1 component-side PCB layout](vision-side-headers/docs/Layout-top.png)](vision-side-headers/docs/Layout-top.png) |
+| [Voice side-header carrier · S1](side-header-carriers/voice/hardware/Voice-Side-Headers/) · [Exploded socket view](side-header-carriers/voice/docs/Module-socket-stack.png) | [![Voice seated in carrier sockets](side-header-carriers/voice/docs/Populated-top.png)](side-header-carriers/voice/docs/Populated-top.png) | [![Voice S1 component-side artwork](side-header-carriers/voice/docs/Layout-top.png)](side-header-carriers/voice/docs/Layout-top.png) |
+| [Sense Env side-header carrier · S1](side-header-carriers/sense-env/hardware/Sense-Env-Side-Headers/) · [Exploded socket view](side-header-carriers/sense-env/docs/Module-socket-stack.png) | [![Sense Env seated in carrier sockets](side-header-carriers/sense-env/docs/Populated-top.png)](side-header-carriers/sense-env/docs/Populated-top.png) | [![Sense Env S1 component-side artwork](side-header-carriers/sense-env/docs/Layout-top.png)](side-header-carriers/sense-env/docs/Layout-top.png) |
+
+<details>
+<summary>Solder-side PCB layouts for the carriers, cartridge and shields</summary>
+
+| Board | Underside layout |
 | --- | --- |
-| PETG base | [STL](mechanical/Base.stl) · [STEP](mechanical/Base.step) |
-| Removable open bezel | [STL](mechanical/Open-Bezel.stl) · [STEP](mechanical/Open-Bezel.step) |
-| Editable mechanical design | [Parametric CadQuery enclosure](mechanical/enclosure.py) · [Stack assembly generator](mechanical/assemble_stack.py) |
-| Full mechanical assembly | [Vision with prototype shield, STEP](mechanical/Vision-prototype-stack.step) · [All six populated board models, STEP](mechanical/boards) |
-| Dimension and orientation references | [Five full-scale fit drawings](docs/drawings/Full-scale-fit-drawings.pdf) · [Exploded view](docs/previews/stack-exploded.jpg) |
-| Build instructions | [Parts and hardware](docs/System-BOM.csv) · [Assembly, H2S print settings and first power](docs/Assembly.md) |
+| Sense ME S1 | [![Sense ME S1 solder-side layout](side-header-carriers/sense-me/docs/Layout-bottom.png)](side-header-carriers/sense-me/docs/Layout-bottom.png) |
+| Vision S1 | [![Vision S1 solder-side layout](vision-side-headers/docs/Layout-bottom.png)](vision-side-headers/docs/Layout-bottom.png) |
+| Voice S1 | [![Voice S1 solder-side layout](side-header-carriers/voice/docs/Layout-bottom.png)](side-header-carriers/voice/docs/Layout-bottom.png) |
+| Sense Env S1 | [![Sense Env S1 solder-side layout](side-header-carriers/sense-env/docs/Layout-bottom.png)](side-header-carriers/sense-env/docs/Layout-bottom.png) |
+| Sense ME Rev C | [![Sense ME Rev C solder-side layout](docs/previews/nicla-rev-c-carrier-sense-me-bottom-layout.png)](docs/previews/nicla-rev-c-carrier-sense-me-bottom-layout.png) |
+| Vision Rev D | [![Vision Rev D solder-side layout](vision-rev-d/docs/Vision-Carrier-D-B-Cu-bottom.png)](vision-rev-d/docs/Vision-Carrier-D-B-Cu-bottom.png) |
+| Voice Rev C | [![Voice Rev C solder-side layout](docs/previews/nicla-rev-c-carrier-voice-bottom-layout.png)](docs/previews/nicla-rev-c-carrier-voice-bottom-layout.png) |
+| Sense Env Rev C | [![Sense Env Rev C solder-side layout](docs/previews/nicla-rev-c-carrier-sense-env-bottom-layout.png)](docs/previews/nicla-rev-c-carrier-sense-env-bottom-layout.png) |
+| Vision Rev D cartridge | [![Vision Rev D cartridge solder-side layout](vision-rev-d/docs/Vision-Cartridge-D-B-Cu-bottom.png)](vision-rev-d/docs/Vision-Cartridge-D-B-Cu-bottom.png) |
+| Prototyping shield | [![Prototyping shield solder-side layout](docs/previews/nicla-rev-c-shield-prototype-bottom-layout.png)](docs/previews/nicla-rev-c-shield-prototype-bottom-layout.png) |
+| Blank shield | [![Blank shield solder-side layout](docs/previews/nicla-rev-c-shield-blank-bottom-layout.png)](docs/previews/nicla-rev-c-shield-blank-bottom-layout.png) |
 
-The assembled printed frame measures **117.3 × 66.6 × 21.2 mm**, excluding screw heads. The populated Vision/prototype assembly measures **26.68 mm high** in the supplied STEP. The module is soldered to 17 posts. The underside fins and auxiliary connectors require the specified leads. Check the unpowered assembly against the contact map before attaching a battery or external power. The blank and prototype shields have the same stack height.
+</details>
 
-## Verification and editing
+### Arduino Nicla auxiliary carriers and shields
 
-All six packaged KiCad projects passed ERC, DRC, schematic-to-PCB parity and unrouted-pad checks. Independent inspection of the Gerber copper and drill data recovered all 47 channels on each PCB. All eight nominal stacks passed the documented interference and access gauges. Both STL files were reopened, dimensioned, checked for watertightness and sliced in Bambu Studio for the H2S. Live Flux import, OSH Park upload, a physical print, assembly and electrical bring-up remain unverified. [Verification matrix and first-article items](verification/README.md)
+| Board | 3D view | PCB layout |
+| --- | --- | --- |
+| [Sense ME carrier · Rev C](hardware/Carrier-Sense-ME/) · [Exploded socket view](docs/previews/Sense-ME-Rev-C-socket-stack.png) | [![Sense ME carrier · Rev C populated 3D view](docs/previews/Carrier-Sense-ME-top.jpg)](docs/previews/Carrier-Sense-ME-top.jpg) | [![Sense ME carrier · Rev C component-side PCB layout](docs/previews/nicla-rev-c-carrier-sense-me-layout.png)](docs/previews/nicla-rev-c-carrier-sense-me-layout.png) |
+| [Vision carrier · Rev D](vision-rev-d/hardware/Vision-Carrier-D/) · [Exploded socket view](vision-rev-d/docs/Module-socket-stack.png) | [![Vision carrier · Rev D assembled with the prototype shield](docs/previews/vision-rev-d-seated-stack.png)](docs/previews/vision-rev-d-seated-stack.png) | [![Vision carrier · Rev D component-side PCB layout](vision-rev-d/docs/Vision-Carrier-D-all.png)](vision-rev-d/docs/Vision-Carrier-D-all.png) |
+| [Vision cartridge · Rev D](vision-rev-d/hardware/Vision-Cartridge-D/) | [![Vision cartridge · Rev D underside with the male AUX2 plug](docs/previews/vision-rev-d-cartridge-underside.png)](docs/previews/vision-rev-d-cartridge-underside.png) | [![Vision cartridge · Rev D component-side PCB layout](vision-rev-d/docs/Vision-Cartridge-D-all.png)](vision-rev-d/docs/Vision-Cartridge-D-all.png) |
+| [Voice carrier · Rev C](hardware/Carrier-Voice/) · [Exploded socket view](docs/previews/Voice-Rev-C-socket-stack.png) | [![Voice carrier · Rev C populated 3D view](docs/previews/Carrier-Voice-top.jpg)](docs/previews/Carrier-Voice-top.jpg) | [![Voice carrier · Rev C component-side PCB layout](docs/previews/nicla-rev-c-carrier-voice-layout.png)](docs/previews/nicla-rev-c-carrier-voice-layout.png) |
+| [Sense Env carrier · Rev C](hardware/Carrier-Sense-Env/) · [Exploded socket view](docs/previews/Sense-Env-Rev-C-socket-stack.png) | [![Sense Env carrier · Rev C populated 3D view](docs/previews/Carrier-Sense-Env-top.jpg)](docs/previews/Carrier-Sense-Env-top.jpg) | [![Sense Env carrier · Rev C component-side PCB layout](docs/previews/nicla-rev-c-carrier-sense-env-layout.png)](docs/previews/nicla-rev-c-carrier-sense-env-layout.png) |
+| [Prototyping shield](hardware/Shield-Prototype/) | [![Prototyping shield populated 3D view](docs/previews/Shield-Prototype-top.jpg)](docs/previews/Shield-Prototype-top.jpg) | [![Prototyping shield component-side PCB layout](docs/previews/nicla-rev-c-shield-prototype-layout.png)](docs/previews/nicla-rev-c-shield-prototype-layout.png) |
+| [Blank workspace shield](hardware/Shield-Blank/) | [![Blank workspace shield populated 3D view](docs/previews/Shield-Blank-top.jpg)](docs/previews/Shield-Blank-top.jpg) | [![Blank workspace shield component-side PCB layout](docs/previews/nicla-rev-c-shield-blank-layout.png)](docs/previews/nicla-rev-c-shield-blank-layout.png) |
 
-Use the editable files in `hardware/` for PCB revisions. The scripts in `tools/` rebuild or check the Rev B design and the CadQuery scripts in `mechanical/` regenerate the enclosure. See the documented interpreter requirements before running them. [Reproduction notes](tools/README.md) · [Source manifest](reference/source-manifest.csv) · [Attribution](NOTICE.md) · [SHA-256 file manifest](SHA256SUMS)
+## Stack enclosures
+
+Print the base and removable open bezel for your Nicla model and carrier revision. The compact S1 frame holds the carrier alone. The wider frame takes either shield. Dimensions are nominal and exclude fasteners. The stack clearances were checked in CAD. Printed fit still awaits physical testing.
+
+| Compact S1 carrier enclosure | Nicla shield stack enclosure |
+| --- | --- |
+| [![Vision S1 fully seated in its compact frame](docs/previews/vision-s1-compact-frame.png)](docs/previews/vision-s1-compact-frame.png) | [![Vision Rev D seated with the prototyping shield and open bezel](docs/previews/vision-rev-d-seated-stack.png)](docs/previews/vision-rev-d-seated-stack.png) |
+| **78.6 × 66.6 × 21.2 mm.** Choose the model-specific base and bezel. The Voice frame has a side microphone inlet. Sense ME and Sense Env have dedicated airflow openings. | **117.3 × 66.6 × 21.2 mm.** S1 shield bases support the far side of the shield. The Vision Rev D uses a relieved bezel so the cartridge lifts clear. |
+| [Printable STLs](docs/Board-downloads.md#compact-enclosures) · [Assembly guides](docs/Board-downloads.md#assembly-and-fit) · [CAD and source](docs/Board-downloads.md#compact-enclosures) | [Printable STLs](docs/Board-downloads.md#shield-stack-enclosures) · [Assembly guides](docs/Board-downloads.md#assembly-and-fit) · [CAD and source](docs/Board-downloads.md#shield-stack-enclosures) |
+
+## Source and licenses
+
+Arduino supplied the Nicla module geometry and documentation. KiCad library material carries CC BY-SA 4.0 with the KiCad exception. The original Green Shoe Garage files have no project-wide publication license specified. [Attribution](NOTICE.md) · [Manufacturer sources](reference/source-manifest.csv) · [KiCad license and exception](reference/KiCad-Library-License.txt) · [Release checksums](SHA256SUMS).

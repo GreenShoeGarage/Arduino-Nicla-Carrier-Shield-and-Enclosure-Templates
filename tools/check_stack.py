@@ -45,7 +45,7 @@ def main():
                 access.append(part('wire '+b+str(i),box(px-.85,cy+3.1 if north else cy-35.1,11.3,1.7,32,3)))
         # Installed owner-supplied leads are variable; stated rectangular envelopes can be gauged.
         # Plug overmoulds are positioned outside receptacle bodies and sweep along the insertion direction.
-        ox,oy,oz=6.11,-66,21.595
+        ox,oy,oz=6.11,-66,10.595+13.37-env[m]["Board"][2]
         def world(ref):
             a=env[m][ref];return [a[0]+ox,a[1]+oy,a[2]+oz,a[3]+ox,a[4]+oy,a[5]+oz]
         def sweep(ref,w,h,length,direct='south'):
@@ -77,7 +77,7 @@ def main():
         if m in ('sense-me','voice'):
             a=world('MD1');ac.append(part('ANNA surrounding volume',box(a[0]-3,a[1]-3,a[2]-3,a[3]-a[0]+6,a[4]-a[1]+6,a[5]-a[2]+6)))
         # A module and its two solder rows are the intended interface. Also check plugs against its posts.
-        fixed=[x for x in carrier if x[0] not in ('MOD1',)]
+        fixed=[x for x in carrier if x[0]!='MOD1']
         for sn,items in shd.items():
             socket_z=min(bounds(s)[2] for i,s in items if i=='X1')
             delta=collar-socket_z+.01

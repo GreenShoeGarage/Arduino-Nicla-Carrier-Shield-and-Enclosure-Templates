@@ -1,0 +1,32 @@
+[
+  {
+    "mesh": "Voice-Compact-Base.stl",
+    "section_above_bench_mm": 0.55,
+    "clear_paths": 1
+  },
+  {
+    "mesh": "Voice-Compact-Base.stl",
+    "section_above_bench_mm": 0.75,
+    "clear_paths": 1
+  },
+  {
+    "mesh": "Voice-Compact-Base.stl",
+    "section_above_bench_mm": 1.15,
+    "clear_paths": 1
+  },
+  {
+    "mesh": "Voice-Shield-Base.stl",
+    "section_above_bench_mm": 0.55,
+    "clear_paths": 1
+  },
+  {
+    "mesh": "Voice-Shield-Base.stl",
+    "section_above_bench_mm": 0.75,
+    "clear_paths": 1
+  },
+  {
+    "mesh": "Voice-Shield-Base.stl",
+    "section_above_bench_mm": 1.15,
+    "clear_paths": 1
+  }
+]

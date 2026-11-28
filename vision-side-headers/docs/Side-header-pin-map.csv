@@ -1,0 +1,18 @@
+model,host_connector,host_pin,signal,channel,host_connection,carrier_pad,jumper,terminal,stack_male,shield_underside,shield_top,voltage,direction,notes
+vision,J1,1,D0,A1,"removable module male signal pin into carrier female socket, inner row",W1.1,J1.1,TB1.1,H1.1,X1.1,P1.1,0..VDDIO_EXT (1.8..3.3 V),I/O,
+vision,J1,2,A2,A2,"removable module male signal pin into carrier female socket, inner row",W1.2,J1.2,TB1.2,H1.2,X1.2,P1.2,0..1.8 V working range,analog input / alternate GPIO per model,
+vision,J1,3,SS,A3,"removable module male signal pin into carrier female socket, inner row",W1.3,J1.3,TB1.3,H1.3,X1.3,P1.3,0..VDDIO_EXT (1.8..3.3 V),I/O,
+vision,J1,4,COPI,A4,"removable module male signal pin into carrier female socket, inner row",W1.4,J1.4,TB1.4,H1.4,X1.4,P1.4,0..VDDIO_EXT (1.8..3.3 V),I/O,
+vision,J1,5,CIPO,A5,"removable module male signal pin into carrier female socket, inner row",W1.5,J1.5,TB1.5,H1.5,X1.5,P1.5,0..VDDIO_EXT (1.8..3.3 V),I/O,
+vision,J1,6,SCK,A6,"removable module male signal pin into carrier female socket, inner row",W1.6,J1.6,TB1.6,H1.6,X1.6,P1.6,0..VDDIO_EXT (1.8..3.3 V),I/O,
+vision,J1,7,A1,A7,"removable module male signal pin into carrier female socket, inner row",W1.7,J1.7,TB1.7,H1.7,X1.7,P1.7,0..1.8 V working range,analog input / alternate GPIO per model,
+vision,J1,8,A0,A8,"removable module male signal pin into carrier female socket, inner row",W1.8,J1.8,TB1.8,H1.8,X1.8,P1.8,0..1.8 V working range,analog input / alternate GPIO per model,
+vision,J2,1,SDA,B1,"removable module male signal pin into carrier female socket, inner row",W2.1,J2.1,TB2.1,H2.1,X2.1,P2.1,0..VDDIO_EXT (1.8..3.3 V),I/O,
+vision,J2,2,SCL,B2,"removable module male signal pin into carrier female socket, inner row",W2.2,J2.2,TB2.2,H2.2,X2.2,P2.2,0..VDDIO_EXT (1.8..3.3 V),I/O,
+vision,J2,3,LPIO1-TX,B3,"removable module male signal pin into carrier female socket, inner row",W2.3,J2.3,TB2.3,H2.3,X2.3,P2.3,0..VDDIO_EXT (1.8..3.3 V),TX output / alternate GPIO,
+vision,J2,4,LPIO2-RX,B4,"removable module male signal pin into carrier female socket, inner row",W2.4,J2.4,TB2.4,H2.4,X2.4,P2.4,0..VDDIO_EXT (1.8..3.3 V),RX input / alternate GPIO,
+vision,J2,5,LPIO3,B5,"removable module male signal pin into carrier female socket, inner row",W2.5,J2.5,TB2.5,H2.5,X2.5,P2.5,0..VDDIO_EXT (1.8..3.3 V),I/O,
+vision,J2,6,GND,B6,"removable module male signal pin into carrier female socket, inner row",W2.6,J2.6,TB2.6,H2.6,X2.6,P2.6,0 V,return,
+vision,J2,7,VDDIO,B7,"removable module male signal pin into carrier female socket, inner row",W2.7,J2.7,TB2.7,H2.7,X2.7,P2.7,1.8..3.3 V,output by default; external reference only after disabling internal regulator,
+vision,J2,8,NC,B8,"removable module male signal pin into carrier female socket, inner row",W2.8,J2.8,TB2.8,H2.8,X2.8,P2.8,no drive,NC,Preserved physical position; no user signal.
+vision,J2,9,VIN,B9,"removable module male signal pin into carrier female socket, inner row",W2.9,J2.9,TB2.9,H2.9,X2.9,P2.9,3.5..5.5 V,input,

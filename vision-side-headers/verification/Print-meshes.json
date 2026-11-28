@@ -1,0 +1,38 @@
+[
+  {
+    "file": "Base-shields.stl",
+    "mm_extent": [
+      117.3,
+      66.6,
+      18.4
+    ],
+    "watertight": true,
+    "consistent_winding": true,
+    "volume_mm3": 8971.383,
+    "triangles": 9462
+  },
+  {
+    "file": "Base-compact.stl",
+    "mm_extent": [
+      78.6,
+      66.6,
+      18.4
+    ],
+    "watertight": true,
+    "consistent_winding": true,
+    "volume_mm3": 7317.227,
+    "triangles": 8348
+  },
+  {
+    "file": "Bezel-compact.stl",
+    "mm_extent": [
+      78.6,
+      66.6,
+      2.8
+    ],
+    "watertight": true,
+    "consistent_winding": true,
+    "volume_mm3": 2486.329,
+    "triangles": 3072
+  }
+]

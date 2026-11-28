@@ -17,7 +17,7 @@ def contacts(m):
         for i,s in enumerate(signals,1):
             ci='';p=str(i);v=ext;direction='I/O';method='';note=''
             if bank in 'AB':
-                ci='J1' if bank=='A' else 'J2';method='permanent vertical solder post at inner plated hole'
+                ci='J1' if bank=='A' else 'J2';method='removable module male signal pin into carrier female socket, inner row'
                 if bank=='A' and (i in (7,8) or (i==2 and (env or vision))):
                     v=adc;direction='analog input / alternate GPIO per model'
                     if env:note='330 ohm series resistor on J1 analog connection'
@@ -43,7 +43,7 @@ def contacts(m):
             if bank=='E':
                 ci='J3';method='individual 30 AWG lead to numbered PMOD land; header unpopulated'
                 if not env and s!='SPARE':
-                    ci='TP';p='+3V3' if i==1 else 'BHI INT';method='30 AWG insulated sense lead to documented test pad; strain-relieve at carrier'
+                    ci='TP';p='+3V3' if i==1 else 'BHI INT';method='30 AWG insulated sense lead to documented test pad; strain-relieve on removable module harness'
                     v='3.3 V when present' if i==1 else '0..1.8 V';direction='sense-only output'
                     note='See official full pinout test-point picture; do not inject power or drive this node.'
                 if i in (8,9) and env:v=adc;direction='analog input / GPIO'
@@ -61,6 +61,16 @@ def contacts(m):
             if env and s=='RST_EXT':note='R5 0 ohm option to RESET; check fitted board.'
             idx='ABCDE'.index(bank)+1;chan=bank+str(i)
             ret.append(dict(model=m,host_connector=ci,host_pin=p,signal=s,channel=chan,host_connection=method,carrier_pad=f'W{idx}.{i}',jumper=f'J{idx}.{i}',terminal=f'TB{idx}.{i}',stack_male=f'H{idx}.{i}',shield_underside=f'X{idx}.{i}',shield_top=f'P{idx}.{i}',voltage=v,direction=direction,notes=note))
+    # Both halves of the detachable auxiliary harness use the same moulded cavity number.
+    groups={'sense-me':12,'vision':10,'voice':14,'sense-env':20}
+    cavity=0
+    for rec in ret:
+        ch=rec['channel']
+        if ch.startswith('C') or ch in ('D1','D2') or ch.startswith('E'):
+            if rec['host_connector'] and not rec['host_connection'].startswith(('no host wire','unpopulated')):
+                cavity+=1
+                rec['host_connection']+=f" via detachable {groups[m]}-way AUX cavity {cavity}"
+    assert cavity<=(groups[m])
     return ret
 def native(m):
     r=[]

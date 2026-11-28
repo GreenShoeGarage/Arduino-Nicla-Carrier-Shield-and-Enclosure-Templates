@@ -1,6 +1,6 @@
 # Nicla compatibility and source decisions
 
-Arduino's hardware index lists Sense ME, Vision, Voice and Sense Env under Nicla. The four SKUs use two 2.54 mm rows with eight and nine full holes, on 20.32 mm centres across the module. A full hole and its adjacent castellation belong to the same numbered contact. The eight smaller fins interleaved along J2 are independent contacts. The compact Rev B mounting pattern is specific to this 22.86 mm Nicla family. The four carrier variants have permanent post mounts and model-specific legends, harnesses and CAD assemblies. Only the two unmodified, passive shields are interchangeable across the four.
+Arduino's hardware index lists Sense ME, Vision, Voice and Sense Env under Nicla. The four SKUs use two 2.54 mm rows with eight and nine full holes, on 20.32 mm centres across the module. A full hole and its adjacent castellation belong to the same numbered contact. The eight smaller fins interleaved along J2 are independent contacts. The Rev C module socket pattern is specific to this 22.86 mm Nicla family. The four carrier variants use keyed female sockets, model-specific legends and different AUX plug sizes. Only the two unmodified, passive shields are interchangeable across the four.
 
 | Module | Physical orientation, as viewed from the top | J1/J2 logic and power | Fins, auxiliary connectors and sensor clearance |
 | --- | --- | --- | --- |
@@ -17,7 +17,7 @@ Every physical lane remains independent in the carrier and shield. Several lanes
 
 ### Disagreements resolved or held open
 
-| Source discrepancy | Decision in Rev B | Check on the bench |
+| Source discrepancy | Decision in Rev C | Check on the bench |
 | --- | --- | --- |
 | J3 battery pads on ME/Vision/Voice are reversed in the datasheet connector table relative to the connector schematic and full pinout. | J3.1 NTC, J3.2 VBAT. J4.1 VBAT, J4.2 NTC, J4.3 GND. D1–D5 preserve these five contacts separately. | Unpowered, verify D2–D3 and D1–D4 before fitting a cell. |
 | ME and Voice full-pinout pictures associate SAMD11 pin aliases inconsistently with debug signal names. | Connector and SAMD11 schematics trace P6 to SWDIO/PA31 (U1 pin 20) and P8 to SWCLK/PA30 (U1 pin 19). Both use the debug device's 3.3 V domain. | On an unconfirmed board revision, check continuity to the named U1 pins or use a current-limited high-impedance debug fixture. |
@@ -39,3 +39,5 @@ The [source manifest](../reference/source-manifest.csv) records a URL and SHA-25
 | ABX00089 | [Full pinout](https://docs.arduino.cc/resources/pinouts/ABX00089-full-pinout.pdf) | [Sheet 2 of 4](https://docs.arduino.cc/resources/schematics/ABX00089-schematics.pdf) | [Datasheet](https://docs.arduino.cc/resources/datasheets/ABX00089-datasheet.pdf) | [STEP](https://docs.arduino.cc/resources/models/ABX00089-step.zip) |
 
 The UNO R4 project supplied the original requirement to expose each contact at both a jumper and a screw terminal. The compact carrier geometry is referenced to the Nicla sides and native cable direction. Its asymmetric right-side shield, opposed terminal banks and printed cable gate fit the four Nicla variants. Rev A and compact Rev B use different shield and chassis mounting coordinates. [Size comparison](../verification/size-comparison.json) · [Arduino hardware index](https://docs.arduino.cc/hardware/)
+
+On the Sense Env STEP the seventeen inner header holes are absent from the manufacturer’s substrate solid. Use the dimensioned header drawing and specified 1.00 mm holes to register the nominal design. Gauge both actual rows with an unpowered header strip before soldering. The other three manufacturer STEP models include the bores. [Module socket assembly](Socket-Assembly.md)

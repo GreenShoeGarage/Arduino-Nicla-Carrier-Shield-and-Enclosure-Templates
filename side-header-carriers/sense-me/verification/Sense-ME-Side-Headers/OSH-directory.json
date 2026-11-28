@@ -1,0 +1,166 @@
+{
+  "checker_version": 2,
+  "counts": {
+    "copper_layer_files": 2,
+    "drill_coordinate_records": 114,
+    "drill_files": 2,
+    "errors": 0,
+    "files": 9,
+    "gerber_files": 7,
+    "warnings": 0
+  },
+  "declared_hole_free": false,
+  "errors": [],
+  "fabrication_profile": "oshpark",
+  "files": [
+    {
+      "aperture_definition_count": 5,
+      "bytes": 9384,
+      "coordinate_command_count": 230,
+      "coordinate_format": {
+        "x": "46",
+        "y": "46",
+        "zero_omission": "L"
+      },
+      "file_function": "Copper,L2,Bot",
+      "kind": "gerber",
+      "name": "Sense-ME-Side-Headers-B_Cu.gbl",
+      "role": "B.Cu",
+      "sha256": "1a3d5366e93702074295ea68819840413ade2aa81f25246bebfc00b01723d6e4",
+      "units": "mm"
+    },
+    {
+      "aperture_definition_count": 4,
+      "bytes": 3592,
+      "coordinate_command_count": 105,
+      "coordinate_format": {
+        "x": "46",
+        "y": "46",
+        "zero_omission": "L"
+      },
+      "file_function": "Soldermask,Bot",
+      "kind": "gerber",
+      "name": "Sense-ME-Side-Headers-B_Mask.gbs",
+      "role": "B.Mask",
+      "sha256": "c21b889f066153ae0fdf70eb808d973049cffad0e1fac4d08a5deb1a91ca4543",
+      "units": "mm"
+    },
+    {
+      "aperture_definition_count": 5,
+      "bytes": 32474,
+      "coordinate_command_count": 1307,
+      "coordinate_format": {
+        "x": "46",
+        "y": "46",
+        "zero_omission": "L"
+      },
+      "file_function": "Legend,Bot",
+      "kind": "gerber",
+      "name": "Sense-ME-Side-Headers-B_Silkscreen.gbo",
+      "role": "B.Silkscreen",
+      "sha256": "9bb82f8879e517fdcef3af9eaf48220174d796def1081898e7fcd302678ba0e1",
+      "units": "mm"
+    },
+    {
+      "aperture_definition_count": 1,
+      "bytes": 1074,
+      "coordinate_command_count": 24,
+      "coordinate_format": {
+        "x": "46",
+        "y": "46",
+        "zero_omission": "L"
+      },
+      "file_function": "Profile,NP",
+      "kind": "gerber",
+      "name": "Sense-ME-Side-Headers-Edge_Cuts.gm1",
+      "role": "Edge.Cuts",
+      "sha256": "6bb064594c8b6adc68bfc9f714da8ecfcc9671febdb5148a6ed426ded24efa0d",
+      "units": "mm"
+    },
+    {
+      "aperture_definition_count": 5,
+      "bytes": 10098,
+      "coordinate_command_count": 260,
+      "coordinate_format": {
+        "x": "46",
+        "y": "46",
+        "zero_omission": "L"
+      },
+      "file_function": "Copper,L1,Top",
+      "kind": "gerber",
+      "name": "Sense-ME-Side-Headers-F_Cu.gtl",
+      "role": "F.Cu",
+      "sha256": "3a6c624ed3db042ea17fe061f2e7488def2504e3e6c667001399acd20a2d3698",
+      "units": "mm"
+    },
+    {
+      "aperture_definition_count": 4,
+      "bytes": 3592,
+      "coordinate_command_count": 105,
+      "coordinate_format": {
+        "x": "46",
+        "y": "46",
+        "zero_omission": "L"
+      },
+      "file_function": "Soldermask,Top",
+      "kind": "gerber",
+      "name": "Sense-ME-Side-Headers-F_Mask.gts",
+      "role": "F.Mask",
+      "sha256": "d855b7211905edb2007845a76ca21752f6e6f1741352504e6baef5757ac8156f",
+      "units": "mm"
+    },
+    {
+      "aperture_definition_count": 7,
+      "bytes": 93708,
+      "coordinate_command_count": 3851,
+      "coordinate_format": {
+        "x": "46",
+        "y": "46",
+        "zero_omission": "L"
+      },
+      "file_function": "Legend,Top",
+      "kind": "gerber",
+      "name": "Sense-ME-Side-Headers-F_Silkscreen.gto",
+      "role": "F.Silkscreen",
+      "sha256": "b7d80f07cefd719423f597c6175d0ca8e435bdff39c7838847355905db407b1e",
+      "units": "mm"
+    },
+    {
+      "bytes": 395,
+      "coordinate_record_count": 4,
+      "kind": "excellon",
+      "name": "Sense-ME-Side-Headers-NPTH.drl",
+      "plating": "NPTH",
+      "role": "drill",
+      "sha256": "84b99cd445f3623d976af870391ae1a15a0de54158b15bdf877fafe52ea98ab5",
+      "slot_record_count": 0,
+      "tool_count": 1,
+      "units": "mm"
+    },
+    {
+      "bytes": 1900,
+      "coordinate_record_count": 110,
+      "kind": "excellon",
+      "name": "Sense-ME-Side-Headers-PTH.drl",
+      "plating": "PTH",
+      "role": "drill",
+      "sha256": "14950cb047f64c9891edd542ed607a43efd451cc2b573a36375cc911fe5f55b8",
+      "slot_record_count": 0,
+      "tool_count": 3,
+      "units": "mm"
+    }
+  ],
+  "layer_count_meaning": "fabricated copper layers",
+  "manual_checks_required": [
+    "Reopen the final ZIP in a CAM viewer; inspect every layer and drill overlay.",
+    "Verify board outline closure, cutouts, slots, polarity, dimensions, and layer order.",
+    "Verify the selected OSH Park service rules with current official documentation.",
+    "Check saved, zone-filled source with ERC, DRC, schematic parity, and electrical review.",
+    "Inspect the actual OSH Park upload preview before authorizing fabrication."
+  ],
+  "requested_copper_layers": 2,
+  "scope": "Structural packaging checks only. No geometry, dimensions, alignment, connectivity, design-rule, manufacturability, or electrical-function validation.",
+  "source": "extracted fabrication directory",
+  "status": "structural_pass",
+  "warnings": []
+}

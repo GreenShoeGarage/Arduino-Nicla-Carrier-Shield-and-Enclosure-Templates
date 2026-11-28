@@ -1,0 +1,50 @@
+[
+  {
+    "file": "Sense-ME-Compact-Base.stl",
+    "mm_extent": [
+      78.6,
+      66.6,
+      18.4
+    ],
+    "watertight": true,
+    "consistent_winding": true,
+    "volume_mm3": 7271.148,
+    "triangles": 8556
+  },
+  {
+    "file": "Sense-ME-Compact-Bezel.stl",
+    "mm_extent": [
+      78.6,
+      66.6,
+      2.8
+    ],
+    "watertight": true,
+    "consistent_winding": true,
+    "volume_mm3": 2407.882,
+    "triangles": 3232
+  },
+  {
+    "file": "Sense-ME-Shield-Base.stl",
+    "mm_extent": [
+      117.3,
+      66.6,
+      18.4
+    ],
+    "watertight": true,
+    "consistent_winding": true,
+    "volume_mm3": 8925.304,
+    "triangles": 9670
+  },
+  {
+    "file": "Sense-ME-Shield-Bezel.stl",
+    "mm_extent": [
+      117.3,
+      66.6,
+      2.8
+    ],
+    "watertight": true,
+    "consistent_winding": true,
+    "volume_mm3": 3183.173,
+    "triangles": 3276
+  }
+]
