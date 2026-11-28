@@ -1,0 +1,12 @@
+{
+  "board": "Vision-Cartridge-D",
+  "physical_nets_with_names": 18,
+  "plated_drills": 45,
+  "nonplated_drills": 0,
+  "checked_copper_layers": [
+    ".gtl",
+    ".gbl"
+  ],
+  "resolution_mm": 0.03125,
+  "result": "PASS"
+}

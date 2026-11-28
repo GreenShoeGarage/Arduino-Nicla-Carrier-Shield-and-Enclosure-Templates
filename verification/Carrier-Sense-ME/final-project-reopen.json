@@ -1,9 +1,0 @@
-{
-  "project": "Carrier-Sense-ME",
-  "archive_sha256": "cb4bdc99f1eb7265700f302d45e8f28670e8d5934309b1f8faddf43d7adc37dc",
-  "archive_members": 39,
-  "project_content": "All packaged member bytes match editable source and all referenced PCB model files exist",
-  "erc": "PASS",
-  "drc_and_schematic_parity": "PASS",
-  "unconnected_pads": 0
-}
